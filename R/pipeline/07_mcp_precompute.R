@@ -37,15 +37,35 @@ OUT_DB  <- file.path(ASSETS, "notes.duckdb")
 stopifnot(file.exists(LIVE_DB), dir.exists(file.path(STAGE, "notes")))
 dir.create(ASSETS, recursive = TRUE, showWarnings = FALSE)
 
-# ---- 1. fresh copy of the live db (chunks + paper_chunks travel with it) ------
+# ---- 1. compact copy of the live db (chunks + paper_chunks travel with it) -----
+# Rebuilt table by table, NOT file-copied: the live db's DELETE-then-INSERT
+# re-embeds leave deleted rows inside partly-used row groups that DuckDB never
+# reclaims, so a file copy shipped two copies of every chunk (8,242 physical rows
+# for 4,111 live ones, 117 MB). Each table is created from its own DDL (keeps the
+# PRIMARY KEY and FLOAT[768] types), filled with the live rows only, and its
+# HNSW index rebuilt exactly as 05/06 build it. EXPORT/IMPORT DATABASE cannot do
+# this: the FTS macros reference fts-internal functions and the import fails.
 if (file.exists(OUT_DB)) unlink(OUT_DB)
 wal <- paste0(OUT_DB, ".wal"); if (file.exists(wal)) unlink(wal)
-stopifnot(file.copy(LIVE_DB, OUT_DB))
-cat(sprintf("copied live db -> %s (%.1f MB)\n", OUT_DB, file.size(OUT_DB) / 2^20))
-
 con <- dbConnect(duckdb::duckdb(), OUT_DB)
 # Disconnected explicitly at the end: a top-level on.exit() fires immediately
 # under source() (see 05_build_embeddings.R).
+dbExecute(con, "INSTALL vss; LOAD vss;")
+dbExecute(con, "SET hnsw_enable_experimental_persistence = true;")
+dbExecute(con, sprintf("ATTACH '%s' AS live (READ_ONLY)", normalizePath(LIVE_DB, winslash = "/")))
+for (tb in c("chunks", "paper_chunks")) {
+  ddl <- dbGetQuery(con, sprintf(
+    "SELECT sql FROM duckdb_tables() WHERE database_name = 'live' AND table_name = '%s'", tb))$sql
+  stopifnot(length(ddl) == 1L)
+  dbExecute(con, ddl)
+  dbExecute(con, sprintf("INSERT INTO main.%s SELECT * FROM live.%s", tb, tb))
+  dbExecute(con, sprintf("CREATE INDEX %s_emb_idx ON %s USING HNSW (embedding) WITH (metric = 'cosine')", tb, tb))
+  n_live <- dbGetQuery(con, sprintf("SELECT count(*) n FROM live.%s", tb))$n
+  n_out  <- dbGetQuery(con, sprintf("SELECT count(*) n FROM main.%s", tb))$n
+  stopifnot(identical(n_live, n_out))
+  cat(sprintf("%-13s %d live rows copied, HNSW rebuilt\n", tb, n_out))
+}
+dbExecute(con, "DETACH live")
 
 # ---- 2. talks (sanitized manifest) ---------------------------------------------
 man <- as.data.table(read_fst(file.path(ROOT, "manifest.fst")))
