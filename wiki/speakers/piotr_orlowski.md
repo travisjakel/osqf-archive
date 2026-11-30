@@ -1,12 +1,17 @@
 ---
 type: Speaker
 title: "Speaker: Piotr Orłowski"
-timestamp: "2026-09-17T00:00:00Z"
+timestamp: "2026-11-10T00:00:00Z"
+status: archived
 speaker: Piotr Orłowski
 speaker_slug: piotr_orlowski
 n_talks: 1
 tags: [osqf, speaker, piotr_orlowski]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-09-17T21:58:16Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+verified:
+  - by: machine:dream
+    at: 2026-11-10T16:56:14Z
+    checked: [links]
 ---
 
 # Speaker: Piotr Orłowski

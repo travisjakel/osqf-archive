@@ -2,7 +2,7 @@
 type: Talk
 title: RTAQTools for Analysis of Trades and Quotes
 description: ~
-timestamp: "2026-09-17T00:00:00Z"
+timestamp: "2026-11-10T00:00:00Z"
 year: 2010
 date: ~
 speaker: Cornelissen
@@ -15,7 +15,11 @@ file_local: ~
 slug: 2010__cornelissen
 status: no_file
 tags: [osqf, 2010, cornelissen]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-09-17T21:58:16Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+verified:
+  - by: machine:dream
+    at: 2026-11-10T16:56:14Z
+    checked: [links]
 ---
 
 # RTAQTools for Analysis of Trades and Quotes

@@ -2,7 +2,7 @@
 type: Talk
 title: Interactively Exploring Seasonality Patterns in R
 description: This talk demonstrates how to use R and the RTSViz package for interactive seasonality pattern analysis in financial and non-financial time series data.
-timestamp: "2026-09-17T00:00:00Z"
+timestamp: "2026-11-10T00:00:00Z"
 year: 2018
 date: ~
 speaker: Michael Kapler
@@ -15,7 +15,11 @@ file_local: "./_cache/files/2018/2018__michael_kapler.pdf"
 slug: 2018__michael_kapler
 status: archived
 tags: [osqf, 2018, michael_kapler, seasonality_analysis]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-09-17T21:58:16Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+verified:
+  - by: machine:dream
+    at: 2026-11-10T16:56:14Z
+    checked: [links]
 ---
 
 # Interactively Exploring Seasonality Patterns in R

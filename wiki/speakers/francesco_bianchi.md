@@ -1,12 +1,17 @@
 ---
 type: Speaker
 title: "Speaker: Francesco Bianchi"
-timestamp: "2026-09-17T00:00:00Z"
+timestamp: "2026-11-10T00:00:00Z"
+status: archived
 speaker: Francesco Bianchi
 speaker_slug: francesco_bianchi
 n_talks: 1
 tags: [osqf, speaker, francesco_bianchi]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-09-17T21:58:16Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+verified:
+  - by: machine:dream
+    at: 2026-11-10T16:56:14Z
+    checked: [links]
 ---
 
 # Speaker: Francesco Bianchi

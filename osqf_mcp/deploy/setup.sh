@@ -113,6 +113,12 @@ $DOMAIN {
 			flush_interval -1
 		}
 	}
+	# experimental /lab (lab.py, token-gated; 404 unless OSQF_LAB_DIR is set)
+	@lab path /lab /lab/*
+	handle @lab {
+		encode zstd gzip
+		reverse_proxy 127.0.0.1:8790
+	}
 	reverse_proxy 127.0.0.1:8788
 }
 CADDYEOF

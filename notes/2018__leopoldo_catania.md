@@ -2,7 +2,7 @@
 type: Talk
 title: Predicting Cryptocurrencies Time-Series
 description: "The talk presents a method for predicting cryptocurrency time series using the eDMA R package, comparing models like DMA and DMS to improve forecasting accuracy."
-timestamp: "2026-09-17T00:00:00Z"
+timestamp: "2026-11-10T00:00:00Z"
 year: 2018
 date: ~
 speaker: Leopoldo Catania
@@ -15,7 +15,11 @@ file_local: "./_cache/files/2018/2018__leopoldo_catania.pdf"
 slug: 2018__leopoldo_catania
 status: archived
 tags: [osqf, 2018, leopoldo_catania]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-09-17T21:58:16Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+verified:
+  - by: machine:dream
+    at: 2026-11-10T16:56:14Z
+    checked: [links]
 ---
 
 # Predicting Cryptocurrencies Time-Series

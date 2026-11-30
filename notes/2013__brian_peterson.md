@@ -2,7 +2,7 @@
 type: Talk
 title: "Implementing Meucci's Work in R"
 description: "Porting Meucci's financial risk management code from Matlab to R, including 30+ functions and 7 datasets."
-timestamp: "2026-09-17T00:00:00Z"
+timestamp: "2026-11-10T00:00:00Z"
 year: 2013
 date: ~
 speaker: Brian Peterson
@@ -15,7 +15,11 @@ file_local: "./_cache/files/2013/2013__brian_peterson.pdf"
 slug: 2013__brian_peterson
 status: archived
 tags: [osqf, 2013, brian_peterson, financial_risk_management]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-09-17T21:58:16Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+verified:
+  - by: machine:dream
+    at: 2026-11-10T16:56:14Z
+    checked: [links]
 ---
 
 # Implementing Meucci's Work in R

@@ -2,7 +2,7 @@
 type: Talk
 title: Particle Learning and Smoothing
 description: Presentation on Particle Learning and Smoothing for sequential Bayesian inference in dynamic models.
-timestamp: "2026-09-17T00:00:00Z"
+timestamp: "2026-11-10T00:00:00Z"
 year: 2009
 date: ~
 speaker: Hedibert Lopes
@@ -15,7 +15,11 @@ file_local: "./_cache/files/2009/2009__hedibert_lopes.pdf"
 slug: 2009__hedibert_lopes
 status: archived
 tags: [osqf, 2009, hedibert_lopes, bayesian_inference]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-09-17T21:58:16Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+verified:
+  - by: machine:dream
+    at: 2026-11-10T16:56:14Z
+    checked: [links]
 ---
 
 # Particle Learning and Smoothing

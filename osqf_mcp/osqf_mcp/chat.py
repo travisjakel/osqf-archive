@@ -19,6 +19,7 @@ Env: OPENROUTER_API_KEY (required)   OSQF_CHAT_MODEL (default anthropic/claude-h
      OSQF_CHAT_PORT=8790  OSQF_CHAT_PRICE_IN=1.0  OSQF_CHAT_PRICE_OUT=5.0  ($/Mtok)
      OSQF_CHAT_STATE (default /var/lib/osqf-mcp)   OSQF_CHAT_CACHE_TTL (default 86400)
      OSQF_PAGES_DIR (default /opt/osqf-mcp/pages)  OSQF_CHAT_BASE_URL
+     OSQF_LAB_DIR (set = mount the experimental /lab, see lab.py; unset = no /lab)
 """
 from __future__ import annotations
 
@@ -36,9 +37,9 @@ from collections import deque
 from pathlib import Path
 
 from starlette.applications import Starlette
-from starlette.responses import (FileResponse, HTMLResponse, JSONResponse, Response,
-                                 StreamingResponse)
-from starlette.routing import Route
+from starlette.responses import (FileResponse, HTMLResponse, JSONResponse, RedirectResponse,
+                                 Response, StreamingResponse)
+from starlette.routing import Mount, Route
 
 from . import server as S
 from .serve_http import _load_token_table
@@ -597,6 +598,7 @@ body.demo{font-size:20px}
 Code + data: <a href="https://github.com/travisjakel/osqf-archive" style="color:var(--acc)">github.com/travisjakel/osqf-archive</a></p>
 <p>Built by Travis S. Jakel. Unofficial: not affiliated with or endorsed by the osQF conference.
 <a href="https://github.com/travisjakel/osqf-archive/blob/main/CITATION.cff" style="color:var(--acc)">How to cite</a></p>
+<p id="labln" hidden><a href="/lab/" style="color:var(--acc)">Run the R code from the slides in your browser (lab, experimental)</a></p>
 <div id="ex">
 <span class="exlabel">Try one:</span>
 <span class="ex" role="button" tabindex="0">Who are the recurring experts on portfolio optimization?</span>
@@ -611,6 +613,10 @@ const P=new URLSearchParams(location.search);
 if(P.get('demo'))document.body.classList.add('demo');
 let TOK=P.get('t')||localStorage.getItem('osqf_t')||'';
 if(P.get('t'))localStorage.setItem('osqf_t',P.get('t'));
+// show the lab link only to tokens the lab admits (404 when no lab is mounted);
+// credentials omitted so a lab cookie from an earlier visit cannot answer for TOK
+if(TOK)fetch('/lab/api/config?t='+encodeURIComponent(TOK),{credentials:'omit'}).then(r=>{if(!r.ok)return;
+const p=document.getElementById('labln');p.querySelector('a').href='/lab/?t='+encodeURIComponent(TOK);p.hidden=false}).catch(()=>{});
 const log=document.getElementById('log'),q=document.getElementById('q'),go=document.getElementById('go');
 const hist=[];
 function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;')}
@@ -740,6 +746,24 @@ async def page(request):
     return HTMLResponse(PAGE)
 
 
+def _lab_routes() -> list:
+    """Experimental /lab (lab.py): run slide code in the browser. Only when
+    OSQF_LAB_DIR is set, so a deploy of this file changes nothing until then."""
+    lab_dir = os.environ.get("OSQF_LAB_DIR")
+    if not lab_dir:
+        return []
+    from . import lab
+    sub = lab.build_app(lab_dir, _auth_label,
+                        webr_dir=os.environ.get("OSQF_LAB_WEBR_DIR"),
+                        repo_dir=os.environ.get("OSQF_LAB_REPO_DIR"),
+                        labels=os.environ.get("OSQF_LAB_LABELS"))
+
+    async def to_slash(request):
+        q = request.url.query
+        return RedirectResponse("/lab/" + (f"?{q}" if q else ""))
+    return [Route("/lab", to_slash), Mount("/lab", app=sub)]
+
+
 app = Starlette(routes=[
     Route("/chat", page),
     Route("/chat/", page),
@@ -747,6 +771,7 @@ app = Starlette(routes=[
     Route("/chat/api/handoff", handoff, methods=["POST"]),
     Route("/chat/page/{slug}/{page}", page_img),
     Route("/chat/health", health),
+    *_lab_routes(),
 ])
 
 

@@ -5,6 +5,11 @@ description: "Which tool to reach for when extracting content from documents (PD
 timestamp: 2026-07-08T00:00:00Z
 tags: [ops, ocr, vlm, pixelrag, osqf]
 status: active
+verified:
+  - by: machine:wiki_dream
+    at: 2026-11-07T05:19:18Z
+    checked: [links]
+stale_after: 2026-10-06T00:00:00Z
 ---
 
 # OCR / VLM Conditions of Use — document text & visual extraction
@@ -17,6 +22,10 @@ Which tool to reach for when getting content out of documents (PDFs, decks, scan
 > OCR layer at all — and holds the per-page economics: the born-digital bypass, the finding that
 > vision-direct costs about the same as OCR-plus-text, and OCR's real job as the **provenance** layer
 > (bounding boxes for field-level exception triage) rather than the extraction layer.
+>
+> **Assessed, not adopted (2026-10-22):** NVIDIA Nemotron-3.5-Parse (0.6B, text + layout boxes, no
+> handwriting). A fourth bake-off arm was declined; fit, bar to switch and revisit triggers are in
+> [[nemotron_35_retrieval_models]].
 
 ## Decision matrix
 

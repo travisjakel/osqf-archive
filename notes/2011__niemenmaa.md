@@ -2,7 +2,7 @@
 type: Talk
 title: Benchmarking Parallel Loops Without Data Dependency in R
 description: Benchmarking parallel loops in R and predicting index returns using technical indicators
-timestamp: "2026-09-17T00:00:00Z"
+timestamp: "2026-11-10T00:00:00Z"
 year: 2011
 date: ~
 speaker: Niemenmaa
@@ -15,7 +15,11 @@ file_local: "./_cache/files/2011/2011__niemenmaa.ppt"
 slug: 2011__niemenmaa
 status: archived
 tags: [osqf, 2011, niemenmaa, parallel_computing_r]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-09-17T21:58:16Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+verified:
+  - by: machine:dream
+    at: 2026-11-10T16:56:14Z
+    checked: [links]
 ---
 
 # Benchmarking Parallel Loops Without Data Dependency in R

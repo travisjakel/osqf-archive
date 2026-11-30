@@ -1,12 +1,17 @@
 ---
 type: Speaker
 title: "Speaker: William Foote"
-timestamp: "2026-09-17T00:00:00Z"
+timestamp: "2026-11-10T00:00:00Z"
+status: archived
 speaker: William Foote
 speaker_slug: william_foote
 n_talks: 2
 tags: [osqf, speaker, william_foote]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-09-17T21:58:16Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+verified:
+  - by: machine:dream
+    at: 2026-11-10T16:56:14Z
+    checked: [links]
 ---
 
 # Speaker: William Foote

@@ -2,7 +2,7 @@
 type: Talk
 title: "Yesterday, Today and TomorrowA Trip Through Computational Finance"
 description: "John Bollinger discusses the historical evolution of computational finance, from early mainframes to modern tools like Python and R."
-timestamp: "2026-09-17T00:00:00Z"
+timestamp: "2026-11-10T00:00:00Z"
 year: 2011
 date: ~
 speaker: Bollinger
@@ -15,7 +15,11 @@ file_local: "./_cache/files/2011/2011__bollinger.ppt"
 slug: 2011__bollinger
 status: archived
 tags: [osqf, 2011, bollinger]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-09-17T21:58:16Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+verified:
+  - by: machine:dream
+    at: 2026-11-10T16:56:14Z
+    checked: [links]
 ---
 
 # Yesterday, Today and TomorrowA Trip Through Computational Finance

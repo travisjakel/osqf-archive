@@ -2,7 +2,7 @@
 type: Talk
 title: Asset Allocation with Higher Order Moments and Factor Models
 description: Asset allocation using higher-order moments and factor models to address non-normal returns and the curse of dimensionality in portfolio optimization.
-timestamp: "2026-09-17T00:00:00Z"
+timestamp: "2026-11-10T00:00:00Z"
 year: 2014
 date: ~
 speaker: Kris Boudt
@@ -15,7 +15,11 @@ file_local: "./_cache/files/2014/2014__kris_boudt.pdf"
 slug: 2014__kris_boudt
 status: archived
 tags: [osqf, 2014, kris_boudt, asset_allocation]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-09-17T21:58:16Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+verified:
+  - by: machine:dream
+    at: 2026-11-10T16:56:14Z
+    checked: [links]
 ---
 
 # Asset Allocation with Higher Order Moments and Factor Models

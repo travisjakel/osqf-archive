@@ -2,7 +2,7 @@
 type: Talk
 title: RblpapiConnecting R to the data service that shall not be named
 description: "The Rblpapi package provides an R interface to a major financial data service, rewritten to use Rcpp instead of Java and hosted on GitHub."
-timestamp: "2026-09-17T00:00:00Z"
+timestamp: "2026-11-10T00:00:00Z"
 year: 2015
 date: ~
 speaker: Dirk Eddelbuettel
@@ -15,7 +15,11 @@ file_local: "./_cache/files/2015/2015__dirk_eddelbuettel_2.pdf"
 slug: 2015__dirk_eddelbuettel_2
 status: archived
 tags: [osqf, 2015, dirk_eddelbuettel, r_package_development, rcpp]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-09-17T21:58:16Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+verified:
+  - by: machine:dream
+    at: 2026-11-10T16:56:14Z
+    checked: [links]
 ---
 
 # RblpapiConnecting R to the data service that shall not be named

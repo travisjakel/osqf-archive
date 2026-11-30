@@ -2,7 +2,7 @@
 type: Talk
 title: Matrix MetricsNetwork-Based Systemic Risk Scoring
 description: Analyzing network-based systemic risk scoring using graph theory and co-lending data from financial institutions
-timestamp: "2026-09-17T00:00:00Z"
+timestamp: "2026-11-10T00:00:00Z"
 year: 2015
 date: ~
 speaker: Sanjiv Das
@@ -15,7 +15,11 @@ file_local: "./_cache/files/2015/2015__sanjiv_das_2.pdf"
 slug: 2015__sanjiv_das_2
 status: archived
 tags: [osqf, 2015, sanjiv_das]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-09-17T21:58:16Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+verified:
+  - by: machine:dream
+    at: 2026-11-10T16:56:14Z
+    checked: [links]
 ---
 
 # Matrix MetricsNetwork-Based Systemic Risk Scoring

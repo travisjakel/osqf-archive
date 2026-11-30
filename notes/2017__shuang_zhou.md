@@ -2,7 +2,7 @@
 type: Talk
 title: A Nonparametric Estimate of the Risk-Neutral Density and Its Applications
 description: The talk presents a nonparametric method for estimating risk-neutral density and applies it to pricing variance swaps and identifying investment opportunities.
-timestamp: "2026-09-17T00:00:00Z"
+timestamp: "2026-11-10T00:00:00Z"
 year: 2017
 date: ~
 speaker: Shuang Zhou
@@ -15,7 +15,11 @@ file_local: "./_cache/files/2017/2017__shuang_zhou.pdf"
 slug: 2017__shuang_zhou
 status: archived
 tags: [osqf, 2017, shuang_zhou]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-09-17T21:58:16Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+verified:
+  - by: machine:dream
+    at: 2026-11-10T16:56:14Z
+    checked: [links]
 ---
 
 # A Nonparametric Estimate of the Risk-Neutral Density and Its Applications

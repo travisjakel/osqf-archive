@@ -62,6 +62,38 @@ frontmatter <- function(...) {
   paste0("---\n", paste(lines, collapse = "\n"), "\n---\n")
 }
 
+# Dream-written provenance survives a re-render. The dream passes (dream/R/dream_bundle.R,
+# promoted by dream_promote.R) add `verified:` (a YAML list) and `stale_after:` to pages; this
+# renderer rebuilds frontmatter from the manifest and would drop them, so the previous page's
+# block is carried over verbatim (2026-11-10).
+keep_dream_fm <- function(path) {
+  if (!file.exists(path)) return(character())
+  l <- sub("\r$", "", readLines(path, warn = FALSE, encoding = "UTF-8"))
+  if (!length(l) || l[1] != "---") return(character())
+  end <- which(l[-1] == "---")[1]; if (is.na(end)) return(character())
+  fm <- l[2:end]; keep <- character(); i <- 1L
+  while (i <= length(fm)) {
+    if (grepl("^(verified|stale_after):", fm[i])) {
+      keep <- c(keep, fm[i]); i <- i + 1L
+      while (i <= length(fm) && grepl("^\\s", fm[i])) { keep <- c(keep, fm[i]); i <- i + 1L }
+    } else i <- i + 1L
+  }
+  keep
+}
+# Pages are written as LF bytes. `writeLines(x, path)` opens a TEXT connection, which on Windows
+# turns every "\n" into "\r\n"; the repos store LF blobs (voss_wiki under `* -text`, autocrlf off),
+# so a render produced a whole-file CRLF diff on every page it touched (2026-11-10).
+# force(x) FIRST: `x` is usually `with_kept_fm(body, path)`, which reads the page being replaced;
+# R evaluates arguments lazily, so without the force the "wb" open truncated the file before the
+# read and every carried block came back empty (found 2026-11-10).
+write_lf <- function(x, path) { force(x); con <- file(path, open = "wb"); writeLines(x, con, sep = "\n", useBytes = TRUE); close(con) }
+
+with_kept_fm <- function(body, path) {
+  keep <- keep_dream_fm(path); if (!length(keep)) return(body)
+  # the first "\n---\n" in a rendered page is the closing fence of its frontmatter
+  sub("\n---\n", paste0("\n", paste(keep, collapse = "\n"), "\n---\n"), body, fixed = TRUE)
+}
+
 bullet_list <- function(items, empty_msg = "*(none extracted)*") {
   if (is.null(items) || length(items) == 0) return(empty_msg)
   items <- vapply(items, as.character, character(1))
@@ -367,7 +399,7 @@ n_written <- 0L
 for (i in seq_len(nrow(m_real))) {
   body <- render_note(m_real[i], jsons[[m_real$slug[i]]])
   out_path <- file.path(NOTES_DIR, paste0(m_real$slug[i], ".md"))
-  writeLines(body, out_path, useBytes = TRUE)
+  write_lf(with_kept_fm(body, out_path), out_path)
   n_written <- n_written + 1L
 }
 cat(sprintf("Wrote %d note pages\n", n_written))
@@ -380,7 +412,7 @@ n_yr <- 0L
 for (yr in sort(unique(m$year))) {
   rows <- m[year == yr][order(time_slot, title)]
   body <- paste0(
-    frontmatter(type = "Year", title = paste("OSQF", yr), timestamp = RUN_TS,
+    frontmatter(type = "Year", title = paste("OSQF", yr), timestamp = RUN_TS, status = "archived",
                 year = yr, n_talks = nrow(rows),
                 tags = c("osqf", "year", as.character(yr))),
     "\n# OSQF ", yr, "\n\n",
@@ -401,7 +433,7 @@ for (yr in sort(unique(m$year))) {
       collapse = "\n"),
     "\n"
   )
-  writeLines(body, file.path(YEARS_DIR, sprintf("%d.md", yr)), useBytes = TRUE)
+  { p <- file.path(YEARS_DIR, sprintf("%d.md", yr)); write_lf(with_kept_fm(body, p), p) }
   n_yr <- n_yr + 1L
 }
 cat(sprintf("Wrote %d year pages\n", n_yr))
@@ -414,7 +446,7 @@ for (sp in unique(spk_rows$speaker_slug)) {
   display <- rows$speaker_raw[1]
   body <- paste0(
     frontmatter(type = "Speaker", title = paste("Speaker:", display),
-                timestamp = RUN_TS,
+                timestamp = RUN_TS, status = "archived",
                 speaker = display, speaker_slug = sp,
                 n_talks = nrow(rows),
                 tags = c("osqf", "speaker", sp)),
@@ -426,7 +458,7 @@ for (sp in unique(spk_rows$speaker_slug)) {
           collapse = "\n"),
     "\n"
   )
-  writeLines(body, file.path(SPK_DIR, sprintf("%s.md", sp)), useBytes = TRUE)
+  { p <- file.path(SPK_DIR, sprintf("%s.md", sp)); write_lf(with_kept_fm(body, p), p) }
   n_sp <- n_sp + 1L
 }
 cat(sprintf("Wrote %d speaker pages\n", n_sp))
@@ -441,7 +473,7 @@ write_rollup <- function(out_dir, key_norm, kind, pairs_dt, slug_col) {
   body <- paste0(
     frontmatter(type = tools::toTitleCase(kind),
                 title = paste0(tools::toTitleCase(kind), ": ", display),
-                timestamp = RUN_TS,
+                timestamp = RUN_TS, status = "archived",
                 key = display, kind = kind,
                 n_talks = nrow(rows),
                 tags = c("osqf", kind, slugify(display))),
@@ -453,8 +485,7 @@ write_rollup <- function(out_dir, key_norm, kind, pairs_dt, slug_col) {
           collapse = "\n"),
     "\n"
   )
-  writeLines(body, file.path(out_dir, sprintf("%s.md", slugify(display))),
-             useBytes = TRUE)
+  { p <- file.path(out_dir, sprintf("%s.md", slugify(display))); write_lf(with_kept_fm(body, p), p) }
 }
 
 n_tp <- 0L
@@ -534,7 +565,7 @@ rare_method_block <- if (length(rare_methods) == 0) "" else paste0(
 
 index_body <- paste0(
   frontmatter(type = "Index", title = "OSQF Conference Wiki — Index",
-              timestamp = RUN_TS,
+              timestamp = RUN_TS, status = "archived",
               n_talks = nrow(m),
               n_with_file = sum(!is.na(m$file_local) & m$download_status == "ok"),
               tags = c("osqf", "index")),
@@ -549,7 +580,7 @@ index_body <- paste0(
   "## Top topics\n", topic_tbl, rare_topic_block, "\n",
   "## Top methods\n", method_tbl, rare_method_block, "\n"
 )
-writeLines(index_body, file.path(WIKI_ROOT, "index.md"), useBytes = TRUE)
+write_lf(index_body, file.path(WIKI_ROOT, "index.md"))
 cat("Wrote index.md\n")
 
 # ---- log.md -----------------------------------------------------------------
@@ -562,7 +593,7 @@ log_entry <- sprintf(
 existing <- if (file.exists(log_path)) readLines(log_path, warn = FALSE) else character()
 header <- if (length(existing) == 0)
   c("# OSQF Wiki — Activity Log", "") else character()
-writeLines(c(header, log_entry, existing), log_path, useBytes = TRUE)
+write_lf(c(header, log_entry, existing), log_path)
 cat("Appended log.md entry\n")
 
 cat("\n== Done ==\n")

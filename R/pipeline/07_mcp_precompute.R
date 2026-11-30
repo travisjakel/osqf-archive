@@ -13,6 +13,13 @@
 #'   about_info     build metadata
 #'   + a DuckDB FTS index over chunks.text (zero-model BM25 fallback)
 #'
+#' The build machine must not appear in the file. Chunk text is copied with the
+#' wiki root rewritten to "." (the notes' "- Local:" line carries an absolute
+#' path), and section 10 scans every text column of the finished db for this
+#' machine's user name, host name, home directory and wiki root. A hit deletes
+#' the db and stops: the release db is a published artifact that the export
+#' gate in 90_export_public.R never reads.
+#'
 #' PPR design mirrors assoc.R (entity-only graph, IDF edge weights, lift over
 #' uniform-restart baseline, 2-hop neighbourhood restriction).
 #'
@@ -53,12 +60,29 @@ con <- dbConnect(duckdb::duckdb(), OUT_DB)
 dbExecute(con, "INSTALL vss; LOAD vss;")
 dbExecute(con, "SET hnsw_enable_experimental_persistence = true;")
 dbExecute(con, sprintf("ATTACH '%s' AS live (READ_ONLY)", normalizePath(LIVE_DB, winslash = "/")))
-for (tb in c("chunks", "paper_chunks")) {
+# The live notes' "- Local:" line holds the deck's absolute path on the build
+# machine, and the Source chunk carries it. Rewrite the wiki root to "." on the
+# way in (both slash styles), the same rewrite the export applies to notes/, so
+# the text is clean BEFORE the HNSW and FTS indexes are built over it.
+root_fwd <- normalizePath(ROOT, winslash = "/", mustWork = TRUE)
+root_bck <- gsub("/", "\\", root_fwd, fixed = TRUE)
+# paper_chunks exists only once 06_harvest_papers.R has run; run_all.R does not
+# run it, so a fresh clone's db has chunks alone and that is a valid build.
+live_tabs <- dbGetQuery(con, "SELECT table_name FROM duckdb_tables() WHERE database_name = 'live'")$table_name
+stopifnot("chunks" %in% live_tabs)
+if (!"paper_chunks" %in% live_tabs) cat("paper_chunks  not in the live db (06_harvest_papers.R not run); skipped\n")
+for (tb in intersect(c("chunks", "paper_chunks"), live_tabs)) {
   ddl <- dbGetQuery(con, sprintf(
     "SELECT sql FROM duckdb_tables() WHERE database_name = 'live' AND table_name = '%s'", tb))$sql
   stopifnot(length(ddl) == 1L)
   dbExecute(con, ddl)
-  dbExecute(con, sprintf("INSERT INTO main.%s SELECT * FROM live.%s", tb, tb))
+  dbExecute(con, sprintf(
+    "INSERT INTO main.%s SELECT * REPLACE (replace(replace(text, ?, '.'), ?, '.') AS text) FROM live.%s",
+    tb, tb), params = list(root_fwd, root_bck))
+  n_rw <- dbGetQuery(con, sprintf(
+    "SELECT count(*) n FROM live.%s WHERE contains(text, ?) OR contains(text, ?)", tb),
+    params = list(root_fwd, root_bck))$n
+  cat(sprintf("%-13s %d rows had the wiki root rewritten to '.'\n", tb, n_rw))
   dbExecute(con, sprintf("CREATE INDEX %s_emb_idx ON %s USING HNSW (embedding) WITH (metric = 'cosine')", tb, tb))
   n_live <- dbGetQuery(con, sprintf("SELECT count(*) n FROM live.%s", tb))$n
   n_out  <- dbGetQuery(con, sprintf("SELECT count(*) n FROM main.%s", tb))$n
@@ -138,6 +162,8 @@ related <- rbindlist(lapply(talk_nodes, function(tn) {
   data.table(slug = sub("^talk:", "", tn), rank = seq_len(nrow(r)),
              related_slug = sub("^talk:", "", r$name), lift = round(r$lift, 2))
 }))
+if (!nrow(related)) related <- data.table(slug = character(), rank = integer(),
+                                          related_slug = character(), lift = numeric())
 dbWriteTable(con, "related_talks", related, overwrite = TRUE)
 cat(sprintf("related_talks: %d rows for %d talks\n", nrow(related), uniqueN(related$slug)))
 
@@ -156,6 +182,10 @@ experts <- rbindlist(lapply(ent_nodes, function(en) {
   head(agg, 10L)[, .(entity = en, rank = .I, speaker, speaker_slug,
                      score = round(score, 2), n_talks)]
 }))
+# A partial rebuild (one conference year in the manifest) can leave no speaker
+# to rank; write an empty table with the right columns rather than fail.
+if (!nrow(experts)) experts <- data.table(entity = character(), rank = integer(), speaker = character(),
+                                          speaker_slug = character(), score = numeric(), n_talks = integer())
 dbWriteTable(con, "experts", experts, overwrite = TRUE)
 cat(sprintf("experts: %d rows for %d entities\n", nrow(experts), uniqueN(experts$entity)))
 
@@ -188,6 +218,51 @@ setnames(about, c("k", "v"), c("key", "value"))
 dbWriteTable(con, "about_info", about, overwrite = TRUE)
 
 dbExecute(con, "CHECKPOINT")
+
+# ---- 10. BUILD-MACHINE GATE ------------------------------------------------------
+# Every text column of every table in the finished db is searched, lower-cased,
+# for this machine's user name, host name, home directory and wiki root. Nothing
+# is hard-coded: the needles come from the machine running the build, so the gate
+# works for anyone who rebuilds. Names shorter than 4 characters are skipped
+# (a user called "r" would match everything). A hit deletes the db.
+si <- Sys.info()
+home <- normalizePath(path.expand("~"), winslash = "/", mustWork = FALSE)
+needles <- c(user = si[["user"]], host = si[["nodename"]],
+             home = home, home_bck = gsub("/", "\\", home, fixed = TRUE),
+             root = root_fwd, root_bck = root_bck)
+needles <- tolower(needles[nchar(needles) >= 4L])
+needles <- needles[!duplicated(needles)]
+txt_cols <- dbGetQuery(con, "
+  SELECT c.schema_name, c.table_name, c.column_name
+  FROM duckdb_columns() c JOIN duckdb_tables() t
+    ON t.database_name = c.database_name AND t.schema_name = c.schema_name
+   AND t.table_name = c.table_name
+  WHERE c.database_name = current_database() AND c.data_type = 'VARCHAR'
+  ORDER BY 1, 2, 3")
+stopifnot(nrow(txt_cols) > 0L)
+leaks <- list()
+for (i in seq_len(nrow(txt_cols))) {
+  for (nd in names(needles)) {
+    n <- dbGetQuery(con, sprintf(
+      'SELECT count(*) n FROM "%s"."%s" WHERE contains(lower("%s"), ?)',
+      txt_cols$schema_name[i], txt_cols$table_name[i], txt_cols$column_name[i]),
+      params = list(needles[[nd]]))$n
+    if (n > 0) leaks[[length(leaks) + 1L]] <- sprintf(
+      "%s.%s.%s: %d rows contain this machine's %s",
+      txt_cols$schema_name[i], txt_cols$table_name[i], txt_cols$column_name[i], n,
+      sub("_bck$", " (backslash form)", nd))
+  }
+}
+if (length(leaks)) {
+  cat("\n!!! BUILD-MACHINE GATE FAILED -- the release db names the machine that built it:\n")
+  cat(paste0("  ", unlist(leaks), collapse = "\n"), "\n")
+  dbDisconnect(con, shutdown = TRUE)
+  unlink(c(OUT_DB, paste0(OUT_DB, ".wal")))
+  stop("release db deleted. Rewrite the source text in section 1 and re-run.")
+}
+cat(sprintf("BUILD-MACHINE GATE PASSED: %d text columns x %d needles, 0 hits.\n",
+            nrow(txt_cols), length(needles)))
+
 cat(sprintf("\nDONE: %s (%.1f MB)\n", OUT_DB, file.size(OUT_DB) / 2^20))
 for (t in dbGetQuery(con, "SHOW TABLES")$name)
   cat(sprintf("  %-16s %8d rows\n", t,

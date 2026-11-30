@@ -1,11 +1,12 @@
 ---
 type: Index
 title: OSQF Conference Wiki — Index
-timestamp: "2026-09-17T00:00:00Z"
+timestamp: "2026-11-10T00:00:00Z"
+status: archived
 n_talks: 626
 n_with_file: 468
 tags: [osqf, index]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-09-17T21:58:16Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
 ---
 
 # OSQF Conference Wiki — Index

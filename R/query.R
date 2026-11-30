@@ -7,7 +7,17 @@
 #   osqf_query("market microstructure", filter = list(year = 2024:2025))
 #   osqf_query("matrix profile", filter = list(method = "matrix profile"))
 #   osqf_query("FIX protocol parsing", filter = list(file_format = "html"))
+#   osqf_query("realized volatility forecasting", rerank = "none")
 #   osqf_show(res, n = 5)
+#
+# RERANKING. nomic retrieves the hits and rerank_rows() (from the rerank file
+# sourced below) may reorder the first `candidates` of them before the top k are
+# returned. rerank = "none" is the nomic order. Env OSQF_WIKI_RERANK sets the
+# default. A reranker that is missing or fails gives the nomic order with a
+# warning, never an error; attr(res, "rerank") says what ran. `score` stays the
+# nomic cosine; a reranked result adds `rerank_score`, and `nomic_rank` is always
+# there.
+#
 
 suppressPackageStartupMessages({
   library(data.table)
@@ -23,8 +33,12 @@ suppressPackageStartupMessages({
 # the endpoint from LLM_LOCAL_BACKEND / LLM_EMBED_URL / OLLAMA_URL instead of
 # hard-coding Ollama's /api/embeddings, which llama-swap does not serve.
 source("R/embed_local.R")   # embed_one/embed_texts: one transport, 768d
+source("R/rerank.R")        # rerank_fetch_n(), rerank_rows(): the reranking step
 
 `%||%` <- function(a, b) if (is.null(a) || length(a) == 0) b else a
+
+.OSQF_RERANK       <- Sys.getenv("OSQF_WIKI_RERANK", "none")
+.OSQF_RERANK_CHARS <- 1200L   # per-candidate text the reranker sees (what the evals measured)
 
 .OSQF_ROOT      <- "."
 .OSQF_DB        <- file.path(.OSQF_ROOT, "embeddings", "notes.duckdb")
@@ -63,7 +77,11 @@ source("R/embed_local.R")   # embed_one/embed_texts: one transport, 768d
 #' @param k integer top-k chunks to return (default 10).
 #' @param filter named list. Filterable: year, speaker_slug, file_format,
 #'   status. Plus topic / method which JOIN against talk_tags.
-osqf_query <- function(query, k = 10L, filter = list()) {
+#' @param rerank reranker backend; default from env OSQF_WIKI_RERANK. "none" = nomic order.
+#' @param candidates how many nomic hits the reranker reorders (>= k).
+osqf_query <- function(query, k = 10L, filter = list(), rerank = .OSQF_RERANK,
+                       candidates = 20L) {
+  n_fetch <- rerank_fetch_n(rerank, k, candidates)
   emb <- .osqf_embed(query)
   emb_str <- paste0("[", paste(sprintf("%.7g", emb), collapse = ","), "]::FLOAT[768]")
 
@@ -114,27 +132,31 @@ osqf_query <- function(query, k = 10L, filter = list()) {
       chunk_id, slug, section,
       array_cosine_similarity(embedding, %s) AS score,
       year, speaker, speaker_slug, file_format, status,
-      substr(text, 1, 400) AS snippet
+      substr(text, 1, 400) AS snippet,
+      text
     FROM chunks
     WHERE 1=1 %s %s %s
     ORDER BY score DESC
     LIMIT %d;",
-    emb_str, .osqf_filter_sql(filter), year_clause, tag_clause, as.integer(k))
+    emb_str, .osqf_filter_sql(filter), year_clause, tag_clause, n_fetch)
 
   res <- as.data.table(dbGetQuery(con, sql))
   if (nrow(res) > 0) {
     res[, note_path := file.path(.OSQF_NOTES, paste0(slug, ".md"))]
     res[, score := round(score, 3)]
   }
-  res[]
+  # The archive is PUBLIC conference talks, so a cloud backend is allowed (allow_cloud).
+  rerank_rows(res, query, rerank, k, chars = .OSQF_RERANK_CHARS, allow_cloud = TRUE, who = "osqf_query")
 }
 
 #' Print osqf_query result in a human-readable format.
 osqf_show <- function(res, n = 5) {
   if (nrow(res) == 0) { cat("No results.\n"); return(invisible()) }
   for (i in seq_len(min(n, nrow(res)))) {
-    cat(sprintf("\n[%d] %s — %s  (%.3f)\n",
-                i, res$year[i], res$slug[i], res$score[i]))
+    cat(sprintf("\n[%d] %s — %s  (%.3f%s)\n",
+                i, res$year[i], res$slug[i], res$score[i],
+                if ("rerank_score" %in% names(res))
+                  sprintf(", rerank %.3f, nomic #%d", res$rerank_score[i], res$nomic_rank[i]) else ""))
     cat(sprintf("    %s — fmt=%s — status=%s\n",
                 res$speaker[i], res$file_format[i], res$status[i]))
     cat(sprintf("    section: ## %s\n", res$section[i]))

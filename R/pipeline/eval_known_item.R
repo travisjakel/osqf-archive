@@ -40,7 +40,9 @@ talk_rank <- function(hits, gold) {
 
 ## ---- arm 1: semantic ---------------------------------------------------------
 sem_rank <- vapply(seq_len(nrow(Q)), function(i) {
-  h <- tryCatch(osqf_query(Q$query[i], k = K), error = function(e) NULL)
+  # rerank = "none": this arm measures the nomic index itself (osqf_query reranks
+  # by default since 2026-10-23).
+  h <- tryCatch(osqf_query(Q$query[i], k = K, rerank = "none"), error = function(e) NULL)
   talk_rank(h, Q$gold_slugs[i])
 }, integer(1))
 

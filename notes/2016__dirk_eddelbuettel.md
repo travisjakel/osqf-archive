@@ -2,7 +2,7 @@
 type: Talk
 title: Introduction to Rcpp and RcppArmadillo
 description: Tutorial on using Rcpp and RcppArmadillo for integrating C++ with R
-timestamp: "2026-09-17T00:00:00Z"
+timestamp: "2026-11-10T00:00:00Z"
 year: 2016
 date: ~
 speaker: Dirk Eddelbuettel
@@ -15,7 +15,11 @@ file_local: "./_cache/files/2016/2016__dirk_eddelbuettel.pdf"
 slug: 2016__dirk_eddelbuettel
 status: archived
 tags: [osqf, 2016, dirk_eddelbuettel, rcpp_integration]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-09-17T21:58:16Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+verified:
+  - by: machine:dream
+    at: 2026-11-10T16:56:14Z
+    checked: [links]
 ---
 
 # Introduction to Rcpp and RcppArmadillo

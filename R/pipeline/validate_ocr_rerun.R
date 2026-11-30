@@ -18,7 +18,7 @@ source("./R/query.R")
 for (q in c("oil prices housing market Houston",
             "adverse selection health insurance",
             "order book microstructure liquidity")) {
-  r <- osqf_query(q, k = 3)
+  r <- osqf_query(q, k = 3, rerank = "none")   # validates the nomic index itself
   cat(sprintf("\nQ: %s\n", q))
   print(r[, .(slug, section, score = round(score, 3))])
 }

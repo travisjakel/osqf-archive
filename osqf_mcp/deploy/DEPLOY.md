@@ -91,6 +91,41 @@ to web JPEGs with `deploy/downsample_pages.py`, then ship
 `osqf-chat`. Without the directory the chat still works — `show_page`
 just reports no images.
 
+## 6b. Optional: experimental `/lab` (run slide code in the browser)
+
+`osqf_mcp/lab.py` + `lab.html`, mounted by the chat service only when
+`OSQF_LAB_DIR` is set. R runs in webR inside the visitor's tab; this box
+serves static files and executes nothing. Everything under `/lab`, including
+webR and the package mirror, needs a chat token: `?t=` on first visit sets an
+HttpOnly cookie (path `/lab`) that webR's worker then carries.
+
+Files under `/opt/osqf-mcp/lab/` (owner osqf, read-only to the service):
+
+| path | from (workstation) |
+|---|---|
+| `index.json`, `talks/`, `xts_lag_shim.R` | `_cache/lab/` (`scripts/10_lab_bundle.R`, then `scripts/11_lab_browser_gate.R`) |
+| `webr/` | `scripts/webr/node_modules/webr/dist` (pinned 0.6.0) |
+| `repo/` | `_cache/code/wasm_repo_mirror` (the packages the verification used) |
+
+Append to `/etc/osqf-chat.env`, then `systemctl restart osqf-chat`:
+
+```
+OSQF_LAB_DIR=/opt/osqf-mcp/lab
+OSQF_LAB_REPO_DIR=/opt/osqf-mcp/lab/repo
+OSQF_LAB_LABELS=lab,travis
+```
+
+Ship only a bundle the browser gate has passed: `index.json` → `meta.browser_gate.scope`
+must read `all talks`. 10 verifies in webR under Node, which can reach the network and
+does not use the page's install path; the gate runs everything through the page itself
+in Chrome. Ship `lab.html` with the same bundle, since the gate tested that pair.
+
+`OSQF_LAB_LABELS` limits the lab to those token labels (unset = every
+token). Mint a lab token with `gen_token.sh lab`. Caddy needs the `@lab`
+route that `setup.sh` writes (`encode` takes R.wasm from 18 MB to about 12 MB). To
+take the lab down, remove the three lines and restart `osqf-chat`; `/chat`
+is unaffected either way.
+
 ## 7. Teardown
 
 Delete the Lightsail instance and release the static IP (a detached static

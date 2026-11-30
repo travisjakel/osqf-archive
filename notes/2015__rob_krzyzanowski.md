@@ -2,7 +2,7 @@
 type: Talk
 title: Building Better Credit Models through Deployable Analytics in R
 description: Bridging the gap between complex credit models and production-ready solutions using deployable analytics in R.
-timestamp: "2026-09-17T00:00:00Z"
+timestamp: "2026-11-10T00:00:00Z"
 year: 2015
 date: ~
 speaker: Rob Krzyzanowski
@@ -15,7 +15,11 @@ file_local: "./_cache/files/2015/2015__rob_krzyzanowski.pptx"
 slug: 2015__rob_krzyzanowski
 status: archived
 tags: [osqf, 2015, rob_krzyzanowski]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-09-17T21:58:16Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+verified:
+  - by: machine:dream
+    at: 2026-11-10T16:56:14Z
+    checked: [links]
 ---
 
 # Building Better Credit Models through Deployable Analytics in R

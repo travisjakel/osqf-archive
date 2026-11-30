@@ -2,7 +2,7 @@
 type: Talk
 title: "A Cunning Plan: The Lambda Calculus, Lisp, Scheme, and R"
 description: "The talk explores the implementation of lambda calculus and functional programming concepts in R, Lisp, Scheme, and Haskell, with practical examples like the Fibonacci sequence."
-timestamp: "2026-09-17T00:00:00Z"
+timestamp: "2026-11-10T00:00:00Z"
 year: 2024
 date: ~
 speaker: Thomas Harte
@@ -15,7 +15,11 @@ file_local: "./_cache/files/2024/2024__thomas_harte.pdf"
 slug: 2024__thomas_harte
 status: archived
 tags: [osqf, 2024, thomas_harte, functional_programming]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-09-17T21:58:16Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+verified:
+  - by: machine:dream
+    at: 2026-11-10T16:56:14Z
+    checked: [links]
 ---
 
 # A Cunning Plan: The Lambda Calculus, Lisp, Scheme, and R

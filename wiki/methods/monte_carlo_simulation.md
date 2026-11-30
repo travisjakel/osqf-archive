@@ -1,12 +1,17 @@
 ---
 type: Method
 title: "Method: monte carlo simulation"
-timestamp: "2026-09-17T00:00:00Z"
+timestamp: "2026-11-10T00:00:00Z"
+status: archived
 key: monte carlo simulation
 kind: method
 n_talks: 6
 tags: [osqf, method, monte_carlo_simulation]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-09-17T21:58:16Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+verified:
+  - by: machine:dream
+    at: 2026-11-10T16:56:14Z
+    checked: [links]
 ---
 
 # Method: monte carlo simulation

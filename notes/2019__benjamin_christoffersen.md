@@ -2,7 +2,7 @@
 type: Talk
 title: "Modeling Frailty Correlated Defaults: An Application of the dynamic hazard Package"
 description: ~
-timestamp: "2026-09-17T00:00:00Z"
+timestamp: "2026-11-10T00:00:00Z"
 year: 2019
 date: ~
 speaker: Benjamin Christoffersen
@@ -15,7 +15,11 @@ file_local: "./_cache/files/2019/2019__benjamin_christoffersen.NA"
 slug: 2019__benjamin_christoffersen
 status: no_file
 tags: [osqf, 2019, benjamin_christoffersen]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-09-17T21:58:16Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+verified:
+  - by: machine:dream
+    at: 2026-11-10T16:56:14Z
+    checked: [links]
 ---
 
 # Modeling Frailty Correlated Defaults: An Application of the dynamic hazard Package

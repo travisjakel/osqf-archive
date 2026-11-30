@@ -17,6 +17,8 @@ suppressPackageStartupMessages({
 # same 768 dims; the endpoint comes from LLM_LOCAL_BACKEND / LLM_EMBED_URL /
 # OLLAMA_URL rather than being hard-coded to Ollama's /api/embeddings.
 source("R/embed_local.R")   # embed_one/embed_texts: one transport, 768d
+source("R/wiki_index_exclude.R")   # navigation sections kept out of the index (See also, Source, ...)
+source("R/wiki_card.R")            # one header-only Card chunk per note (archive wikis)
 
 source("R/pipeline/00_helpers.R")
 
@@ -119,6 +121,11 @@ if (length(md_files) == 0) {
 # just re-embeds in place.
 FORCE <- nzchar(Sys.getenv("OSQF_EMBED_FORCE", "")) ||
          "--force" %in% commandArgs(trailingOnly = TRUE)
+# Drop the navigation/tag sections (lib/wiki_index_exclude.R) BEFORE reading
+# what is stored, so they are never counted as stale orphans (a third of most
+# stores; they would trip the >40% stale guard) and never re-embedded.
+n_excluded <- wiki_index_drop_excluded(con)
+if (n_excluded > 0) cat(sprintf("Dropped %d excluded-section chunks (lib/wiki_index_exclude.R)\n", n_excluded))
 existing <- as.data.table(dbGetQuery(con, "SELECT chunk_id, text_hash FROM chunks"))
 existing_hash <- if (nrow(existing) > 0 && !FORCE)
   setNames(existing$text_hash, existing$chunk_id) else character()
@@ -196,7 +203,13 @@ for (f in md_files) {
   }
 
   chunks <- chunk_by_h2(lines, fm$.body_start)
+  # One header-only Card chunk per note (lib/wiki_card.R): title, people, venue, year,
+  # description -- what a find-that-talk question matches on (osqf known-item MRR
+  # 0.813 -> 0.900 after Voyage, 2026-10-23).
+  card <- wiki_card_text(lines)
+  if (nzchar(card)) chunks <- c(chunks, list(list(section = "Card", text = card)))
   for (ch in chunks) {
+    if (wiki_index_excluded(ch$section)) next   # lib/wiki_index_exclude.R
     txt <- ch$text
     if (nchar(txt) > 4000) txt <- substr(txt, 1, 4000)
     if (nchar(txt) < 30) next

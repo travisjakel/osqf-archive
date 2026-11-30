@@ -24,3 +24,7 @@ build-backend = "setuptools.build_meta"
 
 [tool.setuptools.packages.find]
 include = ["osqf_mcp*"]
+
+[tool.setuptools.package-data]
+# the experimental /lab page (lab.py) reads this next to itself
+osqf_mcp = ["lab.html"]

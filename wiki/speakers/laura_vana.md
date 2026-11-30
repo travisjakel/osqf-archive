@@ -1,12 +1,17 @@
 ---
 type: Speaker
 title: "Speaker: Laura Vana"
-timestamp: "2026-09-17T00:00:00Z"
+timestamp: "2026-11-10T00:00:00Z"
+status: archived
 speaker: Laura Vana
 speaker_slug: laura_vana
 n_talks: 1
 tags: [osqf, speaker, laura_vana]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-09-17T21:58:16Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+verified:
+  - by: machine:dream
+    at: 2026-11-10T16:56:14Z
+    checked: [links]
 ---
 
 # Speaker: Laura Vana

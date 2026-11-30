@@ -2,7 +2,7 @@
 type: Talk
 title: Ex Ante vs. Ex Post Tracking Error
 description: The talk compares ex-ante and ex-post tracking error estimation in direct indexing portfolios with ESG constraints.
-timestamp: "2026-09-17T00:00:00Z"
+timestamp: "2026-11-10T00:00:00Z"
 year: 2023
 date: ~
 speaker: Ilya Kipnis
@@ -15,7 +15,11 @@ file_local: "./_cache/files/2023/2023__ilya_kipnis.pptx"
 slug: 2023__ilya_kipnis
 status: archived
 tags: [osqf, 2023, ilya_kipnis]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-09-17T21:58:16Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+verified:
+  - by: machine:dream
+    at: 2026-11-10T16:56:14Z
+    checked: [links]
 ---
 
 # Ex Ante vs. Ex Post Tracking Error
