@@ -57,7 +57,8 @@ full-text index so search works with zero models.
    notes where every key finding must carry a **verbatim evidence quote**
    validated against the source text (69% corpus pass rate).
 4. **Embeddings** (nomic-embed-text, 768-d) into DuckDB with an HNSW index;
-   4,111 chunks across 462 extracted talks + 440 companion-paper pages.
+   4,111 chunks across 462 extracted talks (a local build can also index
+   harvested companion-paper pages; the release database carries no paper text).
 5. **Pixel layer**: 12,276 page images at 300 dpi, late-interaction
    (ColQwen-style MaxSim) retrieval — for the chart/table questions where all
    text pipelines fail.

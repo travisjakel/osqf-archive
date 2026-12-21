@@ -56,8 +56,11 @@ What this repository and its release assets contain:
 - **Embeddings and indexes** over that derived text.
 - **No original presentation files.** Speaker PDFs and decks are never
   redistributed here; the pipeline downloads them from their public URLs at
-  build time only. The same applies to companion research papers: only
-  page-level text excerpts and links are indexed, and fetched PDFs stay local.
+  build time only. Companion research papers are linked, not included: a
+  local build can index a harvested paper's page text, but no paper text is
+  in this repository or its release assets, and fetched PDFs stay local. (The
+  release databases were re-issued on 2026-12-21 without the page text of 14
+  arXiv papers they had carried.)
 
 The hosted chat at osqf.assetflow.ai additionally shows downsampled images of
 individual slide pages, so a reader can check an answer against the page it
