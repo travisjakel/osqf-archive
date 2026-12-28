@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2017 — [GetHFData: An R package for downloading and aggregating high frequency trading data from Bovespa](../notes/2017__marcelo_perlin.md)
+- 2017 — [GetHFData: An R package for downloading and aggregating high frequency trading data from Bovespa](../../notes/2017__marcelo_perlin.md)
 

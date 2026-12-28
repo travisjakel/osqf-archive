@@ -76,8 +76,8 @@ _2016 · Brian Boonstra_
 *(none extracted)*
 
 ## See also
-- [`years/2016.md`](../years/2016.md)
-- [`speakers/brian_boonstra.md`](../speakers/brian_boonstra.md)
+- [`years/2016.md`](../wiki/years/2016.md)
+- [`speakers/brian_boonstra.md`](../wiki/speakers/brian_boonstra.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=25% (1/4)*

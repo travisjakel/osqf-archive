@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2012 — [Semantic Genomes for Analysis of Large Text Streams](../notes/2012__packard.md)
+- 2012 — [Semantic Genomes for Analysis of Large Text Streams](../../notes/2012__packard.md)
 

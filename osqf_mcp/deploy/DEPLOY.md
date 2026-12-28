@@ -86,7 +86,8 @@ Env knobs (all optional): `OSQF_CHAT_MODEL`, `OSQF_CHAT_DAILY_USD` (default
 `OSQF_CHAT_CACHE_TTL` (86400 s), `OSQF_CHAT_BASE_URL`, `OSQF_PAGES_DIR`.
 
 **Slide-page images** (inline `show_page` viewer): render the pixel corpus
-to web JPEGs with `deploy/downsample_pages.py`, then ship
+to web JPEGs with `deploy/downsample_pages.py`, or draw single decks with
+`deploy/render_deck_pages.py <out> <deck.pdf> ...`, then ship
 `<out>/` (JPEGs + `manifest.json`) to `/opt/osqf-mcp/pages/` and restart
 `osqf-chat`. Without the directory the chat still works — `show_page`
 just reports no images.

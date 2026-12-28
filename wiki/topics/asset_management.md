@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this topic.
 
 ## Talks
-- 2016 — Hsiu-lang Chen — [Do Mutual Funds Exploit Information from Option Prices for Equity Investment?](../notes/2016__hsiu_lang_chen.md)
-- 2016 — Bernhard Pfaff — [Portfolio Selection with Multiple Criteria Objectives](../notes/2016__bernhard_pfaff.md)
+- 2016 — Hsiu-lang Chen — [Do Mutual Funds Exploit Information from Option Prices for Equity Investment?](../../notes/2016__hsiu_lang_chen.md)
+- 2016 — Bernhard Pfaff — [Portfolio Selection with Multiple Criteria Objectives](../../notes/2016__bernhard_pfaff.md)
 

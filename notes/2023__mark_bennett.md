@@ -95,8 +95,8 @@ _2023 · Mark Bennett (NVIDIA)_
 - Deep Learning for Portfolio Optimization. Zihao Zhang, Stefan Zohren, Stephen Roberts (2020), *The Journal of Financial Data Science*. <https://doi.org/10.3905/jfds.2020.1.042> (free copy: <https://arxiv.org/pdf/2005.13665>)
 
 ## See also
-- [`years/2023.md`](../years/2023.md)
-- [`speakers/mark_bennett.md`](../speakers/mark_bennett.md)
+- [`years/2023.md`](../wiki/years/2023.md)
+- [`speakers/mark_bennett.md`](../wiki/speakers/mark_bennett.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*

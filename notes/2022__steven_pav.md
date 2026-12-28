@@ -107,10 +107,10 @@ _2022 · Steven Pav (Opendoor)_
 - A Short Sharpe Course. Steven Pav (2017), *SSRN Electronic Journal*. <https://doi.org/10.2139/ssrn.3036276>
 
 ## See also
-- [`years/2022.md`](../years/2022.md)
-- [`speakers/steven_pav.md`](../speakers/steven_pav.md)
-- [`topics/sharpe_ratio.md`](../topics/sharpe_ratio.md)
-- [`methods/t_statistic.md`](../methods/t_statistic.md)
+- [`years/2022.md`](../wiki/years/2022.md)
+- [`speakers/steven_pav.md`](../wiki/speakers/steven_pav.md)
+- [`topics/sharpe_ratio.md`](../wiki/topics/sharpe_ratio.md)
+- [`methods/t_statistic.md`](../wiki/methods/t_statistic.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=33% (1/3)*

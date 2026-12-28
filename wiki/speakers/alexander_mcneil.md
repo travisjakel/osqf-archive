@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2015 — [R Tools for Understanding Credit Risk Modelling](../notes/2015__alexander_mcneil.md)
+- 2015 — [R Tools for Understanding Credit Risk Modelling](../../notes/2015__alexander_mcneil.md)
 

@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2019 — [Kickoff](../notes/2019__gib_bassett.md)
+- 2019 — [Kickoff](../../notes/2019__gib_bassett.md)
 

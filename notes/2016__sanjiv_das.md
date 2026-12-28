@@ -65,8 +65,8 @@ _2016 · Sanjiv Das_
 *(none extracted)*
 
 ## See also
-- [`years/2016.md`](../years/2016.md)
-- [`speakers/sanjiv_das.md`](../speakers/sanjiv_das.md)
+- [`years/2016.md`](../wiki/years/2016.md)
+- [`speakers/sanjiv_das.md`](../wiki/speakers/sanjiv_das.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=0% (0/3), source=ocr(paddle)*

@@ -19,7 +19,7 @@ verified:
 3 talk(s) discuss this method.
 
 ## Talks
-- 2013 — Ruey Tsay — [Multivariate Processes in R](../notes/2013__ruey_tsay.md)
-- 2023 — Cheng Lu — [Non-Myopic Equity Risk Premium](../notes/2023__cheng_lu.md)
-- 2025 — Lars Kothoff — [mlr3 Pipelines](../notes/2025__lars_kothoff.md)
+- 2013 — Ruey Tsay — [Multivariate Processes in R](../../notes/2013__ruey_tsay.md)
+- 2023 — Cheng Lu — [Non-Myopic Equity Risk Premium](../../notes/2023__cheng_lu.md)
+- 2025 — Lars Kothoff — [mlr3 Pipelines](../../notes/2025__lars_kothoff.md)
 

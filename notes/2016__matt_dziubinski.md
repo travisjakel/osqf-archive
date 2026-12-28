@@ -91,9 +91,9 @@ _2016 · Matt Dziubinski (Aalborg University / CREATES)_
 - Reducing DRAM Latency at Low Cost by Exploiting Heterogeneity. Donghyuk Lee (2016), *arXiv*. <https://arxiv.org/abs/1604.08041> (free copy: <https://arxiv.org/abs/1604.08041>)
 
 ## See also
-- [`years/2016.md`](../years/2016.md)
-- [`speakers/matt_dziubinski.md`](../speakers/matt_dziubinski.md)
-- [`topics/rcpp_optimization.md`](../topics/rcpp_optimization.md)
+- [`years/2016.md`](../wiki/years/2016.md)
+- [`speakers/matt_dziubinski.md`](../wiki/speakers/matt_dziubinski.md)
+- [`topics/rcpp_optimization.md`](../wiki/topics/rcpp_optimization.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=75% (3/4), source=ocr(paddle)*

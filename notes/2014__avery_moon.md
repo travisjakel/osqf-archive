@@ -77,8 +77,8 @@ _2014 · Avery Moon (Wealthfront, Inc.)_
 *(none extracted)*
 
 ## See also
-- [`years/2014.md`](../years/2014.md)
-- [`speakers/avery_moon.md`](../speakers/avery_moon.md)
+- [`years/2014.md`](../wiki/years/2014.md)
+- [`speakers/avery_moon.md`](../wiki/speakers/avery_moon.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3)*

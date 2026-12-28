@@ -72,9 +72,9 @@ _2023 · Hamid Shafiezadeh_
 *(none extracted)*
 
 ## See also
-- [`years/2023.md`](../years/2023.md)
-- [`speakers/hamid_shafiezadeh.md`](../speakers/hamid_shafiezadeh.md)
-- [`topics/financial_data_access.md`](../topics/financial_data_access.md)
+- [`years/2023.md`](../wiki/years/2023.md)
+- [`speakers/hamid_shafiezadeh.md`](../wiki/speakers/hamid_shafiezadeh.md)
+- [`topics/financial_data_access.md`](../wiki/topics/financial_data_access.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3)*

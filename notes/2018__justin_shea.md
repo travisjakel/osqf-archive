@@ -77,8 +77,8 @@ gdp_model <- yth_glm(100*log(GDPC1), h = 8, p = 4)
 - Why You Should Never Use the Hodrick-Prescott Filter. James Hamilton (2017). <https://doi.org/10.3386/w23429>
 
 ## See also
-- [`years/2018.md`](../years/2018.md)
-- [`speakers/justin_shea.md`](../speakers/justin_shea.md)
+- [`years/2018.md`](../wiki/years/2018.md)
+- [`speakers/justin_shea.md`](../wiki/speakers/justin_shea.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*

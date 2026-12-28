@@ -84,10 +84,10 @@ _2015 · Jerzy Pawlowksi (NYU Polytechnic School of Engineering)_
 - Do Realized Skewness and Kurtosis Predict the Cross-Section of Equity Returns? Diego Amaya, Peter Christoffersen, Kris Jacobs et al. (2011), *SSRN Electronic Journal*. <https://doi.org/10.2139/ssrn.1898735> (free copy: <https://doi.org/10.2139/ssrn.2024782>)
 
 ## See also
-- [`years/2015.md`](../years/2015.md)
-- [`speakers/jerzy_pawlowksi.md`](../speakers/jerzy_pawlowksi.md)
-- [`topics/high_frequency_trading.md`](../topics/high_frequency_trading.md)
-- [`methods/garman_klass_volatility_estimator.md`](../methods/garman_klass_volatility_estimator.md)
+- [`years/2015.md`](../wiki/years/2015.md)
+- [`speakers/jerzy_pawlowksi.md`](../wiki/speakers/jerzy_pawlowksi.md)
+- [`topics/high_frequency_trading.md`](../wiki/topics/high_frequency_trading.md)
+- [`methods/garman_klass_volatility_estimator.md`](../wiki/methods/garman_klass_volatility_estimator.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=33% (1/3)*

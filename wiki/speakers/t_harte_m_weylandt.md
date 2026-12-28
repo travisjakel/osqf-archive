@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2016 — [Modern Bayesian Tools for Time Series Analysis](../notes/2016__t_harte_m_weylandt.md)
+- 2016 — [Modern Bayesian Tools for Time Series Analysis](../../notes/2016__t_harte_m_weylandt.md)
 

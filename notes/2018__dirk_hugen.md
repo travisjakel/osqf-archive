@@ -86,8 +86,8 @@ _2018 · Dirk Hugen_
 - tseries package (garch function)
 
 ## See also
-- [`years/2018.md`](../years/2018.md)
-- [`speakers/dirk_hugen.md`](../speakers/dirk_hugen.md)
+- [`years/2018.md`](../wiki/years/2018.md)
+- [`speakers/dirk_hugen.md`](../wiki/speakers/dirk_hugen.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=75% (3/4), source=ocr(paddle)*

@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2010 — [GPU Programming with R](../notes/2010__seligman.md)
+- 2010 — [GPU Programming with R](../../notes/2010__seligman.md)
 

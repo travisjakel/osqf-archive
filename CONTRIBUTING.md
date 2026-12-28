@@ -11,7 +11,7 @@ talk already filled in. You need a GitHub account.
 
 What helps most:
 
-- **Slides.** About 150 talks have a page but no slides.
+- **Slides.** About 100 talks have a page but no slides.
 - **Papers that came out of talks.** The archive does not name any yet. If your
   talk became a paper, its DOI is enough.
 - **Wrong papers.** The lists of papers the slides cite were matched

@@ -82,9 +82,9 @@ _2016 · Dirk Eddelbuettel (Ketchum Trading, Debian, and R Projects)_
 - RcppArmadillo in Comp Stat & Data Analys
 
 ## See also
-- [`years/2016.md`](../years/2016.md)
-- [`speakers/dirk_eddelbuettel.md`](../speakers/dirk_eddelbuettel.md)
-- [`topics/rcpp_integration.md`](../topics/rcpp_integration.md)
+- [`years/2016.md`](../wiki/years/2016.md)
+- [`speakers/dirk_eddelbuettel.md`](../wiki/speakers/dirk_eddelbuettel.md)
+- [`topics/rcpp_integration.md`](../wiki/topics/rcpp_integration.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3), source=ocr(paddle)*

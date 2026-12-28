@@ -81,8 +81,8 @@ _2024 · Ryan Brown_
 - The Cross-Section of Expected Stock Returns. Eugene F. Fama, Kenneth R. French (1992), *The Journal of Finance*. <https://doi.org/10.2307/2329112> (free copy: <https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/j.1540-6261.1992.tb04398.x>)
 
 ## See also
-- [`years/2024.md`](../years/2024.md)
-- [`speakers/ryan_brown.md`](../speakers/ryan_brown.md)
+- [`years/2024.md`](../wiki/years/2024.md)
+- [`speakers/ryan_brown.md`](../wiki/speakers/ryan_brown.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=33% (1/3), source=ocr(paddle)*

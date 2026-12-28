@@ -66,8 +66,8 @@ _2019 · Yimeng Yin (Center for Policy Research The Rockefeller College, Univers
 *(none extracted)*
 
 ## See also
-- [`years/2019.md`](../years/2019.md)
-- [`speakers/yimeng_yin.md`](../speakers/yimeng_yin.md)
+- [`years/2019.md`](../wiki/years/2019.md)
+- [`speakers/yimeng_yin.md`](../wiki/speakers/yimeng_yin.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (1/1), source=ocr(paddle)*

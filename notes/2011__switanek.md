@@ -71,8 +71,8 @@ _2011 · Switanek (Kellogg School of Management)_
 *(none extracted)*
 
 ## See also
-- [`years/2011.md`](../years/2011.md)
-- [`speakers/switanek.md`](../speakers/switanek.md)
+- [`years/2011.md`](../wiki/years/2011.md)
+- [`speakers/switanek.md`](../wiki/speakers/switanek.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*

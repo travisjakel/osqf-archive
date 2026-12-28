@@ -76,9 +76,9 @@ _2014 · Doug Martin (University of Washington)_
 - Robust Betas In Asset Management. Heiko M. Bailer, Tatiana A. Maravina, R. Douglas Martin (2011), *Oxford Handbooks Online*. <https://doi.org/10.1093/oxfordhb/9780199553433.013.0011> (free copy: <http://dx.doi.org/10.2139/ssrn.4867150>)
 
 ## See also
-- [`years/2014.md`](../years/2014.md)
-- [`speakers/doug_martin.md`](../speakers/doug_martin.md)
-- [`topics/factor_model_comparison.md`](../topics/factor_model_comparison.md)
+- [`years/2014.md`](../wiki/years/2014.md)
+- [`speakers/doug_martin.md`](../wiki/speakers/doug_martin.md)
+- [`topics/factor_model_comparison.md`](../wiki/topics/factor_model_comparison.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=0% (0/3), source=ocr(paddle)*

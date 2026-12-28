@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2010 — [Fast and Flexible Technical Analysis with TTR](../notes/2010__ulrich.md)
+- 2010 — [Fast and Flexible Technical Analysis with TTR](../../notes/2010__ulrich.md)
 

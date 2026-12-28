@@ -73,8 +73,8 @@ _2013 · Vyacheslav Arbuzov (Perm State National Research University)_
 - A.Johansen, O.Ledoit, D.Sornette (JLS)
 
 ## See also
-- [`years/2013.md`](../years/2013.md)
-- [`speakers/vyacheslav_arbuzov.md`](../speakers/vyacheslav_arbuzov.md)
+- [`years/2013.md`](../wiki/years/2013.md)
+- [`speakers/vyacheslav_arbuzov.md`](../wiki/speakers/vyacheslav_arbuzov.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3)*

@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2019 — [Lessons Learned from 10 years of Ultra Low Frequency Finance: Risk Modeling in a Global Reinsurer](../notes/2019__jd_long.md)
+- 2019 — [Lessons Learned from 10 years of Ultra Low Frequency Finance: Risk Modeling in a Global Reinsurer](../../notes/2019__jd_long.md)
 

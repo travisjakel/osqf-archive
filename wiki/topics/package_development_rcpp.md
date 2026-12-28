@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this topic.
 
 ## Talks
-- 2016 — Dirk Eddelbuettel — [Introduction to Rcpp and RcppArmadillo](../notes/2016__dirk_eddelbuettel.md)
-- 2017 — Dirk Eddelbuettel — [Rcpp: From Simple Examples to Machine learning](../notes/2017__dirk_eddelbuettel.md)
+- 2016 — Dirk Eddelbuettel — [Introduction to Rcpp and RcppArmadillo](../../notes/2016__dirk_eddelbuettel.md)
+- 2017 — Dirk Eddelbuettel — [Rcpp: From Simple Examples to Machine learning](../../notes/2017__dirk_eddelbuettel.md)
 

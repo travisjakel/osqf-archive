@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2018 — [Analysis of Predictive Power of Click Data on Fund Flow Using R](../notes/2018__yu_li.md)
+- 2018 — [Analysis of Predictive Power of Click Data on Fund Flow Using R](../../notes/2018__yu_li.md)
 

@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2018 — [Machine Learning with TensorFlow and R](../notes/2018__jj_allaire.md)
+- 2018 — [Machine Learning with TensorFlow and R](../../notes/2018__jj_allaire.md)
 

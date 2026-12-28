@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2017 — [Convex Optimization for High-Dimensional Portfolio Construction](../notes/2017__michael_weylandt.md)
+- 2017 — [Convex Optimization for High-Dimensional Portfolio Construction](../../notes/2017__michael_weylandt.md)
 

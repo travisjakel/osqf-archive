@@ -19,7 +19,7 @@ verified:
 3 talk(s) discuss this topic.
 
 ## Talks
-- 2011 — Belianina — [Solutions from OneTick and R](../notes/2011__belianina.md)
-- 2011 — Iacus — [Statistical Analysis of Financial Time Series and Option Pricing in R](../notes/2011__iacus.md)
-- 2023 — Cyril De Lavergne — [Technology Option Forecasting Ensemble Strategy](../notes/2023__cyril_de_lavergne.md)
+- 2011 — Belianina — [Solutions from OneTick and R](../../notes/2011__belianina.md)
+- 2011 — Iacus — [Statistical Analysis of Financial Time Series and Option Pricing in R](../../notes/2011__iacus.md)
+- 2023 — Cyril De Lavergne — [Technology Option Forecasting Ensemble Strategy](../../notes/2023__cyril_de_lavergne.md)
 

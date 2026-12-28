@@ -75,8 +75,8 @@ _2023 · Oleg Bondarenko (University of Illinois at Chicago)_
 - Chen and Zimmermann (2021)
 
 ## See also
-- [`years/2023.md`](../years/2023.md)
-- [`speakers/oleg_bondarenko.md`](../speakers/oleg_bondarenko.md)
+- [`years/2023.md`](../wiki/years/2023.md)
+- [`speakers/oleg_bondarenko.md`](../wiki/speakers/oleg_bondarenko.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=33% (1/3), source=ocr(paddle)*

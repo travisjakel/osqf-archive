@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2017 — [partialCI: An R package for the analysis of partially cointegrated time series](../notes/2017__jonas_rende.md)
+- 2017 — [partialCI: An R package for the analysis of partially cointegrated time series](../../notes/2017__jonas_rende.md)
 

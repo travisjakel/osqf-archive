@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this topic.
 
 ## Talks
-- 2015 — Matt Brigida — [Markov Regime-Switching (and some State Space) Models in Energy Markets](../notes/2015__matt_brigida.md)
-- 2023 — Christopher Thomas — [Geopolitics and Trade: Analysing Commodity Flows In the Aftermath of Russia's Invasion of Ukraine](../notes/2023__christopher_thomas.md)
+- 2015 — Matt Brigida — [Markov Regime-Switching (and some State Space) Models in Energy Markets](../../notes/2015__matt_brigida.md)
+- 2023 — Christopher Thomas — [Geopolitics and Trade: Analysing Commodity Flows In the Aftermath of Russia's Invasion of Ukraine](../../notes/2023__christopher_thomas.md)
 

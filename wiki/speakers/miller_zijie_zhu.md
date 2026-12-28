@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2016 — [Backtest Graphics](../notes/2016__miller_zijie_zhu.md)
+- 2016 — [Backtest Graphics](../../notes/2016__miller_zijie_zhu.md)
 

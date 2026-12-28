@@ -65,8 +65,8 @@ _2014 · James Thewissen (KU Leuven Association, Vrije Universiteit Brussel/Amst
 - Patelli and Pedrini (2013)
 
 ## See also
-- [`years/2014.md`](../years/2014.md)
-- [`speakers/james_thewissen.md`](../speakers/james_thewissen.md)
+- [`years/2014.md`](../wiki/years/2014.md)
+- [`speakers/james_thewissen.md`](../wiki/speakers/james_thewissen.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*

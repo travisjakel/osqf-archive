@@ -70,8 +70,8 @@ _2014 · Heidi Chen_
 *(none extracted)*
 
 ## See also
-- [`years/2014.md`](../years/2014.md)
-- [`speakers/heidi_chen.md`](../speakers/heidi_chen.md)
+- [`years/2014.md`](../wiki/years/2014.md)
+- [`speakers/heidi_chen.md`](../wiki/speakers/heidi_chen.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3), source=ocr(paddle)*

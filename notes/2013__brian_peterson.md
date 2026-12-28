@@ -77,9 +77,9 @@ _2013 · Brian Peterson_
 - Managing Diversification
 
 ## See also
-- [`years/2013.md`](../years/2013.md)
-- [`speakers/brian_peterson.md`](../speakers/brian_peterson.md)
-- [`topics/financial_risk_management.md`](../topics/financial_risk_management.md)
+- [`years/2013.md`](../wiki/years/2013.md)
+- [`speakers/brian_peterson.md`](../wiki/speakers/brian_peterson.md)
+- [`topics/financial_risk_management.md`](../wiki/topics/financial_risk_management.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3), source=ocr(paddle)*

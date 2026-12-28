@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this topic.
 
 ## Talks
-- 2013 — Maria Belianina — [OneTick and R: Handling High and Low Frequency Data](../notes/2013__maria_belianina.md)
-- 2025 — Steven Sklar — [The Future of Fast Databases: Lessons from a Decade of QuestDB](../notes/2025__steven_sklar.md)
+- 2013 — Maria Belianina — [OneTick and R: Handling High and Low Frequency Data](../../notes/2013__maria_belianina.md)
+- 2025 — Steven Sklar — [The Future of Fast Databases: Lessons from a Decade of QuestDB](../../notes/2025__steven_sklar.md)
 

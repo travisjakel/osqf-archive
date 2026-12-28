@@ -91,9 +91,9 @@ _2017 · Marcelo Perlin (Universidade Federal do Rio Grande do Sul (UFRGS))_
 - quantmod: Quantitative Financial Modelling Framework. Jeffrey A. Ryan, Joshua M. Ulrich (2007), *CRAN: Contributed Packages*. <https://doi.org/10.32614/cran.package.quantmod>
 
 ## See also
-- [`years/2017.md`](../years/2017.md)
-- [`speakers/marcelo_perlin.md`](../speakers/marcelo_perlin.md)
-- [`topics/high_frequency_trading_data.md`](../topics/high_frequency_trading_data.md)
+- [`years/2017.md`](../wiki/years/2017.md)
+- [`speakers/marcelo_perlin.md`](../wiki/speakers/marcelo_perlin.md)
+- [`topics/high_frequency_trading_data.md`](../wiki/topics/high_frequency_trading_data.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*

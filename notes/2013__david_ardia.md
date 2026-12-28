@@ -84,9 +84,9 @@ _2013 · David Ardia (Université Laval, Québec (Québec), Canada; CIRPEE; LABI
 - Portfolio Optimization with Mental Accounts. Sanjiv Das, Harry Markowitz, Jonathan Scheid et al. (2010), *Journal of Financial and Quantitative Analysis*. <https://doi.org/10.1017/s0022109010000141> (free copy: <https://www.cambridge.org/core/services/aop-cambridge-core/content/view/4B23CFB326982C52014A1BA447FA9244/S0022109010000141a.pdf/div-class-title-portfolio-optimization-with-mental-accounts-div.pdf>)
 
 ## See also
-- [`years/2013.md`](../years/2013.md)
-- [`speakers/david_ardia.md`](../speakers/david_ardia.md)
-- [`topics/mean_variance_optimization.md`](../topics/mean_variance_optimization.md)
+- [`years/2013.md`](../wiki/years/2013.md)
+- [`speakers/david_ardia.md`](../wiki/speakers/david_ardia.md)
+- [`topics/mean_variance_optimization.md`](../wiki/topics/mean_variance_optimization.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=33% (1/3), source=ocr(paddle)*

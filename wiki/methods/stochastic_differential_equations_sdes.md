@@ -19,7 +19,7 @@ verified:
 3 talk(s) discuss this method.
 
 ## Talks
-- 2016 — Douglas Service — [Quantitative Analysis of Dual Moving Average Indicators in Automated Trading Systems](../notes/2016__douglas_service.md)
-- 2018 — JJ Lay — [Implementation of the stochastic volatility and interest rate model with multiple GPUs in R](../notes/2018__jj_lay.md)
-- 2019 — Thomas Harte — [Hedging the Unhedgeable: Hedging Risk When Prices Are Not Observable](../notes/2019__thomas_harte.md)
+- 2016 — Douglas Service — [Quantitative Analysis of Dual Moving Average Indicators in Automated Trading Systems](../../notes/2016__douglas_service.md)
+- 2018 — JJ Lay — [Implementation of the stochastic volatility and interest rate model with multiple GPUs in R](../../notes/2018__jj_lay.md)
+- 2019 — Thomas Harte — [Hedging the Unhedgeable: Hedging Risk When Prices Are Not Observable](../../notes/2019__thomas_harte.md)
 

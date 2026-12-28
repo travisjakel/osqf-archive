@@ -19,7 +19,7 @@ verified:
 3 talk(s) discuss this topic.
 
 ## Talks
-- 2014 — Matthew Dixon — [gpusvcalibration: Fast Stochastic Volatility Model Calibration using GPUs](../notes/2014__matthew_dixon.md)
-- 2014 — Gregor Kastner — [stochvol: Dealing with Stochastic Volatility in Time Series](../notes/2014__gregor_kastner.md)
-- 2018 — JJ Lay — [Implementation of the stochastic volatility and interest rate model with multiple GPUs in R](../notes/2018__jj_lay.md)
+- 2014 — Matthew Dixon — [gpusvcalibration: Fast Stochastic Volatility Model Calibration using GPUs](../../notes/2014__matthew_dixon.md)
+- 2014 — Gregor Kastner — [stochvol: Dealing with Stochastic Volatility in Time Series](../../notes/2014__gregor_kastner.md)
+- 2018 — JJ Lay — [Implementation of the stochastic volatility and interest rate model with multiple GPUs in R](../../notes/2018__jj_lay.md)
 

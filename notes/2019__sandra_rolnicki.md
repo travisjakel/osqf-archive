@@ -99,8 +99,8 @@ Low EV   High EV   * 90-day window event study
 - EventStudy: Event Study Analysis. Simon Mueller (2017), *CRAN: Contributed Packages*. <https://doi.org/10.32614/cran.package.eventstudy> (free copy: <https://cran.r-project.org/web/packages/EventStudy/EventStudy.pdf>)
 
 ## See also
-- [`years/2019.md`](../years/2019.md)
-- [`speakers/sandra_rolnicki.md`](../speakers/sandra_rolnicki.md)
+- [`years/2019.md`](../wiki/years/2019.md)
+- [`speakers/sandra_rolnicki.md`](../wiki/speakers/sandra_rolnicki.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=33% (1/3)*

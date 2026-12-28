@@ -83,9 +83,9 @@ VARMA approach: a VARMA(2,2) model, with 29 parameters
 *(none extracted)*
 
 ## See also
-- [`years/2013.md`](../years/2013.md)
-- [`speakers/ruey_tsay.md`](../speakers/ruey_tsay.md)
-- [`methods/var.md`](../methods/var.md)
+- [`years/2013.md`](../wiki/years/2013.md)
+- [`speakers/ruey_tsay.md`](../wiki/speakers/ruey_tsay.md)
+- [`methods/var.md`](../wiki/methods/var.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (2/2), source=ocr(paddle)*

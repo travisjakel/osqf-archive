@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2012 — [Visualizing Large Data with R](../notes/2012__simon_urbanek.md)
+- 2012 — [Visualizing Large Data with R](../../notes/2012__simon_urbanek.md)
 

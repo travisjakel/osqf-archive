@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this method.
 
 ## Talks
-- 2011 — Rothermich — [Alt. Data Sources for Measuring Market Sentiment and Events](../notes/2011__rothermich.md)
-- 2018 — Kyle Balkissoon — [Weather and Text Data for Investment Research](../notes/2018__kyle_balkissoon.md)
+- 2011 — Rothermich — [Alt. Data Sources for Measuring Market Sentiment and Events](../../notes/2011__rothermich.md)
+- 2018 — Kyle Balkissoon — [Weather and Text Data for Investment Research](../../notes/2018__kyle_balkissoon.md)
 

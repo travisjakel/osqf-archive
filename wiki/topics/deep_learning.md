@@ -19,7 +19,7 @@ verified:
 3 talk(s) discuss this topic.
 
 ## Talks
-- 2016 — Qiang Kou — [Deep learning in R using MxNet](../notes/2016__qiang_kou.md)
-- 2022 — Matthew Dixon — [Deep Partial Least Squares for Factor Modeling](../notes/2022__matthew_dixon.md)
-- 2023 — Francois Cocquemas — [Deep Implied Volatility Surfaces](../notes/2023__francois_cocquemas.md)
+- 2016 — Qiang Kou — [Deep learning in R using MxNet](../../notes/2016__qiang_kou.md)
+- 2022 — Matthew Dixon — [Deep Partial Least Squares for Factor Modeling](../../notes/2022__matthew_dixon.md)
+- 2023 — Francois Cocquemas — [Deep Implied Volatility Surfaces](../../notes/2023__francois_cocquemas.md)
 

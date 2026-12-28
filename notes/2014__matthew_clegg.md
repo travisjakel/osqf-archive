@@ -66,9 +66,9 @@ _2014 · Matthew Clegg_
 *(none extracted)*
 
 ## See also
-- [`years/2014.md`](../years/2014.md)
-- [`speakers/matthew_clegg.md`](../speakers/matthew_clegg.md)
-- [`topics/pairs_trading.md`](../topics/pairs_trading.md)
+- [`years/2014.md`](../wiki/years/2014.md)
+- [`speakers/matthew_clegg.md`](../wiki/speakers/matthew_clegg.md)
+- [`topics/pairs_trading.md`](../wiki/topics/pairs_trading.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=50% (1/2)*

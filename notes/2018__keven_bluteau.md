@@ -86,9 +86,9 @@ _2018 · Keven Bluteau (University of Neuchâtel & Vrije Universiteit Brussel)_
 - Measuring Economic Policy Uncertainty\*. Scott R. Baker, Nicholas Bloom, Steven J. Davis (2016), *The Quarterly Journal of Economics*. <https://doi.org/10.1093/qje/qjw024>
 
 ## See also
-- [`years/2018.md`](../years/2018.md)
-- [`speakers/keven_bluteau.md`](../speakers/keven_bluteau.md)
-- [`topics/event_study_analysis.md`](../topics/event_study_analysis.md)
+- [`years/2018.md`](../wiki/years/2018.md)
+- [`speakers/keven_bluteau.md`](../wiki/speakers/keven_bluteau.md)
+- [`topics/event_study_analysis.md`](../wiki/topics/event_study_analysis.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (2/2), source=ocr(paddle)*

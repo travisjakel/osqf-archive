@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2017 — [Bunched Random Forest in Monte Carlo Risk Simulation](../notes/2017__eina_ooka.md)
+- 2017 — [Bunched Random Forest in Monte Carlo Risk Simulation](../../notes/2017__eina_ooka.md)
 

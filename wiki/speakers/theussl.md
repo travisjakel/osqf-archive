@@ -19,6 +19,6 @@ verified:
 2 talk(s) at OSQF.
 
 ## Talks
-- 2010 — [Distributed Text Mining with tm](../notes/2010__theussl.md)
-- 2012 — [ROI: The R Optimization Infrastructure Package](../notes/2012__theussl.md)
+- 2010 — [Distributed Text Mining with tm](../../notes/2010__theussl.md)
+- 2012 — [ROI: The R Optimization Infrastructure Package](../../notes/2012__theussl.md)
 

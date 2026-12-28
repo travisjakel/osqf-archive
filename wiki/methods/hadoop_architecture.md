@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this method.
 
 ## Talks
-- 2013 — Sanjiv Das — [R in Academic Finance: From Theory to Practice (with Applications)](../notes/2013__sanjiv_das.md)
-- 2015 — Sanjiv Das — [Matrix Metrics: Network-Based Systemic Risk Scoring](../notes/2015__sanjiv_das_2.md)
+- 2013 — Sanjiv Das — [R in Academic Finance: From Theory to Practice (with Applications)](../../notes/2013__sanjiv_das.md)
+- 2015 — Sanjiv Das — [Matrix Metrics: Network-Based Systemic Risk Scoring](../../notes/2015__sanjiv_das_2.md)
 

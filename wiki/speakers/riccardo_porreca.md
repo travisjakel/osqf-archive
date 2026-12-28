@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2017 — [Efficient, Consistent and Flexible Credit Default Simulation](../notes/2017__riccardo_porreca.md)
+- 2017 — [Efficient, Consistent and Flexible Credit Default Simulation](../../notes/2017__riccardo_porreca.md)
 

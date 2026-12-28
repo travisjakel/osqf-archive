@@ -73,8 +73,8 @@ _2019 · Jerzy Pawlowski (NYU Tandon School of Engineering)_
 - github.com/algoquant/iBrokers2
 
 ## See also
-- [`years/2019.md`](../years/2019.md)
-- [`speakers/jerzy_pawlowski.md`](../speakers/jerzy_pawlowski.md)
+- [`years/2019.md`](../wiki/years/2019.md)
+- [`speakers/jerzy_pawlowski.md`](../wiki/speakers/jerzy_pawlowski.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*

@@ -71,9 +71,9 @@ _2015 · Stephen Rush (The University of Connecticut School of Business)_
 *(none extracted)*
 
 ## See also
-- [`years/2015.md`](../years/2015.md)
-- [`speakers/stephen_rush.md`](../speakers/stephen_rush.md)
-- [`topics/information_diffusion.md`](../topics/information_diffusion.md)
+- [`years/2015.md`](../wiki/years/2015.md)
+- [`speakers/stephen_rush.md`](../wiki/speakers/stephen_rush.md)
+- [`topics/information_diffusion.md`](../wiki/topics/information_diffusion.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3)*

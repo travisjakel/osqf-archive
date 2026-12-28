@@ -19,6 +19,6 @@ verified:
 2 talk(s) at OSQF.
 
 ## Talks
-- 2011 — [Carry Trades - Don't Get Carried Away](../notes/2011__kumar.md)
-- 2012 — [Is the Future Golden?](../notes/2012__kumar.md)
+- 2011 — [Carry Trades - Don't Get Carried Away](../../notes/2011__kumar.md)
+- 2012 — [Is the Future Golden?](../../notes/2012__kumar.md)
 

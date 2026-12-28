@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2014 — [BCP Stability Analytics: New Directions in Tactical Asset Management](../notes/2014__tobias_setz.md)
+- 2014 — [BCP Stability Analytics: New Directions in Tactical Asset Management](../../notes/2014__tobias_setz.md)
 

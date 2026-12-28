@@ -85,9 +85,9 @@ _2017 · Qiang Kou (Indiana University)_
 - Convolutional Kernel Networks. Julien Mairal, Piotr Koniusz, Zaid Harchaoui et al. (2014), *arXiv*. <https://arxiv.org/abs/1406.3332> (free copy: <https://arxiv.org/abs/1406.3332>)
 
 ## See also
-- [`years/2017.md`](../years/2017.md)
-- [`speakers/qiang_kou.md`](../speakers/qiang_kou.md)
-- [`topics/text_analysis.md`](../topics/text_analysis.md)
+- [`years/2017.md`](../wiki/years/2017.md)
+- [`speakers/qiang_kou.md`](../wiki/speakers/qiang_kou.md)
+- [`topics/text_analysis.md`](../wiki/topics/text_analysis.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=0% (0/3), source=ocr(paddle)*

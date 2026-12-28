@@ -78,9 +78,9 @@ _2011 · Lewis_
 *(none extracted)*
 
 ## See also
-- [`years/2011.md`](../years/2011.md)
-- [`speakers/lewis.md`](../speakers/lewis.md)
-- [`topics/r_package_development.md`](../topics/r_package_development.md)
+- [`years/2011.md`](../wiki/years/2011.md)
+- [`speakers/lewis.md`](../wiki/speakers/lewis.md)
+- [`topics/r_package_development.md`](../wiki/topics/r_package_development.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=60% (3/5)*

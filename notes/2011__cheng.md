@@ -56,8 +56,8 @@ _2011 · Cheng_
 *(none extracted)*
 
 ## See also
-- [`years/2011.md`](../years/2011.md)
-- [`speakers/cheng.md`](../speakers/cheng.md)
+- [`years/2011.md`](../wiki/years/2011.md)
+- [`speakers/cheng.md`](../wiki/speakers/cheng.md)
 
 ---
 *Extraction: model=stub, evidence_quote pass rate=NA% (0/0)*

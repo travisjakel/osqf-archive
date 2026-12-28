@@ -90,8 +90,8 @@ $TITLE Stochastic Two-stage program
 - rneos: XML-RPC Interface to NEOS. Bernhard Pfaff (2011), *CRAN: Contributed Packages*. <https://doi.org/10.32614/cran.package.rneos> (free copy: <https://cran.r-project.org/web/packages/rneos/rneos.pdf>)
 
 ## See also
-- [`years/2011.md`](../years/2011.md)
-- [`speakers/pfaff.md`](../speakers/pfaff.md)
+- [`years/2011.md`](../wiki/years/2011.md)
+- [`speakers/pfaff.md`](../wiki/speakers/pfaff.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (4/4), source=ocr(paddle)*

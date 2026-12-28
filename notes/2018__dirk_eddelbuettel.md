@@ -86,9 +86,9 @@ _2018 · Dirk Eddelbuettel (Debian / R Project / U of Illinois)_
 - MLPACK library documentation
 
 ## See also
-- [`years/2018.md`](../years/2018.md)
-- [`speakers/dirk_eddelbuettel.md`](../speakers/dirk_eddelbuettel.md)
-- [`topics/rcpp_integration.md`](../topics/rcpp_integration.md)
+- [`years/2018.md`](../wiki/years/2018.md)
+- [`speakers/dirk_eddelbuettel.md`](../wiki/speakers/dirk_eddelbuettel.md)
+- [`topics/rcpp_integration.md`](../wiki/topics/rcpp_integration.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3), source=ocr(paddle)*

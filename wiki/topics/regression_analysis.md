@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this topic.
 
 ## Talks
-- 2018 — R. Douglas Martin — [Tutorial on Robust Statistics in Quantitative Finance](../notes/2018__r_douglas_martin.md)
-- 2022 — Chris Thomas — [Pricing Copper Better Than Bloomberg: Better than KOSPI Levels?](../notes/2022__chris_thomas.md)
+- 2018 — R. Douglas Martin — [Tutorial on Robust Statistics in Quantitative Finance](../../notes/2018__r_douglas_martin.md)
+- 2022 — Chris Thomas — [Pricing Copper Better Than Bloomberg: Better than KOSPI Levels?](../../notes/2022__chris_thomas.md)
 

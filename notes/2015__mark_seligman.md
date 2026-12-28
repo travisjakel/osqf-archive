@@ -79,8 +79,8 @@ _2015 · Mark Seligman (Suiji)_
 - 'Benchmarking Random Forest Implementations', Szilard Pafka, DataScience.LA, May 19, 2015
 
 ## See also
-- [`years/2015.md`](../years/2015.md)
-- [`speakers/mark_seligman.md`](../speakers/mark_seligman.md)
+- [`years/2015.md`](../wiki/years/2015.md)
+- [`speakers/mark_seligman.md`](../wiki/speakers/mark_seligman.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=75% (3/4), source=ocr(paddle)*

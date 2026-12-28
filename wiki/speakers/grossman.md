@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2010 — [Running R over Clouds: Why There are So Many Choices and Why They Matter](../notes/2010__grossman.md)
+- 2010 — [Running R over Clouds: Why There are So Many Choices and Why They Matter](../../notes/2010__grossman.md)
 

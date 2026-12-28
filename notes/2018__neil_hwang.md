@@ -75,8 +75,8 @@ _2018 · Neil Hwang_
 - Peixoto 2013
 
 ## See also
-- [`years/2018.md`](../years/2018.md)
-- [`speakers/neil_hwang.md`](../speakers/neil_hwang.md)
+- [`years/2018.md`](../wiki/years/2018.md)
+- [`speakers/neil_hwang.md`](../wiki/speakers/neil_hwang.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*

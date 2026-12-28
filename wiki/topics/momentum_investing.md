@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this topic.
 
 ## Talks
-- 2017 — Ilya Kipnis — [Global Adaptive Asset Allocation, and the Possible End of Momentum](../notes/2017__ilya_kipnis.md)
-- 2017 — Nabil Bouamara — [The Alpha and Beta of Equity Hedge UCITS Funds - Implications for Momentum Investing](../notes/2017__nabil_bouamara.md)
+- 2017 — Ilya Kipnis — [Global Adaptive Asset Allocation, and the Possible End of Momentum](../../notes/2017__ilya_kipnis.md)
+- 2017 — Nabil Bouamara — [The Alpha and Beta of Equity Hedge UCITS Funds - Implications for Momentum Investing](../../notes/2017__nabil_bouamara.md)
 

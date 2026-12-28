@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2019 — [Multilinear Principal Component Analysis on Implied Volatility Surface](../notes/2019__yingyi_gu.md)
+- 2019 — [Multilinear Principal Component Analysis on Implied Volatility Surface](../../notes/2019__yingyi_gu.md)
 

@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2019 — [Do Analysts Reports Still Have Value? Evidence from Machine Learning](../notes/2019__abena_owusu.md)
+- 2019 — [Do Analysts Reports Still Have Value? Evidence from Machine Learning](../../notes/2019__abena_owusu.md)
 

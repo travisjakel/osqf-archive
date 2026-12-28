@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2010 — [Analysing Large-Scale Financial Data Sets in R](../notes/2010__smith.md)
+- 2010 — [Analysing Large-Scale Financial Data Sets in R](../../notes/2010__smith.md)
 

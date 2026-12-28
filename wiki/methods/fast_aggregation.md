@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this method.
 
 ## Talks
-- 2013 — Matthew Dowle — [Introduction to data.table](../notes/2013__matthew_dowle_2.md)
-- 2015 — Matt Dowle — [Fast automatic indexing with data.table](../notes/2015__matt_dowle.md)
+- 2013 — Matthew Dowle — [Introduction to data.table](../../notes/2013__matthew_dowle_2.md)
+- 2015 — Matt Dowle — [Fast automatic indexing with data.table](../../notes/2015__matt_dowle.md)
 

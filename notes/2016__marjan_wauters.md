@@ -71,8 +71,8 @@ _2016 · Marjan Wauters (KU Leuven)_
 - Black & Jones, 1987
 
 ## See also
-- [`years/2016.md`](../years/2016.md)
-- [`speakers/marjan_wauters.md`](../speakers/marjan_wauters.md)
+- [`years/2016.md`](../wiki/years/2016.md)
+- [`speakers/marjan_wauters.md`](../wiki/speakers/marjan_wauters.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3), source=ocr(paddle)*

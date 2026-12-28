@@ -76,9 +76,9 @@ _2013 · Dirk Eddelbuettel_
 - John Chambers' talk at Stanford in October 2010; personal correspondence.
 
 ## See also
-- [`years/2013.md`](../years/2013.md)
-- [`speakers/dirk_eddelbuettel.md`](../speakers/dirk_eddelbuettel.md)
-- [`topics/rcpp_integration.md`](../topics/rcpp_integration.md)
+- [`years/2013.md`](../wiki/years/2013.md)
+- [`speakers/dirk_eddelbuettel.md`](../wiki/speakers/dirk_eddelbuettel.md)
+- [`topics/rcpp_integration.md`](../wiki/topics/rcpp_integration.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*

@@ -19,6 +19,6 @@ verified:
 2 talk(s) at OSQF.
 
 ## Talks
-- 2018 — [Seasonal Effect, Trends and Pre-Announcement Drifts: From Anomalies to Trades](../notes/2018__petra_bakosova.md)
-- 2025 — [Micro-Alphas](../notes/2025__petra_bakosova.md)
+- 2018 — [Seasonal Effect, Trends and Pre-Announcement Drifts: From Anomalies to Trades](../../notes/2018__petra_bakosova.md)
+- 2025 — [Micro-Alphas](../../notes/2025__petra_bakosova.md)
 

@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2011 — [Statistical Analysis of Financial Time Series and Option Pricing in R](../notes/2011__iacus.md)
+- 2011 — [Statistical Analysis of Financial Time Series and Option Pricing in R](../../notes/2011__iacus.md)
 

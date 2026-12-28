@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this topic.
 
 ## Talks
-- 2012 — Pfaff — [Diversification Reconsidered: Minimum Tail Dependence](../notes/2012__pfaff.md)
-- 2013 — Kam Hamidieh — [Recovering Risk Neutral Density from Traded Options Using R](../notes/2013__kam_hamidieh.md)
+- 2012 — Pfaff — [Diversification Reconsidered: Minimum Tail Dependence](../../notes/2012__pfaff.md)
+- 2013 — Kam Hamidieh — [Recovering Risk Neutral Density from Traded Options Using R](../../notes/2013__kam_hamidieh.md)
 

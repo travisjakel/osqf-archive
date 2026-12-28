@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2025 — [AI Pattern Recognition and Deep Learning for Trading](../notes/2025__helena_ristov.md)
+- 2025 — [AI Pattern Recognition and Deep Learning for Trading](../../notes/2025__helena_ristov.md)
 

@@ -71,9 +71,9 @@ _2019 · Joseph Loss (University of Illinois)_
 - Simulating Lévy Processes from Their Characteristic Functions and Financial Applications. Zisheng Chen, Liming Feng, Xiong Lin (2012), *ACM Transactions on Modeling and Computer Simulation*. <https://doi.org/10.1145/2331140.2331142> (free copy: <https://dl.acm.org/action/downloadSupplement?doi=10.1145%2F2331140.2331142&file=a14-chen_appendix.pdf>)
 
 ## See also
-- [`years/2019.md`](../years/2019.md)
-- [`speakers/joseph_loss.md`](../speakers/joseph_loss.md)
-- [`topics/options_pricing.md`](../topics/options_pricing.md)
+- [`years/2019.md`](../wiki/years/2019.md)
+- [`speakers/joseph_loss.md`](../wiki/speakers/joseph_loss.md)
+- [`topics/options_pricing.md`](../wiki/topics/options_pricing.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*

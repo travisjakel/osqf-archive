@@ -19,7 +19,7 @@ verified:
 3 talk(s) discuss this topic.
 
 ## Talks
-- 2014 — Maria Belianina — [Multi-Factor Models and Analytics with R, OneTick, and OneQuantData](../notes/2014__maria_belianina.md)
-- 2016 — Sile Li — [Constructing US Employment Google Search Index by Applying Principal Component Analysis](../notes/2016__sile_li.md)
-- 2024 — Jason Foster — [Time-Series of Implied Shocks Using Principal Component Analysis](../notes/2024__jason_foster.md)
+- 2014 — Maria Belianina — [Multi-Factor Models and Analytics with R, OneTick, and OneQuantData](../../notes/2014__maria_belianina.md)
+- 2016 — Sile Li — [Constructing US Employment Google Search Index by Applying Principal Component Analysis](../../notes/2016__sile_li.md)
+- 2024 — Jason Foster — [Time-Series of Implied Shocks Using Principal Component Analysis](../../notes/2024__jason_foster.md)
 

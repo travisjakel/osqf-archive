@@ -71,9 +71,9 @@ _2016 · Dirk Eddelbuettel (Ketchum Trading; Debian and R Projects)_
 *(none extracted)*
 
 ## See also
-- [`years/2016.md`](../years/2016.md)
-- [`speakers/dirk_eddelbuettel.md`](../speakers/dirk_eddelbuettel.md)
-- [`topics/software_development.md`](../topics/software_development.md)
+- [`years/2016.md`](../wiki/years/2016.md)
+- [`speakers/dirk_eddelbuettel.md`](../wiki/speakers/dirk_eddelbuettel.md)
+- [`topics/software_development.md`](../wiki/topics/software_development.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=75% (3/4)*

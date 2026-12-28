@@ -73,8 +73,8 @@ _2023 · Ilya Kipnis_
 *(none extracted)*
 
 ## See also
-- [`years/2023.md`](../years/2023.md)
-- [`speakers/ilya_kipnis.md`](../speakers/ilya_kipnis.md)
+- [`years/2023.md`](../wiki/years/2023.md)
+- [`speakers/ilya_kipnis.md`](../wiki/speakers/ilya_kipnis.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=75% (3/4), source=ocr(paddle)*

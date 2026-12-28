@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2023 — [Thank UIC; Mention Sponsorships](../notes/2023__thank_uic_mention_sponsorships.md)
+- 2023 — [Thank UIC; Mention Sponsorships](../../notes/2023__thank_uic_mention_sponsorships.md)
 

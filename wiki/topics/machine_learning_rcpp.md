@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this topic.
 
 ## Talks
-- 2017 — Dirk Eddelbuettel — [Rcpp: From Simple Examples to Machine learning](../notes/2017__dirk_eddelbuettel.md)
-- 2018 — Dirk Eddelbuettel — [Rcpp: From Simple Examples to Machine Learning](../notes/2018__dirk_eddelbuettel.md)
+- 2017 — Dirk Eddelbuettel — [Rcpp: From Simple Examples to Machine learning](../../notes/2017__dirk_eddelbuettel.md)
+- 2018 — Dirk Eddelbuettel — [Rcpp: From Simple Examples to Machine Learning](../../notes/2018__dirk_eddelbuettel.md)
 

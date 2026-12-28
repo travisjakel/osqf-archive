@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this topic.
 
 ## Talks
-- 2013 — Maria Belianina — [OneTick and R: Handling High and Low Frequency Data](../notes/2013__maria_belianina.md)
-- 2014 — Maria Belianina — [Multi-Factor Models and Analytics with R, OneTick, and OneQuantData](../notes/2014__maria_belianina.md)
+- 2013 — Maria Belianina — [OneTick and R: Handling High and Low Frequency Data](../../notes/2013__maria_belianina.md)
+- 2014 — Maria Belianina — [Multi-Factor Models and Analytics with R, OneTick, and OneQuantData](../../notes/2014__maria_belianina.md)
 

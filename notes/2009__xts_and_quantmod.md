@@ -72,8 +72,8 @@ user  system elapsed
 *(none extracted)*
 
 ## See also
-- [`years/2009.md`](../years/2009.md)
-- [`speakers/jeffrey_ryan.md`](../speakers/jeffrey_ryan.md)
+- [`years/2009.md`](../wiki/years/2009.md)
+- [`speakers/jeffrey_ryan.md`](../wiki/speakers/jeffrey_ryan.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*

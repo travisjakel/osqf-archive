@@ -19,6 +19,6 @@ verified:
 2 talk(s) at OSQF.
 
 ## Talks
-- 2014 — [The FlexBayes Package](../notes/2014__kjell_konis.md)
-- 2016 — [Comparing Fitted Factor Models with the fit.models Package](../notes/2016__kjell_konis.md)
+- 2014 — [The FlexBayes Package](../../notes/2014__kjell_konis.md)
+- 2016 — [Comparing Fitted Factor Models with the fit.models Package](../../notes/2016__kjell_konis.md)
 

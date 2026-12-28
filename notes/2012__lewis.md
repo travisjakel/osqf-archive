@@ -74,9 +74,9 @@ _2012 · Lewis (Paradigm4)_
 - Numerically stable cointegration analysis. Jurgen A. Doornik, R.J. O'Brien (2002), *Computational Statistics & Data Analysis*. <https://doi.org/10.1016/s0167-9473(02)00143-3> (free copy: <https://ora.ox.ac.uk/objects/uuid:e2439dc0-eb6e-47c8-8439-45c503ef38cc/files/mddbb3aa8c957edb2060a3226929c7506>)
 
 ## See also
-- [`years/2012.md`](../years/2012.md)
-- [`speakers/lewis.md`](../speakers/lewis.md)
-- [`topics/cointegration.md`](../topics/cointegration.md)
+- [`years/2012.md`](../wiki/years/2012.md)
+- [`speakers/lewis.md`](../wiki/speakers/lewis.md)
+- [`topics/cointegration.md`](../wiki/topics/cointegration.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (2/2), source=ocr(paddle)*

@@ -83,9 +83,9 @@ _2022 · Matthew Dixon (R in Finance conference (no explicit institutional affil
 - Deep Learning Partial Least Squares. Nicholas Polson, Vadim Sokolov, Jianeng Xu (2021), *arXiv*. <https://arxiv.org/abs/2106.14085> (free copy: <https://arxiv.org/abs/2106.14085>)
 
 ## See also
-- [`years/2022.md`](../years/2022.md)
-- [`speakers/matthew_dixon.md`](../speakers/matthew_dixon.md)
-- [`topics/factor_modeling.md`](../topics/factor_modeling.md)
+- [`years/2022.md`](../wiki/years/2022.md)
+- [`speakers/matthew_dixon.md`](../wiki/speakers/matthew_dixon.md)
+- [`topics/factor_modeling.md`](../wiki/topics/factor_modeling.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*

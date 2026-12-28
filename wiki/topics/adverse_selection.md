@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this topic.
 
 ## Talks
-- 2017 — Stephen Rush — [Adverse Selection and Broker Execution](../notes/2017__stephen_rush.md)
-- 2018 — Stephen Rush — [Currency Risk and Information Diffusion](../notes/2018__stephen_rush.md)
+- 2017 — Stephen Rush — [Adverse Selection and Broker Execution](../../notes/2017__stephen_rush.md)
+- 2018 — Stephen Rush — [Currency Risk and Information Diffusion](../../notes/2018__stephen_rush.md)
 

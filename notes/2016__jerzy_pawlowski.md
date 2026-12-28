@@ -94,10 +94,10 @@ _2016 · Jerzy Pawlowski (NYU Tandon School of Engineering)_
 - Dissecting Anomalies. Eugene F. Fama, Kenneth R. French (2007), *SSRN Electronic Journal*. <https://doi.org/10.2139/ssrn.911960>
 
 ## See also
-- [`years/2016.md`](../years/2016.md)
-- [`speakers/jerzy_pawlowski.md`](../speakers/jerzy_pawlowski.md)
-- [`topics/risk_premia.md`](../topics/risk_premia.md)
-- [`methods/garman_klass_volatility_estimator.md`](../methods/garman_klass_volatility_estimator.md)
+- [`years/2016.md`](../wiki/years/2016.md)
+- [`speakers/jerzy_pawlowski.md`](../wiki/speakers/jerzy_pawlowski.md)
+- [`topics/risk_premia.md`](../wiki/topics/risk_premia.md)
+- [`methods/garman_klass_volatility_estimator.md`](../wiki/methods/garman_klass_volatility_estimator.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=40% (2/5)*

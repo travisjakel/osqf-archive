@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2012 — [Risk Management in ERCOT Power Markets](../notes/2012__cha.md)
+- 2012 — [Risk Management in ERCOT Power Markets](../../notes/2012__cha.md)
 

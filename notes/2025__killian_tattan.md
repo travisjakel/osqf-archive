@@ -79,8 +79,8 @@ _2025 · Killian Tattan (Paratus Capital)_
 - Quantitative Equity Portfolio Management. Edward E. Qian (2007). <https://doi.org/10.1201/9781420010794>
 
 ## See also
-- [`years/2025.md`](../years/2025.md)
-- [`speakers/killian_tattan.md`](../speakers/killian_tattan.md)
+- [`years/2025.md`](../wiki/years/2025.md)
+- [`speakers/killian_tattan.md`](../wiki/speakers/killian_tattan.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*

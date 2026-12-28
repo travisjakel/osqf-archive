@@ -82,8 +82,8 @@ _2009 · Yohan Chalabi (ETH Zurich, Switzerland)_
 - Mankert [2006]
 
 ## See also
-- [`years/2009.md`](../years/2009.md)
-- [`speakers/yohan_chalabi.md`](../speakers/yohan_chalabi.md)
+- [`years/2009.md`](../wiki/years/2009.md)
+- [`speakers/yohan_chalabi.md`](../wiki/speakers/yohan_chalabi.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*

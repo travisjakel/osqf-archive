@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this topic.
 
 ## Talks
-- 2011 — Rowe — [A Beautiful Paradigm: Functional Programming in Finance](../notes/2011__rowe.md)
-- 2011 — Kates — [R and proto](../notes/2011__kates.md)
+- 2011 — Rowe — [A Beautiful Paradigm: Functional Programming in Finance](../../notes/2011__rowe.md)
+- 2011 — Kates — [R and proto](../../notes/2011__kates.md)
 

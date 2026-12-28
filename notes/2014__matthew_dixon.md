@@ -87,9 +87,9 @@ _2014 · Matthew Dixon (University of San Francisco; Old Dominion University)_
 - The leverage effect puzzle: Disentangling sources of bias at high frequency. Yacine Aït-Sahalia, Jianqing Fan, Yingying Li (2013), *Journal of Financial Economics*. <https://doi.org/10.1016/j.jfineco.2013.02.018> (free copy: <https://www.nber.org/papers/w17592.pdf>)
 
 ## See also
-- [`years/2014.md`](../years/2014.md)
-- [`speakers/matthew_dixon.md`](../speakers/matthew_dixon.md)
-- [`topics/stochastic_volatility_modeling.md`](../topics/stochastic_volatility_modeling.md)
+- [`years/2014.md`](../wiki/years/2014.md)
+- [`speakers/matthew_dixon.md`](../wiki/speakers/matthew_dixon.md)
+- [`topics/stochastic_volatility_modeling.md`](../wiki/topics/stochastic_volatility_modeling.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=75% (3/4)*

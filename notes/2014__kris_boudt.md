@@ -87,9 +87,9 @@ _2014 · Kris Boudt (VU Brussel, Amsterdam)_
 - Asset Allocation with Higher Order Moments and Factor Models. Kris Boudt, Wanbo Lu, Benedict Peeters (2014), *SSRN Electronic Journal*. <https://doi.org/10.2139/ssrn.2409603>
 
 ## See also
-- [`years/2014.md`](../years/2014.md)
-- [`speakers/kris_boudt.md`](../speakers/kris_boudt.md)
-- [`topics/asset_allocation.md`](../topics/asset_allocation.md)
+- [`years/2014.md`](../wiki/years/2014.md)
+- [`speakers/kris_boudt.md`](../wiki/speakers/kris_boudt.md)
+- [`topics/asset_allocation.md`](../wiki/topics/asset_allocation.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*

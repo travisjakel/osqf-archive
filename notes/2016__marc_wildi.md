@@ -1,6 +1,6 @@
 ---
 type: Talk
-title: Monitoring the US Economya System of Timely (Real-Time Daily Mixed-Frequency) Indicators
+title: "Monitoring the US Economy: a System of Timely (Real-Time Daily Mixed-Frequency) Indicators"
 description: Using mixed-frequency data in the frequency domain (MDFA) to create real-time daily macroeconomic indicators.
 timestamp: "2026-12-28T00:00:00Z"
 year: 2016
@@ -15,14 +15,14 @@ file_local: "./_cache/files/2016/2016__marc_wildi.pdf"
 slug: 2016__marc_wildi
 status: archived
 tags: [osqf, 2016, marc_wildi, economic_indicators]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T21:34:42Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
     checked: [links]
 ---
 
-# Monitoring the US Economya System of Timely (Real-Time Daily Mixed-Frequency) Indicators
+# Monitoring the US Economy: a System of Timely (Real-Time Daily Mixed-Frequency) Indicators
 
 _2016 · Marc Wildi (Zurich University of Applied Sciences)_
 
@@ -69,9 +69,9 @@ _2016 · Marc Wildi (Zurich University of Applied Sciences)_
 *(none extracted)*
 
 ## See also
-- [`years/2016.md`](../years/2016.md)
-- [`speakers/marc_wildi.md`](../speakers/marc_wildi.md)
-- [`topics/economic_indicators.md`](../topics/economic_indicators.md)
+- [`years/2016.md`](../wiki/years/2016.md)
+- [`speakers/marc_wildi.md`](../wiki/speakers/marc_wildi.md)
+- [`topics/economic_indicators.md`](../wiki/topics/economic_indicators.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3)*

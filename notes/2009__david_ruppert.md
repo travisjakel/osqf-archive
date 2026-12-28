@@ -73,9 +73,9 @@ _2009 · David Ruppert (Cornell University)_
 - Box and Cox (1964)
 
 ## See also
-- [`years/2009.md`](../years/2009.md)
-- [`speakers/david_ruppert.md`](../speakers/david_ruppert.md)
-- [`topics/nonlinear_regression.md`](../topics/nonlinear_regression.md)
+- [`years/2009.md`](../wiki/years/2009.md)
+- [`speakers/david_ruppert.md`](../wiki/speakers/david_ruppert.md)
+- [`topics/nonlinear_regression.md`](../wiki/topics/nonlinear_regression.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=25% (1/4)*

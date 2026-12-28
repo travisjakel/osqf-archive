@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this method.
 
 ## Talks
-- 2009 — Diethelm Wuertz — [Portfolio Analysis and Optimization with R/Rmetrics](../notes/2009__diethelm_wuertz.md)
-- 2012 — Theussl — [ROI: The R Optimization Infrastructure Package](../notes/2012__theussl.md)
+- 2009 — Diethelm Wuertz — [Portfolio Analysis and Optimization with R/Rmetrics](../../notes/2009__diethelm_wuertz.md)
+- 2012 — Theussl — [ROI: The R Optimization Infrastructure Package](../../notes/2012__theussl.md)
 

@@ -78,8 +78,8 @@ _2010 · Smith_
 - CRAN HighPerformanceComputing.html
 
 ## See also
-- [`years/2010.md`](../years/2010.md)
-- [`speakers/smith.md`](../speakers/smith.md)
+- [`years/2010.md`](../wiki/years/2010.md)
+- [`speakers/smith.md`](../wiki/speakers/smith.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=0% (0/3)*

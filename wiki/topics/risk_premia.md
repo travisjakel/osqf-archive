@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this topic.
 
 ## Talks
-- 2016 — Jerzy Pawlowski — [Exploring Higher Order Risk Premia Using High Frequency Data](../notes/2016__jerzy_pawlowski.md)
-- 2016 — Tarek Eldin — [Random Pricing Errors and Systematic Returns: The Flaw in Fundamental Prices](../notes/2016__tarek_eldin.md)
+- 2016 — Jerzy Pawlowski — [Exploring Higher Order Risk Premia Using High Frequency Data](../../notes/2016__jerzy_pawlowski.md)
+- 2016 — Tarek Eldin — [Random Pricing Errors and Systematic Returns: The Flaw in Fundamental Prices](../../notes/2016__tarek_eldin.md)
 

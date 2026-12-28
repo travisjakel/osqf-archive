@@ -79,8 +79,8 @@ _2011 · Martin (University of Washington, Department of Applied Mathematics)_
 - Pastor and Stambaugh (2002)
 
 ## See also
-- [`years/2011.md`](../years/2011.md)
-- [`speakers/martin.md`](../speakers/martin.md)
+- [`years/2011.md`](../wiki/years/2011.md)
+- [`speakers/martin.md`](../wiki/speakers/martin.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=33% (1/3), source=ocr(paddle)*

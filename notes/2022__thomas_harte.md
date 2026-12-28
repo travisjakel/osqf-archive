@@ -84,8 +84,8 @@ _2022 · Thomas Harte_
 - John E. ("lusis") Vincent lusis/python argparse subcommand subparsers.py
 
 ## See also
-- [`years/2022.md`](../years/2022.md)
-- [`speakers/thomas_harte.md`](../speakers/thomas_harte.md)
+- [`years/2022.md`](../wiki/years/2022.md)
+- [`speakers/thomas_harte.md`](../wiki/speakers/thomas_harte.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=60% (3/5)*

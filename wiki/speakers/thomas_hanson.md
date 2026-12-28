@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2013 — [The Impact of Computational Error on the Volatility Smile](../notes/2013__thomas_hanson.md)
+- 2013 — [The Impact of Computational Error on the Volatility Smile](../../notes/2013__thomas_hanson.md)
 

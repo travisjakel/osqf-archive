@@ -78,8 +78,8 @@ _2015 · Sanjiv Das (Santa Clara University)_
 - WWW2010 proceedings
 
 ## See also
-- [`years/2015.md`](../years/2015.md)
-- [`speakers/sanjiv_das.md`](../speakers/sanjiv_das.md)
+- [`years/2015.md`](../wiki/years/2015.md)
+- [`speakers/sanjiv_das.md`](../wiki/speakers/sanjiv_das.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3), source=ocr(paddle)*

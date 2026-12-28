@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2011 — [Alt. Data Sources for Measuring Market Sentiment and Events](../notes/2011__rothermich.md)
+- 2011 — [Alt. Data Sources for Measuring Market Sentiment and Events](../../notes/2011__rothermich.md)
 

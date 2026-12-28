@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this method.
 
 ## Talks
-- 2014 — Avery Moon — [Tax Efficient Portfolios](../notes/2014__avery_moon.md)
-- 2025 — Ryan Brown — [Supplementing Covariance Matrices: An Application to Thematic Investing](../notes/2025__ryan_brown.md)
+- 2014 — Avery Moon — [Tax Efficient Portfolios](../../notes/2014__avery_moon.md)
+- 2025 — Ryan Brown — [Supplementing Covariance Matrices: An Application to Thematic Investing](../../notes/2025__ryan_brown.md)
 

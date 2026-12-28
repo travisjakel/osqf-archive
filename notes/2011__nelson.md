@@ -70,8 +70,8 @@ _2011 · Nelson_
 *(none extracted)*
 
 ## See also
-- [`years/2011.md`](../years/2011.md)
-- [`speakers/nelson.md`](../speakers/nelson.md)
+- [`years/2011.md`](../wiki/years/2011.md)
+- [`speakers/nelson.md`](../wiki/speakers/nelson.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (4/4), source=ocr(paddle)*

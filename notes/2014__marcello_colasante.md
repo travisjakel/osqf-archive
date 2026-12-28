@@ -74,9 +74,9 @@ _2014 · Marcello Colasante_
 - Meucci, Ardia, Colasante (2014)
 
 ## See also
-- [`years/2014.md`](../years/2014.md)
-- [`speakers/marcello_colasante.md`](../speakers/marcello_colasante.md)
-- [`topics/portfolio_construction.md`](../topics/portfolio_construction.md)
+- [`years/2014.md`](../wiki/years/2014.md)
+- [`speakers/marcello_colasante.md`](../wiki/speakers/marcello_colasante.md)
+- [`topics/portfolio_construction.md`](../wiki/topics/portfolio_construction.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=50% (2/4), source=ocr(paddle)*

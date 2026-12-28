@@ -68,8 +68,8 @@ _2024 · Ilya Kipnis_
 - Paul Novell's Bond Rotation Strategy
 
 ## See also
-- [`years/2024.md`](../years/2024.md)
-- [`speakers/ilya_kipnis.md`](../speakers/ilya_kipnis.md)
+- [`years/2024.md`](../wiki/years/2024.md)
+- [`speakers/ilya_kipnis.md`](../wiki/speakers/ilya_kipnis.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*

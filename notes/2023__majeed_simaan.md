@@ -90,9 +90,9 @@ _2023 · Majeed Simaan (U.S. Securities and Exchange Commission)_
 - Buy the Dip. Thomas Shohfi, Majeed Simaan (2021), *SSRN Electronic Journal*. <https://doi.org/10.2139/ssrn.3835376>
 
 ## See also
-- [`years/2023.md`](../years/2023.md)
-- [`speakers/majeed_simaan.md`](../speakers/majeed_simaan.md)
-- [`methods/mean_variance_portfolio_optimization.md`](../methods/mean_variance_portfolio_optimization.md)
+- [`years/2023.md`](../wiki/years/2023.md)
+- [`speakers/majeed_simaan.md`](../wiki/speakers/majeed_simaan.md)
+- [`methods/mean_variance_portfolio_optimization.md`](../wiki/methods/mean_variance_portfolio_optimization.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*

@@ -19,6 +19,6 @@ verified:
 2 talk(s) at OSQF.
 
 ## Talks
-- 2018 — [Adventures in Extreme Finance: The Market Risk of Heavy Metal](../notes/2018__william_foote.md)
-- 2022 — [Volatility and Spillover: Facts of Market Life](../notes/2022__william_foote.md)
+- 2018 — [Adventures in Extreme Finance: The Market Risk of Heavy Metal](../../notes/2018__william_foote.md)
+- 2022 — [Volatility and Spillover: Facts of Market Life](../../notes/2022__william_foote.md)
 

@@ -76,8 +76,8 @@ _2023 · Tarun Sanghi (StarMine, San Francisco, USA (LSEG Business))_
 *(none extracted)*
 
 ## See also
-- [`years/2023.md`](../years/2023.md)
-- [`speakers/tarun_sanghi.md`](../speakers/tarun_sanghi.md)
+- [`years/2023.md`](../wiki/years/2023.md)
+- [`speakers/tarun_sanghi.md`](../wiki/speakers/tarun_sanghi.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=75% (3/4)*

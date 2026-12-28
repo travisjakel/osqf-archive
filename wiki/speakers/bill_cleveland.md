@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2014 — [Divide and Recombine for the Analysis of Large Complex Data with R](../notes/2014__bill_cleveland.md)
+- 2014 — [Divide and Recombine for the Analysis of Large Complex Data with R](../../notes/2014__bill_cleveland.md)
 

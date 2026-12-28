@@ -19,6 +19,6 @@ verified:
 2 talk(s) at OSQF.
 
 ## Talks
-- 2013 — [Using Markov Models in R to Understand the Lifecycle of Exchange-traded Derivatives](../notes/2013__grant_cavanaugh.md)
-- 2024 — [Portfolio Returns to Biotech Investment](../notes/2024__grant_cavanaugh.md)
+- 2013 — [Using Markov Models in R to Understand the Lifecycle of Exchange-traded Derivatives](../../notes/2013__grant_cavanaugh.md)
+- 2024 — [Portfolio Returns to Biotech Investment](../../notes/2024__grant_cavanaugh.md)
 

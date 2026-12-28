@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this topic.
 
 ## Talks
-- 2014 — David Matteson — [Identifying Recessions in Real-Time Using Time-Freq. Functional Models](../notes/2014__david_matteson.md)
-- 2022 — Jerzy Pawlowski — [Package backpack for Fast Backtest Simulations of Trading Strategies](../notes/2022__jerzy_pawlowski.md)
+- 2014 — David Matteson — [Identifying Recessions in Real-Time Using Time-Freq. Functional Models](../../notes/2014__david_matteson.md)
+- 2022 — Jerzy Pawlowski — [Package backpack for Fast Backtest Simulations of Trading Strategies](../../notes/2022__jerzy_pawlowski.md)
 

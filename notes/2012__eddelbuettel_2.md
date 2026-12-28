@@ -73,8 +73,8 @@ _2012 · Eddelbuettel_
 - http://dirk.eddelbuettel.com/code/rcpp.html
 
 ## See also
-- [`years/2012.md`](../years/2012.md)
-- [`speakers/eddelbuettel.md`](../speakers/eddelbuettel.md)
+- [`years/2012.md`](../wiki/years/2012.md)
+- [`speakers/eddelbuettel.md`](../wiki/speakers/eddelbuettel.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*

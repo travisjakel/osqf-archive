@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2010 — [Improved Generalized Gram-Charlier Expansions based on Multivariate Skew Distributions](../notes/2010__liu.md)
+- 2010 — [Improved Generalized Gram-Charlier Expansions based on Multivariate Skew Distributions](../../notes/2010__liu.md)
 

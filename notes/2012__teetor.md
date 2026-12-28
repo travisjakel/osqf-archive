@@ -68,9 +68,9 @@ _2012 · Teetor_
 *(none extracted)*
 
 ## See also
-- [`years/2012.md`](../years/2012.md)
-- [`speakers/teetor.md`](../speakers/teetor.md)
-- [`topics/r_programming.md`](../topics/r_programming.md)
+- [`years/2012.md`](../wiki/years/2012.md)
+- [`speakers/teetor.md`](../wiki/speakers/teetor.md)
+- [`topics/r_programming.md`](../wiki/topics/r_programming.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=75% (3/4), source=ocr(paddle)*

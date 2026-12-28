@@ -96,8 +96,8 @@ Food           0.53           0.57           0.71           0.63           0.43
 - Comparing Univariate and Multivariate Models to Forecast Portfolio Value-at-Risk. A. A. P. Santos, F. J. Nogales, E. Ruiz (2012), *Journal of Financial Econometrics*. <https://doi.org/10.1093/jjfinec/nbs015> (free copy: <http://hdl.handle.net/10016/22359>)
 
 ## See also
-- [`years/2019.md`](../years/2019.md)
-- [`speakers/hong_anh_luu.md`](../speakers/hong_anh_luu.md)
+- [`years/2019.md`](../wiki/years/2019.md)
+- [`speakers/hong_anh_luu.md`](../wiki/speakers/hong_anh_luu.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*

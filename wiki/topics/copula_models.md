@@ -19,7 +19,7 @@ verified:
 3 talk(s) discuss this topic.
 
 ## Talks
-- 2012 — Pfaff — [Diversification Reconsidered: Minimum Tail Dependence](../notes/2012__pfaff.md)
-- 2015 — Marius Hofert — [Parallel and other simulations in R made easy: An end-to-end study](../notes/2015__marius_hofert.md)
-- 2025 — Joseph Atwood — [Simulating Multivariate Variables Using Non-Parametric Smoothed Historical Data Procedures](../notes/2025__joseph_atwood.md)
+- 2012 — Pfaff — [Diversification Reconsidered: Minimum Tail Dependence](../../notes/2012__pfaff.md)
+- 2015 — Marius Hofert — [Parallel and other simulations in R made easy: An end-to-end study](../../notes/2015__marius_hofert.md)
+- 2025 — Joseph Atwood — [Simulating Multivariate Variables Using Non-Parametric Smoothed Historical Data Procedures](../../notes/2025__joseph_atwood.md)
 

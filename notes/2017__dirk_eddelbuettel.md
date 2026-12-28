@@ -84,8 +84,8 @@ _2017 · Dirk Eddelbuettel (Ketchum Trading; Debian and R Projects)_
 - Seamless R and C++ Integration with Rcpp. Dirk Eddelbuettel (2013). <https://doi.org/10.1007/978-1-4614-6868-4>
 
 ## See also
-- [`years/2017.md`](../years/2017.md)
-- [`speakers/dirk_eddelbuettel.md`](../speakers/dirk_eddelbuettel.md)
+- [`years/2017.md`](../wiki/years/2017.md)
+- [`speakers/dirk_eddelbuettel.md`](../wiki/speakers/dirk_eddelbuettel.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=33% (1/3), source=ocr(paddle)*

@@ -19,6 +19,6 @@ verified:
 2 talk(s) at OSQF.
 
 ## Talks
-- 2011 — [Better Hedge Ratios](../notes/2011__teetor.md)
-- 2012 — [Fast(er) R Code](../notes/2012__teetor.md)
+- 2011 — [Better Hedge Ratios](../../notes/2011__teetor.md)
+- 2012 — [Fast(er) R Code](../../notes/2012__teetor.md)
 

@@ -70,9 +70,9 @@ _2011 · North (Argonne National Laboratory)_
 - http://repast.sourceforge.net/
 
 ## See also
-- [`years/2011.md`](../years/2011.md)
-- [`speakers/north.md`](../speakers/north.md)
-- [`topics/agent_based_modeling.md`](../topics/agent_based_modeling.md)
+- [`years/2011.md`](../wiki/years/2011.md)
+- [`speakers/north.md`](../wiki/speakers/north.md)
+- [`topics/agent_based_modeling.md`](../wiki/topics/agent_based_modeling.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=33% (1/3), source=ocr(paddle)*

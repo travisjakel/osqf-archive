@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2016 — [Interactively Exploring Financial Trades in R](../notes/2016__ryan_hafen.md)
+- 2016 — [Interactively Exploring Financial Trades in R](../../notes/2016__ryan_hafen.md)
 

@@ -85,9 +85,9 @@ _2011 · Rothermich (Natural Selection Financial, Inc.)_
 - Hemline Index theory (Wikipedia)
 
 ## See also
-- [`years/2011.md`](../years/2011.md)
-- [`speakers/rothermich.md`](../speakers/rothermich.md)
-- [`methods/sentiment_analysis.md`](../methods/sentiment_analysis.md)
+- [`years/2011.md`](../wiki/years/2011.md)
+- [`speakers/rothermich.md`](../wiki/speakers/rothermich.md)
+- [`methods/sentiment_analysis.md`](../wiki/methods/sentiment_analysis.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=0% (0/3), source=ocr(paddle)*

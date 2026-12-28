@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this topic.
 
 ## Talks
-- 2014 — Matthew Dixon — [gpusvcalibration: Fast Stochastic Volatility Model Calibration using GPUs](../notes/2014__matthew_dixon.md)
-- 2016 — Robert McDonald — [The derivmkts package](../notes/2016__robert_mcdonald.md)
+- 2014 — Matthew Dixon — [gpusvcalibration: Fast Stochastic Volatility Model Calibration using GPUs](../../notes/2014__matthew_dixon.md)
+- 2016 — Robert McDonald — [The derivmkts package](../../notes/2016__robert_mcdonald.md)
 

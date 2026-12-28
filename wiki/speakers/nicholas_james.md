@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2015 — [Efficient Multivariate Analysis of Change Points](../notes/2015__nicholas_james.md)
+- 2015 — [Efficient Multivariate Analysis of Change Points](../../notes/2015__nicholas_james.md)
 

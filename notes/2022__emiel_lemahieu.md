@@ -90,8 +90,8 @@ _2022 · Emiel Lemahieu (Faculty of Economics and Business Administration)_
 - Ning et al. [55]
 
 ## See also
-- [`years/2022.md`](../years/2022.md)
-- [`speakers/emiel_lemahieu.md`](../speakers/emiel_lemahieu.md)
+- [`years/2022.md`](../wiki/years/2022.md)
+- [`speakers/emiel_lemahieu.md`](../wiki/speakers/emiel_lemahieu.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3), source=ocr(paddle)*

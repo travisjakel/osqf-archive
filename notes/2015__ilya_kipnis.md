@@ -77,9 +77,9 @@ _2015 · Ilya Kipnis_
 - Varadi 2014
 
 ## See also
-- [`years/2015.md`](../years/2015.md)
-- [`speakers/ilya_kipnis.md`](../speakers/ilya_kipnis.md)
-- [`topics/asset_allocation.md`](../topics/asset_allocation.md)
+- [`years/2015.md`](../wiki/years/2015.md)
+- [`speakers/ilya_kipnis.md`](../wiki/speakers/ilya_kipnis.md)
+- [`topics/asset_allocation.md`](../wiki/topics/asset_allocation.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3), source=ocr(paddle)*

@@ -84,8 +84,8 @@ _2011 · Bollinger (Bollinger Capital Management)_
 - Robert F. Engle III - ARCH model (2003)
 
 ## See also
-- [`years/2011.md`](../years/2011.md)
-- [`speakers/bollinger.md`](../speakers/bollinger.md)
+- [`years/2011.md`](../wiki/years/2011.md)
+- [`speakers/bollinger.md`](../wiki/speakers/bollinger.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (4/4), source=ocr(paddle)*

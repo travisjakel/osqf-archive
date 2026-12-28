@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2023 — [Non-Fungible Token Transactions: Data and Challenges](../notes/2023__jason_cho.md)
+- 2023 — [Non-Fungible Token Transactions: Data and Challenges](../../notes/2023__jason_cho.md)
 

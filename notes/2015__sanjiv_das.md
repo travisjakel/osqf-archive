@@ -91,9 +91,9 @@ _2015 · Sanjiv Das (Santa Clara University)_
 - Haugh, Iyengar, Wang (wp 2014)
 
 ## See also
-- [`years/2015.md`](../years/2015.md)
-- [`speakers/sanjiv_das.md`](../speakers/sanjiv_das.md)
-- [`methods/monte_carlo_simulations.md`](../methods/monte_carlo_simulations.md)
+- [`years/2015.md`](../wiki/years/2015.md)
+- [`speakers/sanjiv_das.md`](../wiki/speakers/sanjiv_das.md)
+- [`methods/monte_carlo_simulations.md`](../wiki/methods/monte_carlo_simulations.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=80% (4/5)*

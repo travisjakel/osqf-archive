@@ -83,8 +83,8 @@ _2015 · Kresimir Kalafatic (PBZ Bank (kresimir.kalafatic@pbz.hr))_
 - www.swift.com
 
 ## See also
-- [`years/2015.md`](../years/2015.md)
-- [`speakers/kresimir_kalafatic.md`](../speakers/kresimir_kalafatic.md)
+- [`years/2015.md`](../wiki/years/2015.md)
+- [`speakers/kresimir_kalafatic.md`](../wiki/speakers/kresimir_kalafatic.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3), source=ocr(paddle)*

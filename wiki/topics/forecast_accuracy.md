@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this topic.
 
 ## Talks
-- 2016 — Eran Raviv — [Forecast combinations in R using the ForecastCombinations package](../notes/2016__eran_raviv.md)
-- 2017 — Andy Tang — [How much structure is best](../notes/2017__andy_tang.md)
+- 2016 — Eran Raviv — [Forecast combinations in R using the ForecastCombinations package](../../notes/2016__eran_raviv.md)
+- 2017 — Andy Tang — [How much structure is best](../../notes/2017__andy_tang.md)
 

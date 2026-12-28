@@ -19,6 +19,6 @@ verified:
 2 talk(s) at OSQF.
 
 ## Talks
-- 2017 — [Forecasting Performance of Markov-Switching GARCH Models: A Large-Scale Empirical Study](../notes/2017__keven_bluteau.md)
-- 2018 — [Abnormal Tone and Abnormal Returns: An Event Study Analysis](../notes/2018__keven_bluteau.md)
+- 2017 — [Forecasting Performance of Markov-Switching GARCH Models: A Large-Scale Empirical Study](../../notes/2017__keven_bluteau.md)
+- 2018 — [Abnormal Tone and Abnormal Returns: An Event Study Analysis](../../notes/2018__keven_bluteau.md)
 

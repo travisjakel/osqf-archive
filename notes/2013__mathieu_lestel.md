@@ -65,8 +65,8 @@ _2013 · Mathieu Lestel_
 - CRAN: http://cran.r-project.org/
 
 ## See also
-- [`years/2013.md`](../years/2013.md)
-- [`speakers/mathieu_lestel.md`](../speakers/mathieu_lestel.md)
+- [`years/2013.md`](../wiki/years/2013.md)
+- [`speakers/mathieu_lestel.md`](../wiki/speakers/mathieu_lestel.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3), source=ocr(paddle)*

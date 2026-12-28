@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2019 — [Collinearity Visualized](../notes/2019__renato_staub.md)
+- 2019 — [Collinearity Visualized](../../notes/2019__renato_staub.md)
 

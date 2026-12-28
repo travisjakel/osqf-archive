@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2009 — [Portfolio Analysis and Optimization with R/Rmetrics](../notes/2009__diethelm_wuertz.md)
+- 2009 — [Portfolio Analysis and Optimization with R/Rmetrics](../../notes/2009__diethelm_wuertz.md)
 

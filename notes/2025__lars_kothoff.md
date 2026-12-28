@@ -84,8 +84,8 @@ _2025 · Lars Kothoff (University of Wyoming)_
 - mlr3pipelines.mlr-org.com
 
 ## See also
-- [`years/2025.md`](../years/2025.md)
-- [`speakers/lars_kothoff.md`](../speakers/lars_kothoff.md)
+- [`years/2025.md`](../wiki/years/2025.md)
+- [`speakers/lars_kothoff.md`](../wiki/speakers/lars_kothoff.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=33% (1/3)*

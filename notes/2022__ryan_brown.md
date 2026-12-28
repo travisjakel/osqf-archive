@@ -74,8 +74,8 @@ _2022 · Ryan Brown (US Portfolio Manager, Quantitative Equity, Allspring Global
 - Machine Learning for Asset Management: New Developments and Financial Applications (book chapter)
 
 ## See also
-- [`years/2022.md`](../years/2022.md)
-- [`speakers/ryan_brown.md`](../speakers/ryan_brown.md)
+- [`years/2022.md`](../wiki/years/2022.md)
+- [`speakers/ryan_brown.md`](../wiki/speakers/ryan_brown.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*

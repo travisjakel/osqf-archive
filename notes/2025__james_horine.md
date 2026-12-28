@@ -78,8 +78,8 @@ _2025 · James Horine_
 *(none extracted)*
 
 ## See also
-- [`years/2025.md`](../years/2025.md)
-- [`speakers/james_horine.md`](../speakers/james_horine.md)
+- [`years/2025.md`](../wiki/years/2025.md)
+- [`speakers/james_horine.md`](../wiki/speakers/james_horine.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (4/4), source=ocr(paddle)*

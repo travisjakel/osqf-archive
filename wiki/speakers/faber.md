@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2011 — [Global Tactical Investing](../notes/2011__faber.md)
+- 2011 — [Global Tactical Investing](../../notes/2011__faber.md)
 

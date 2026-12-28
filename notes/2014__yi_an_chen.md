@@ -77,9 +77,9 @@ _2014 · Yi-An Chen (Department of Economics University of Washington)_
 - Bai and Ng (2002)
 
 ## See also
-- [`years/2014.md`](../years/2014.md)
-- [`speakers/yi_an_chen.md`](../speakers/yi_an_chen.md)
-- [`topics/factor_models.md`](../topics/factor_models.md)
+- [`years/2014.md`](../wiki/years/2014.md)
+- [`speakers/yi_an_chen.md`](../wiki/speakers/yi_an_chen.md)
+- [`topics/factor_models.md`](../wiki/topics/factor_models.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=33% (1/3), source=ocr(paddle)*

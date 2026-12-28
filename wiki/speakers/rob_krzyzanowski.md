@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2015 — [Building Better Credit Models through Deployable Analytics in R](../notes/2015__rob_krzyzanowski.md)
+- 2015 — [Building Better Credit Models through Deployable Analytics in R](../../notes/2015__rob_krzyzanowski.md)
 

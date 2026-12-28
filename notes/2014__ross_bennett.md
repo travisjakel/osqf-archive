@@ -88,9 +88,9 @@ The default function for momentFUN is set.portfolio.moments. We need to write ou
 - Shiny App
 
 ## See also
-- [`years/2014.md`](../years/2014.md)
-- [`speakers/ross_bennett.md`](../speakers/ross_bennett.md)
-- [`topics/portfolio_optimization.md`](../topics/portfolio_optimization.md)
+- [`years/2014.md`](../wiki/years/2014.md)
+- [`speakers/ross_bennett.md`](../wiki/speakers/ross_bennett.md)
+- [`topics/portfolio_optimization.md`](../wiki/topics/portfolio_optimization.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3)*

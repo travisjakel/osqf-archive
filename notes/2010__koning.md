@@ -68,9 +68,9 @@ _2010 · Koning (University of Groningen, The Netherlands)_
 *(none extracted)*
 
 ## See also
-- [`years/2010.md`](../years/2010.md)
-- [`speakers/koning.md`](../speakers/koning.md)
-- [`topics/risk_modeling.md`](../topics/risk_modeling.md)
+- [`years/2010.md`](../wiki/years/2010.md)
+- [`speakers/koning.md`](../wiki/speakers/koning.md)
+- [`topics/risk_modeling.md`](../wiki/topics/risk_modeling.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3)*

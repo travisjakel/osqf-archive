@@ -70,8 +70,8 @@ _2018 · Glenn Schultz_
 *(none extracted)*
 
 ## See also
-- [`years/2018.md`](../years/2018.md)
-- [`speakers/glenn_schultz.md`](../speakers/glenn_schultz.md)
+- [`years/2018.md`](../wiki/years/2018.md)
+- [`speakers/glenn_schultz.md`](../wiki/speakers/glenn_schultz.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3), source=ocr(paddle)*

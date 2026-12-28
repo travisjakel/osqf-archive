@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2016 — [Modeling Divergence Swap Rates](../notes/2016__piotr_orlowski.md)
+- 2016 — [Modeling Divergence Swap Rates](../../notes/2016__piotr_orlowski.md)
 

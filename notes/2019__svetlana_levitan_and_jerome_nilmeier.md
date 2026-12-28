@@ -88,8 +88,8 @@ _2019 · Svetlana Levitan and Jerome Nilmeier (IBM)_
 - Time Series: Theory and Methods. Peter J. Brockwell, Richard A. Davis (1991), *Springer Series in Statistics*. <https://doi.org/10.1007/978-1-4419-0320-4>
 
 ## See also
-- [`years/2019.md`](../years/2019.md)
-- [`speakers/svetlana_levitan_and_jerome_nilmeier.md`](../speakers/svetlana_levitan_and_jerome_nilmeier.md)
+- [`years/2019.md`](../wiki/years/2019.md)
+- [`speakers/svetlana_levitan_and_jerome_nilmeier.md`](../wiki/speakers/svetlana_levitan_and_jerome_nilmeier.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3), source=ocr(paddle)*

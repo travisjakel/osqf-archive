@@ -76,9 +76,9 @@ _2016 · Doug Service (Microsoft)_
 *(none extracted)*
 
 ## See also
-- [`years/2016.md`](../years/2016.md)
-- [`speakers/doug_service.md`](../speakers/doug_service.md)
-- [`topics/cloud_computing.md`](../topics/cloud_computing.md)
+- [`years/2016.md`](../wiki/years/2016.md)
+- [`speakers/doug_service.md`](../wiki/speakers/doug_service.md)
+- [`topics/cloud_computing.md`](../wiki/topics/cloud_computing.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3), source=ocr(paddle)*

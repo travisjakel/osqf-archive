@@ -91,9 +91,9 @@ _2012 · Theussl (Department of Finance, Accounting and Statistics, Institute fo
 - Würtz et al (2009)
 
 ## See also
-- [`years/2012.md`](../years/2012.md)
-- [`speakers/theussl.md`](../speakers/theussl.md)
-- [`methods/linear_programming_lp.md`](../methods/linear_programming_lp.md)
+- [`years/2012.md`](../wiki/years/2012.md)
+- [`speakers/theussl.md`](../wiki/speakers/theussl.md)
+- [`methods/linear_programming_lp.md`](../wiki/methods/linear_programming_lp.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=25% (1/4), source=ocr(paddle)*

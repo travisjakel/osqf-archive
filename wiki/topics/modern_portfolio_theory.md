@@ -19,7 +19,7 @@ verified:
 3 talk(s) discuss this topic.
 
 ## Talks
-- 2011 — Martin — [Tail Risk Budgeting versus Modern Portfolio Theory](../notes/2011__martin.md)
-- 2015 — Ross Bennett — [PortfolioAnalytics: Advanced Moment Estimation & Optimization](../notes/2015__ross_bennett.md)
-- 2018 — Majeed Simaan — [Rational Explanation for Rule-of-Thumb Practices in Asset Allocation](../notes/2018__majeed_simaan.md)
+- 2011 — Martin — [Tail Risk Budgeting versus Modern Portfolio Theory](../../notes/2011__martin.md)
+- 2015 — Ross Bennett — [PortfolioAnalytics: Advanced Moment Estimation & Optimization](../../notes/2015__ross_bennett.md)
+- 2018 — Majeed Simaan — [Rational Explanation for Rule-of-Thumb Practices in Asset Allocation](../../notes/2018__majeed_simaan.md)
 

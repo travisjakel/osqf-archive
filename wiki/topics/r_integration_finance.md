@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this topic.
 
 ## Talks
-- 2012 — Belianina — [OneTick and R for Market Data Time Series Analysis](../notes/2012__belianina.md)
-- 2016 — Maria Belianina — [OneTick and R](../notes/2016__maria_belianina.md)
+- 2012 — Belianina — [OneTick and R for Market Data Time Series Analysis](../../notes/2012__belianina.md)
+- 2016 — Maria Belianina — [OneTick and R](../../notes/2016__maria_belianina.md)
 

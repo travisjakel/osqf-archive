@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this topic.
 
 ## Talks
-- 2016 — Eran Raviv — [Forecast combinations in R using the ForecastCombinations package](../notes/2016__eran_raviv.md)
-- 2018 — Leopoldo Catania — [Predicting Cryptocurrencies Time-Series](../notes/2018__leopoldo_catania.md)
+- 2016 — Eran Raviv — [Forecast combinations in R using the ForecastCombinations package](../../notes/2016__eran_raviv.md)
+- 2018 — Leopoldo Catania — [Predicting Cryptocurrencies Time-Series](../../notes/2018__leopoldo_catania.md)
 

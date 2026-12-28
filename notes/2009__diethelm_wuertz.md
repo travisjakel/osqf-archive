@@ -90,9 +90,9 @@ _2009 · Diethelm Wuertz (ETH Zurich, Rmetrics Association, Theta Fundmanagement
 - Nawrocki 1992
 
 ## See also
-- [`years/2009.md`](../years/2009.md)
-- [`speakers/diethelm_wuertz.md`](../speakers/diethelm_wuertz.md)
-- [`topics/portfolio_optimization.md`](../topics/portfolio_optimization.md)
+- [`years/2009.md`](../wiki/years/2009.md)
+- [`speakers/diethelm_wuertz.md`](../wiki/speakers/diethelm_wuertz.md)
+- [`topics/portfolio_optimization.md`](../wiki/topics/portfolio_optimization.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=75% (3/4), source=ocr(paddle)*

@@ -78,9 +78,9 @@ _2014 · John Burkett (University of Rhode Island Department of Economics)_
 - Samuelson (1977)
 
 ## See also
-- [`years/2014.md`](../years/2014.md)
-- [`speakers/john_burkett.md`](../speakers/john_burkett.md)
-- [`topics/portfolio_optimization.md`](../topics/portfolio_optimization.md)
+- [`years/2014.md`](../wiki/years/2014.md)
+- [`speakers/john_burkett.md`](../wiki/speakers/john_burkett.md)
+- [`topics/portfolio_optimization.md`](../wiki/topics/portfolio_optimization.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=80% (4/5), source=ocr(paddle)*

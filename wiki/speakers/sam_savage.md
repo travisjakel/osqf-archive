@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2023 — [Chancification – The Probability Power Grid](../notes/2023__sam_savage.md)
+- 2023 — [Chancification – The Probability Power Grid](../../notes/2023__sam_savage.md)
 

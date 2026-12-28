@@ -76,8 +76,8 @@ _2019 · Francisco Azeredo and Chris Price (Northern Trust)_
 - Brodersen et al. (2015)
 
 ## See also
-- [`years/2019.md`](../years/2019.md)
-- [`speakers/francisco_azeredo_and_chris_price.md`](../speakers/francisco_azeredo_and_chris_price.md)
+- [`years/2019.md`](../wiki/years/2019.md)
+- [`speakers/francisco_azeredo_and_chris_price.md`](../wiki/speakers/francisco_azeredo_and_chris_price.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (2/2), source=ocr(paddle)*

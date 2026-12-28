@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this method.
 
 ## Talks
-- 2016 — Rishi Narang — [Rage Against the Machine Learning](../notes/2016__rishi_narang.md)
-- 2018 — Li Deng — [AI In Finance](../notes/2018__li_deng.md)
+- 2016 — Rishi Narang — [Rage Against the Machine Learning](../../notes/2016__rishi_narang.md)
+- 2018 — Li Deng — [AI In Finance](../../notes/2018__li_deng.md)
 

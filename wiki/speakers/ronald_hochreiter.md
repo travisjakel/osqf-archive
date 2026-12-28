@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2013 — [Financial Portfolio Optimization with (O)R](../notes/2013__ronald_hochreiter.md)
+- 2013 — [Financial Portfolio Optimization with (O)R](../../notes/2013__ronald_hochreiter.md)
 

@@ -79,10 +79,10 @@ _2023 · Carlos Carvalho (Texas, ASU, Dartmouth, Stanford)_
 - 2022 BART paper
 
 ## See also
-- [`years/2023.md`](../years/2023.md)
-- [`speakers/carlos_carvalho.md`](../speakers/carlos_carvalho.md)
-- [`topics/predictive_modeling.md`](../topics/predictive_modeling.md)
-- [`methods/bayesian_additive_regression_trees_bart.md`](../methods/bayesian_additive_regression_trees_bart.md)
+- [`years/2023.md`](../wiki/years/2023.md)
+- [`speakers/carlos_carvalho.md`](../wiki/speakers/carlos_carvalho.md)
+- [`topics/predictive_modeling.md`](../wiki/topics/predictive_modeling.md)
+- [`methods/bayesian_additive_regression_trees_bart.md`](../wiki/methods/bayesian_additive_regression_trees_bart.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (4/4), source=ocr(paddle)*

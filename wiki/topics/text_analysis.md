@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this topic.
 
 ## Talks
-- 2017 — Qiang Kou — [Text analysis using Apache MxNet](../notes/2017__qiang_kou.md)
-- 2025 — Kris Boudt — [Evolution of the Prudent Person Rule: Information from Pension Fund Disclosures](../notes/2025__kris_boudt.md)
+- 2017 — Qiang Kou — [Text analysis using Apache MxNet](../../notes/2017__qiang_kou.md)
+- 2025 — Kris Boudt — [Evolution of the Prudent Person Rule: Information from Pension Fund Disclosures](../../notes/2025__kris_boudt.md)
 

@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2013 — [Recovering Risk Neutral Density from Traded Options Using R](../notes/2013__kam_hamidieh.md)
+- 2013 — [Recovering Risk Neutral Density from Traded Options Using R](../../notes/2013__kam_hamidieh.md)
 

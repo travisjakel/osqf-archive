@@ -19,6 +19,6 @@ verified:
 2 talk(s) at OSQF.
 
 ## Talks
-- 2009 — [Random Portfolios: Theory and Practice](../notes/2009__patrick_burns.md)
-- 2016 — [Some Linguistics of Quantitative Finance](../notes/2016__patrick_burns.md)
+- 2009 — [Random Portfolios: Theory and Practice](../../notes/2009__patrick_burns.md)
+- 2016 — [Some Linguistics of Quantitative Finance](../../notes/2016__patrick_burns.md)
 

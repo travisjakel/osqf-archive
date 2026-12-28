@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2015 — [Detecting Multivariate Financial Data Outliers using Calibrated Robust Mahalanobis Distances](../notes/2015__chris_green.md)
+- 2015 — [Detecting Multivariate Financial Data Outliers using Calibrated Robust Mahalanobis Distances](../../notes/2015__chris_green.md)
 

@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this topic.
 
 ## Talks
-- 2015 — Kresimir Kalafatic — [Financial network analysis using SWIFT and R](../notes/2015__kresimir_kalafatic.md)
-- 2016 — Mark Bennett — [Measuring Income Statement Sharpe Ratios using R](../notes/2016__mark_bennett.md)
+- 2015 — Kresimir Kalafatic — [Financial network analysis using SWIFT and R](../../notes/2015__kresimir_kalafatic.md)
+- 2016 — Mark Bennett — [Measuring Income Statement Sharpe Ratios using R](../../notes/2016__mark_bennett.md)
 

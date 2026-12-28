@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this topic.
 
 ## Talks
-- 2014 — Heidi Chen — [An R Package on Credit Default Swaps](../notes/2014__heidi_chen.md)
-- 2019 — Vyacheslav Arbuzov — [Rusquant: another way of trading with R](../notes/2019__vyacheslav_arbuzov.md)
+- 2014 — Heidi Chen — [An R Package on Credit Default Swaps](../../notes/2014__heidi_chen.md)
+- 2019 — Vyacheslav Arbuzov — [Rusquant: another way of trading with R](../../notes/2019__vyacheslav_arbuzov.md)
 

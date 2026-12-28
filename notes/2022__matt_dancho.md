@@ -70,10 +70,10 @@ _2022 · Matt Dancho (Business Science)_
 *(none extracted)*
 
 ## See also
-- [`years/2022.md`](../years/2022.md)
-- [`speakers/matt_dancho.md`](../speakers/matt_dancho.md)
-- [`topics/financial_forecasting.md`](../topics/financial_forecasting.md)
-- [`methods/xgboost.md`](../methods/xgboost.md)
+- [`years/2022.md`](../wiki/years/2022.md)
+- [`speakers/matt_dancho.md`](../wiki/speakers/matt_dancho.md)
+- [`topics/financial_forecasting.md`](../wiki/topics/financial_forecasting.md)
+- [`methods/xgboost.md`](../wiki/methods/xgboost.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3), source=ocr(paddle)*

@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2010 — [Testing, Monitoring and Dating Structural Change in FX Regimes](../notes/2010__zeileis.md)
+- 2010 — [Testing, Monitoring and Dating Structural Change in FX Regimes](../../notes/2010__zeileis.md)
 

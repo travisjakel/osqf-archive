@@ -79,8 +79,8 @@ _2025 · Gustavo Schwenkler (Santa Clara University / Man Numeric)_
 - The Network Origins of Aggregate Fluctuations. Daron Acemoglu, Vasco M. Carvalho, Asuman E. Ozdaglar et al. (2011). <https://doi.org/10.2139/ssrn.1947096> (free copy: <https://dspace.mit.edu/bitstream/1721.1/72578/1/Acemoglu_The%20Network.pdf>)
 
 ## See also
-- [`years/2025.md`](../years/2025.md)
-- [`speakers/gustavo_schwenkler.md`](../speakers/gustavo_schwenkler.md)
+- [`years/2025.md`](../wiki/years/2025.md)
+- [`speakers/gustavo_schwenkler.md`](../wiki/speakers/gustavo_schwenkler.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3), source=ocr(paddle)*

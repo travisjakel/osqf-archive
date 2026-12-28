@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2019 — [Correlations in asynchronous markets](../notes/2019__aakriti_mittal.md)
+- 2019 — [Correlations in asynchronous markets](../../notes/2019__aakriti_mittal.md)
 

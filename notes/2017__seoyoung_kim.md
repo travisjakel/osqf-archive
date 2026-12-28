@@ -71,8 +71,8 @@ _2017 · Seoyoung Kim (Santa Clara University (SCU))_
 - Enron Email Corpus (used in prior studies, e.g., 'Enron Email Dataset' by K. D. et al.)
 
 ## See also
-- [`years/2017.md`](../years/2017.md)
-- [`speakers/seoyoung_kim.md`](../speakers/seoyoung_kim.md)
+- [`years/2017.md`](../wiki/years/2017.md)
+- [`speakers/seoyoung_kim.md`](../wiki/speakers/seoyoung_kim.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=0% (0/4), source=ocr(paddle)*

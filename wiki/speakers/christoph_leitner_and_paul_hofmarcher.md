@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2009 — [Latent Variable Approach to Validate Credit Rating](../notes/2009__christoph_leitner_and_paul_hofmarcher.md)
+- 2009 — [Latent Variable Approach to Validate Credit Rating](../../notes/2009__christoph_leitner_and_paul_hofmarcher.md)
 

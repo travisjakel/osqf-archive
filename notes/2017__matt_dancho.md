@@ -89,9 +89,9 @@ group_by(symbol)
 - H. Wickham, 2017. URL https://www.rstudio.com/resources/videos/data-science-in-thetidyverse/
 
 ## See also
-- [`years/2017.md`](../years/2017.md)
-- [`speakers/matt_dancho.md`](../speakers/matt_dancho.md)
-- [`topics/financial_data_analysis.md`](../topics/financial_data_analysis.md)
+- [`years/2017.md`](../wiki/years/2017.md)
+- [`speakers/matt_dancho.md`](../wiki/speakers/matt_dancho.md)
+- [`topics/financial_data_analysis.md`](../wiki/topics/financial_data_analysis.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*

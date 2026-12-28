@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2009 — [Statistics for Financial Engineering: Some Examples](../notes/2009__david_ruppert.md)
+- 2009 — [Statistics for Financial Engineering: Some Examples](../../notes/2009__david_ruppert.md)
 

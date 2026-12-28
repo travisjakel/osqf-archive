@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this method.
 
 ## Talks
-- 2015 — Ross Bennett — [PortfolioAnalytics: Advanced Moment Estimation & Optimization](../notes/2015__ross_bennett.md)
-- 2019 — Kris Boudt — [Multivariate GARCH models in R](../notes/2019__kris_boudt.md)
+- 2015 — Ross Bennett — [PortfolioAnalytics: Advanced Moment Estimation & Optimization](../../notes/2015__ross_bennett.md)
+- 2019 — Kris Boudt — [Multivariate GARCH models in R](../../notes/2019__kris_boudt.md)
 

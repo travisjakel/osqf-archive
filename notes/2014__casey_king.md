@@ -80,8 +80,8 @@ _2014 · Casey King (Phronesis, LLC / Yale University)_
 - FINRA enforcement actions
 
 ## See also
-- [`years/2014.md`](../years/2014.md)
-- [`speakers/casey_king.md`](../speakers/casey_king.md)
+- [`years/2014.md`](../wiki/years/2014.md)
+- [`speakers/casey_king.md`](../wiki/speakers/casey_king.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*

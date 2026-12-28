@@ -66,8 +66,8 @@ _2016 · Mario Annau_
 *(none extracted)*
 
 ## See also
-- [`years/2016.md`](../years/2016.md)
-- [`speakers/mario_annau.md`](../speakers/mario_annau.md)
+- [`years/2016.md`](../wiki/years/2016.md)
+- [`speakers/mario_annau.md`](../wiki/speakers/mario_annau.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*

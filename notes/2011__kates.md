@@ -81,8 +81,8 @@ _2011 · Kates (GKX Associates Inc.)_
 - Agesen et al. '92
 
 ## See also
-- [`years/2011.md`](../years/2011.md)
-- [`speakers/kates.md`](../speakers/kates.md)
+- [`years/2011.md`](../wiki/years/2011.md)
+- [`speakers/kates.md`](../wiki/speakers/kates.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*

@@ -76,8 +76,8 @@ _2011 · Kumar_
 - Dong et.al(2008)
 
 ## See also
-- [`years/2011.md`](../years/2011.md)
-- [`speakers/kumar.md`](../speakers/kumar.md)
+- [`years/2011.md`](../wiki/years/2011.md)
+- [`speakers/kumar.md`](../wiki/speakers/kumar.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (4/4)*

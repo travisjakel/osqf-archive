@@ -19,10 +19,10 @@ verified:
 6 talk(s) at OSQF.
 
 ## Talks
-- 2014 — [Data Mining with Markowitz Portfolio Optimization in Higher Dimensions](../notes/2014__mark_bennett.md)
-- 2015 — [Gaussian Mixture Models for Extreme Events](../notes/2015__mark_bennett.md)
-- 2016 — [Implementation of Value Strategies using R](../notes/2016__mark_bennett_2.md)
-- 2016 — [Measuring Income Statement Sharpe Ratios using R](../notes/2016__mark_bennett.md)
-- 2023 — [No Mystery: Synthetic Limit Order Books and Accelerated Training for Market Direction Prediction](../notes/2023__mark_bennett.md)
-- 2025 — [Acceleration of Short Term Alpha Algorithmic Trading Simulations](../notes/2025__mark_bennett.md)
+- 2014 — [Data Mining with Markowitz Portfolio Optimization in Higher Dimensions](../../notes/2014__mark_bennett.md)
+- 2015 — [Gaussian Mixture Models for Extreme Events](../../notes/2015__mark_bennett.md)
+- 2016 — [Implementation of Value Strategies using R](../../notes/2016__mark_bennett_2.md)
+- 2016 — [Measuring Income Statement Sharpe Ratios using R](../../notes/2016__mark_bennett.md)
+- 2023 — [No Mystery: Synthetic Limit Order Books and Accelerated Training for Market Direction Prediction](../../notes/2023__mark_bennett.md)
+- 2025 — [Acceleration of Short Term Alpha Algorithmic Trading Simulations](../../notes/2025__mark_bennett.md)
 

@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2012 — [Time Series Forecasting with State Space Models](../notes/2012__yollin_and_zivot.md)
+- 2012 — [Time Series Forecasting with State Space Models](../../notes/2012__yollin_and_zivot.md)
 

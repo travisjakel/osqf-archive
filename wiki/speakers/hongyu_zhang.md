@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2019 — [Improved Corwin-Schultz estimation](../notes/2019__hongyu_zhang.md)
+- 2019 — [Improved Corwin-Schultz estimation](../../notes/2019__hongyu_zhang.md)
 

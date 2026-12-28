@@ -76,8 +76,8 @@ _2018 · Kyle Balkissoon (IBM)_
 *(none extracted)*
 
 ## See also
-- [`years/2018.md`](../years/2018.md)
-- [`speakers/kyle_balkissoon.md`](../speakers/kyle_balkissoon.md)
+- [`years/2018.md`](../wiki/years/2018.md)
+- [`speakers/kyle_balkissoon.md`](../wiki/speakers/kyle_balkissoon.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (4/4), source=ocr(paddle)*

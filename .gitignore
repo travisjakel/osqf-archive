@@ -1,5 +1,6 @@
 # data / release assets live in GitHub Releases, not the tree
 *.duckdb
+!osqfarchive/inst/extdata/example.duckdb
 *.duckdb.wal
 *.fst
 _cache/

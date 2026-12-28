@@ -47,7 +47,7 @@ describe the talks the archive indexes.
 
 This archive derives from presentation files **publicly posted** on the
 osQF / R-in-finance conference websites (osqf.org and its predecessor
-domains), 2009–2026.
+domains), 2009–2025.
 
 What this repository and its release assets contain:
 

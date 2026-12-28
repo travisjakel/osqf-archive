@@ -85,8 +85,8 @@ _2018 · XIn Chen (University of Washington, Department of Applied Mathematics)_
 - Generalized Linear Model for Gamma Distributed Variables via Elastic Net Regularization. Xin Chen, Aleksandr Y. Aravkin, R. Douglas Martin (2018), *arXiv*. <https://arxiv.org/abs/1804.07780> (free copy: <https://arxiv.org/abs/1804.07780>)
 
 ## See also
-- [`years/2018.md`](../years/2018.md)
-- [`speakers/xin_chen.md`](../speakers/xin_chen.md)
+- [`years/2018.md`](../wiki/years/2018.md)
+- [`speakers/xin_chen.md`](../wiki/speakers/xin_chen.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=25% (1/4), source=ocr(paddle)*

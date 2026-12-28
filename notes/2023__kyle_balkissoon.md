@@ -69,8 +69,8 @@ _2023 · Kyle Balkissoon (Stance Capital LLC)_
 *(none extracted)*
 
 ## See also
-- [`years/2023.md`](../years/2023.md)
-- [`speakers/kyle_balkissoon.md`](../speakers/kyle_balkissoon.md)
+- [`years/2023.md`](../wiki/years/2023.md)
+- [`speakers/kyle_balkissoon.md`](../wiki/speakers/kyle_balkissoon.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=33% (1/3), source=ocr(paddle)*

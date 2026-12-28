@@ -90,8 +90,8 @@ R Application Space
 - http://jeffreyhorner.tumblr.com/
 
 ## See also
-- [`years/2011.md`](../years/2011.md)
-- [`speakers/horner.md`](../speakers/horner.md)
+- [`years/2011.md`](../wiki/years/2011.md)
+- [`speakers/horner.md`](../wiki/speakers/horner.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=60% (3/5), source=ocr(paddle)*

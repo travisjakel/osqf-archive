@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this method.
 
 ## Talks
-- 2010 — Zeileis — [Testing, Monitoring and Dating Structural Change in FX Regimes](../notes/2010__zeileis.md)
-- 2018 — R. Douglas Martin — [Tutorial on Robust Statistics in Quantitative Finance](../notes/2018__r_douglas_martin.md)
+- 2010 — Zeileis — [Testing, Monitoring and Dating Structural Change in FX Regimes](../../notes/2010__zeileis.md)
+- 2018 — R. Douglas Martin — [Tutorial on Robust Statistics in Quantitative Finance](../../notes/2018__r_douglas_martin.md)
 

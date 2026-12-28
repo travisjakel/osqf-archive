@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2018 — [Implementation of the stochastic volatility and interest rate model with multiple GPUs in R](../notes/2018__jj_lay.md)
+- 2018 — [Implementation of the stochastic volatility and interest rate model with multiple GPUs in R](../../notes/2018__jj_lay.md)
 

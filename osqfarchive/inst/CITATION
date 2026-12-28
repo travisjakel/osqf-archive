@@ -1,0 +1,9 @@
+bibentry(
+  bibtype = "Misc",
+  title = "osqf-archive: a searchable archive of osQF / R-in-finance conference talks, 2009-2025",
+  author = person("Travis S.", "Jakel"),
+  year = "2026",
+  url = "https://github.com/travisjakel/osqf-archive",
+  header = "To cite the archive:",
+  footer = "When you rely on what a talk says, cite the talk and its speaker as well."
+)

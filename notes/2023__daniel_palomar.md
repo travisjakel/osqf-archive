@@ -82,8 +82,8 @@ _2023 · Daniel Palomar (Hong Kong University of Science and Technology (HKUST))
 - Sun et al. (2017)
 
 ## See also
-- [`years/2023.md`](../years/2023.md)
-- [`speakers/daniel_palomar.md`](../speakers/daniel_palomar.md)
+- [`years/2023.md`](../wiki/years/2023.md)
+- [`speakers/daniel_palomar.md`](../wiki/speakers/daniel_palomar.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=33% (1/3)*

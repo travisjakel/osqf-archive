@@ -74,8 +74,8 @@ _2022 · Shilin Zhang (Ghent University)_
 - Gennaioli and Rossi (2010)
 
 ## See also
-- [`years/2022.md`](../years/2022.md)
-- [`speakers/shilin_zhang.md`](../speakers/shilin_zhang.md)
+- [`years/2022.md`](../wiki/years/2022.md)
+- [`speakers/shilin_zhang.md`](../wiki/speakers/shilin_zhang.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (4/4), source=ocr(paddle)*

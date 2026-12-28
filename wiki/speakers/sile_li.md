@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2016 — [Constructing US Employment Google Search Index by Applying Principal Component Analysis](../notes/2016__sile_li.md)
+- 2016 — [Constructing US Employment Google Search Index by Applying Principal Component Analysis](../../notes/2016__sile_li.md)
 

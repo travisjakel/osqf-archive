@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2014 — [An R Package on Credit Default Swaps](../notes/2014__heidi_chen.md)
+- 2014 — [An R Package on Credit Default Swaps](../../notes/2014__heidi_chen.md)
 

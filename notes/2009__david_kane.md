@@ -67,9 +67,9 @@ _2009 · David Kane_
 - Starmine Smart Indicator
 
 ## See also
-- [`years/2009.md`](../years/2009.md)
-- [`speakers/david_kane.md`](../speakers/david_kane.md)
-- [`topics/performance_measurement.md`](../topics/performance_measurement.md)
+- [`years/2009.md`](../wiki/years/2009.md)
+- [`speakers/david_kane.md`](../wiki/speakers/david_kane.md)
+- [`topics/performance_measurement.md`](../wiki/topics/performance_measurement.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=33% (1/3), source=ocr(paddle)*

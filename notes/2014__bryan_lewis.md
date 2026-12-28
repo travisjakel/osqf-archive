@@ -76,9 +76,9 @@ user system elapsed
 - Golub (quadrature rules)
 
 ## See also
-- [`years/2014.md`](../years/2014.md)
-- [`speakers/bryan_lewis.md`](../speakers/bryan_lewis.md)
-- [`topics/network_analysis.md`](../topics/network_analysis.md)
+- [`years/2014.md`](../wiki/years/2014.md)
+- [`speakers/bryan_lewis.md`](../wiki/speakers/bryan_lewis.md)
+- [`topics/network_analysis.md`](../wiki/topics/network_analysis.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*

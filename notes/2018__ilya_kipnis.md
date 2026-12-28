@@ -71,8 +71,8 @@ _2018 · Ilya Kipnis_
 - Invest In Vol (Volatility RIA)
 
 ## See also
-- [`years/2018.md`](../years/2018.md)
-- [`speakers/ilya_kipnis.md`](../speakers/ilya_kipnis.md)
+- [`years/2018.md`](../wiki/years/2018.md)
+- [`speakers/ilya_kipnis.md`](../wiki/speakers/ilya_kipnis.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=0% (0/3), source=ocr(paddle)*

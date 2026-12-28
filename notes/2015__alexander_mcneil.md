@@ -85,9 +85,9 @@ _2015 · Alexander McNeil (Heriot-Watt University, Edinburgh)_
 - Modeling Default Risk. Peter Crosbie, Jeffrey Bohn (2019), *World Scientific Reference on Contingent Claims Analysis in Corporate Finance*. <https://doi.org/10.1142/9789814759595_0020>
 
 ## See also
-- [`years/2015.md`](../years/2015.md)
-- [`speakers/alexander_mcneil.md`](../speakers/alexander_mcneil.md)
-- [`topics/credit_risk_modeling.md`](../topics/credit_risk_modeling.md)
+- [`years/2015.md`](../wiki/years/2015.md)
+- [`speakers/alexander_mcneil.md`](../wiki/speakers/alexander_mcneil.md)
+- [`topics/credit_risk_modeling.md`](../wiki/topics/credit_risk_modeling.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=75% (3/4), source=ocr(paddle)*

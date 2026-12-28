@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2018 — [Asset and Liability Management with R](../notes/2018__daniel_melendez.md)
+- 2018 — [Asset and Liability Management with R](../../notes/2018__daniel_melendez.md)
 

@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2011 — [The Impact of News Readability on Market Response Times](../notes/2011__switanek.md)
+- 2011 — [The Impact of News Readability on Market Response Times](../../notes/2011__switanek.md)
 

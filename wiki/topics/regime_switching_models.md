@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this topic.
 
 ## Talks
-- 2013 — Kris Boudt — [Regime Switches in Volatility and Correlation of Financial Institutions](../notes/2013__kris_boudt.md)
-- 2015 — Matt Brigida — [Markov Regime-Switching (and some State Space) Models in Energy Markets](../notes/2015__matt_brigida.md)
+- 2013 — Kris Boudt — [Regime Switches in Volatility and Correlation of Financial Institutions](../../notes/2013__kris_boudt.md)
+- 2015 — Matt Brigida — [Markov Regime-Switching (and some State Space) Models in Energy Markets](../../notes/2015__matt_brigida.md)
 

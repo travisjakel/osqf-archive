@@ -19,6 +19,6 @@ verified:
 2 talk(s) at OSQF.
 
 ## Talks
-- 2014 — [Introduction to data.table](../notes/2014__matt_dowle.md)
-- 2015 — [Fast automatic indexing with data.table](../notes/2015__matt_dowle.md)
+- 2014 — [Introduction to data.table](../../notes/2014__matt_dowle.md)
+- 2015 — [Fast automatic indexing with data.table](../../notes/2015__matt_dowle.md)
 

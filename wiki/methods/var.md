@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this method.
 
 ## Talks
-- 2013 — Ruey Tsay — [Multivariate Processes in R](../notes/2013__ruey_tsay.md)
-- 2023 — Arno De Block — [A media news-based economic clock for state-based nowcasting of GDP growth](../notes/2023__arno_de_block.md)
+- 2013 — Ruey Tsay — [Multivariate Processes in R](../../notes/2013__ruey_tsay.md)
+- 2023 — Arno De Block — [A media news-based economic clock for state-based nowcasting of GDP growth](../../notes/2023__arno_de_block.md)
 

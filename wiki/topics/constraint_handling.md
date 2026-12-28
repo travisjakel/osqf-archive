@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this topic.
 
 ## Talks
-- 2009 — Diethelm Wuertz — [Portfolio Analysis and Optimization with R/Rmetrics](../notes/2009__diethelm_wuertz.md)
-- 2014 — Ross Bennett — [Complex Portfolio Optimization with PortfolioAnalytics](../notes/2014__ross_bennett.md)
+- 2009 — Diethelm Wuertz — [Portfolio Analysis and Optimization with R/Rmetrics](../../notes/2009__diethelm_wuertz.md)
+- 2014 — Ross Bennett — [Complex Portfolio Optimization with PortfolioAnalytics](../../notes/2014__ross_bennett.md)
 

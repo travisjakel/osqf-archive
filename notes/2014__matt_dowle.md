@@ -83,9 +83,9 @@ _2014 · Matt Dowle_
 - http://stackoverflow.com/questions/tagged/data.table
 
 ## See also
-- [`years/2014.md`](../years/2014.md)
-- [`speakers/matt_dowle.md`](../speakers/matt_dowle.md)
-- [`topics/data_manipulation_r.md`](../topics/data_manipulation_r.md)
+- [`years/2014.md`](../wiki/years/2014.md)
+- [`speakers/matt_dowle.md`](../wiki/speakers/matt_dowle.md)
+- [`topics/data_manipulation_r.md`](../wiki/topics/data_manipulation_r.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=80% (4/5), source=ocr(paddle)*

@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this topic.
 
 ## Talks
-- 2017 — Matt Dancho — [New Tools for Performing Financial Analysis Within the 'Tidy' Ecosystem](../notes/2017__matt_dancho.md)
-- 2018 — Matt Dancho — [A Time Series Platform For The Tidyverse](../notes/2018__matt_dancho.md)
+- 2017 — Matt Dancho — [New Tools for Performing Financial Analysis Within the 'Tidy' Ecosystem](../../notes/2017__matt_dancho.md)
+- 2018 — Matt Dancho — [A Time Series Platform For The Tidyverse](../../notes/2018__matt_dancho.md)
 

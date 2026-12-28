@@ -71,8 +71,8 @@ _2009 · Roger Koenker (University of Illinois at Urbana-Champaign)_
 - Koenker and Hallock (2001)
 
 ## See also
-- [`years/2009.md`](../years/2009.md)
-- [`speakers/roger_koenker.md`](../speakers/roger_koenker.md)
+- [`years/2009.md`](../wiki/years/2009.md)
+- [`speakers/roger_koenker.md`](../wiki/speakers/roger_koenker.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=33% (1/3)*

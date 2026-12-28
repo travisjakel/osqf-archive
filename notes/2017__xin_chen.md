@@ -69,9 +69,9 @@ _2017 · Xin Chen (University of Washington)_
 *(none extracted)*
 
 ## See also
-- [`years/2017.md`](../years/2017.md)
-- [`speakers/xin_chen.md`](../speakers/xin_chen.md)
-- [`topics/risk_performance_estimation.md`](../topics/risk_performance_estimation.md)
+- [`years/2017.md`](../wiki/years/2017.md)
+- [`speakers/xin_chen.md`](../wiki/speakers/xin_chen.md)
+- [`topics/risk_performance_estimation.md`](../wiki/topics/risk_performance_estimation.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (4/4)*

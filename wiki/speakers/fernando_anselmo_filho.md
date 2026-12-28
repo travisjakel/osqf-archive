@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2019 — [Mergers and acquisitions: Influence of competition on the target company evaluation.](../notes/2019__fernando_anselmo_filho.md)
+- 2019 — [Mergers and acquisitions: Influence of competition on the target company evaluation.](../../notes/2019__fernando_anselmo_filho.md)
 

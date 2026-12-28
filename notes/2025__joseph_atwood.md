@@ -83,9 +83,9 @@ _2025 · Joseph Atwood (Montana State University - Bozeman)_
 - Modeling Multivariate Variables Using Historical Copulas. Joseph Atwood (2025). <https://doi.org/10.2139/ssrn.5337931>
 
 ## See also
-- [`years/2025.md`](../years/2025.md)
-- [`speakers/joseph_atwood.md`](../speakers/joseph_atwood.md)
-- [`topics/risk_management.md`](../topics/risk_management.md)
+- [`years/2025.md`](../wiki/years/2025.md)
+- [`speakers/joseph_atwood.md`](../wiki/speakers/joseph_atwood.md)
+- [`topics/risk_management.md`](../wiki/topics/risk_management.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*

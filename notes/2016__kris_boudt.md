@@ -74,8 +74,8 @@ _2016 · Kris Boudt (Vrije Universiteit Brussel, Amsterdam)_
 - Block Rearranging Elements within Matrix Columns to Minimize the Variability of the Row Sums. Kris Boudt, Steven Vanduffel, Kristof Verbeken (2015), *SSRN Electronic Journal*. <https://doi.org/10.2139/ssrn.2634669> (free copy: <https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=2634669>)
 
 ## See also
-- [`years/2016.md`](../years/2016.md)
-- [`speakers/kris_boudt.md`](../speakers/kris_boudt.md)
+- [`years/2016.md`](../wiki/years/2016.md)
+- [`speakers/kris_boudt.md`](../wiki/speakers/kris_boudt.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=33% (1/3), source=ocr(paddle)*

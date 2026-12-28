@@ -78,8 +78,8 @@ _2015 · Chris Green (University of Washington)_
 - The Distribution of Robust Distances. Johanna Hardin, David M Rocke (2005), *Journal of Computational and Graphical Statistics*. <https://doi.org/10.1198/106186005x77685>
 
 ## See also
-- [`years/2015.md`](../years/2015.md)
-- [`speakers/chris_green.md`](../speakers/chris_green.md)
+- [`years/2015.md`](../wiki/years/2015.md)
+- [`speakers/chris_green.md`](../wiki/speakers/chris_green.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=0% (0/3), source=ocr(paddle)*

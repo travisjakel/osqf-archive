@@ -70,8 +70,8 @@ _2009 · David Matteson (Cornell University)_
 - Hyväriinen et al. (2001)
 
 ## See also
-- [`years/2009.md`](../years/2009.md)
-- [`speakers/david_matteson.md`](../speakers/david_matteson.md)
+- [`years/2009.md`](../wiki/years/2009.md)
+- [`speakers/david_matteson.md`](../wiki/speakers/david_matteson.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3), source=ocr(paddle)*

@@ -19,6 +19,6 @@ verified:
 2 talk(s) at OSQF.
 
 ## Talks
-- 2025 — [MLR3 Pipelines](../notes/2025__lars_kothoff_2.md)
-- 2025 — [mlr3 Pipelines](../notes/2025__lars_kothoff.md)
+- 2025 — [MLR3 Pipelines](../../notes/2025__lars_kothoff_2.md)
+- 2025 — [mlr3 Pipelines](../../notes/2025__lars_kothoff.md)
 

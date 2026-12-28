@@ -80,9 +80,9 @@ _2018 · JJ Lay (Thompson Machinery)_
 - Lay, H., Colgin, Z., Reshniak, V., & Khaliq, A. (2018)
 
 ## See also
-- [`years/2018.md`](../years/2018.md)
-- [`speakers/jj_lay.md`](../speakers/jj_lay.md)
-- [`topics/stochastic_volatility_modeling.md`](../topics/stochastic_volatility_modeling.md)
+- [`years/2018.md`](../wiki/years/2018.md)
+- [`speakers/jj_lay.md`](../wiki/speakers/jj_lay.md)
+- [`topics/stochastic_volatility_modeling.md`](../wiki/topics/stochastic_volatility_modeling.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3), source=ocr(paddle)*

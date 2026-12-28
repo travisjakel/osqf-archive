@@ -65,8 +65,8 @@ _2014 · Steven Greiner_
 *(none extracted)*
 
 ## See also
-- [`years/2014.md`](../years/2014.md)
-- [`speakers/steven_greiner.md`](../speakers/steven_greiner.md)
+- [`years/2014.md`](../wiki/years/2014.md)
+- [`speakers/steven_greiner.md`](../wiki/speakers/steven_greiner.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=0% (0/5), source=ocr(paddle)*

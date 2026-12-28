@@ -19,6 +19,6 @@ verified:
 2 talk(s) at OSQF.
 
 ## Talks
-- 2018 — [](../notes/2018__transition_to_cruz_blanca.md)
-- 2019 — [Transition to Cruz Blanca](../notes/2019__transition_to_cruz_blanca.md)
+- 2018 — [](../../notes/2018__transition_to_cruz_blanca.md)
+- 2019 — [Transition to Cruz Blanca](../../notes/2019__transition_to_cruz_blanca.md)
 

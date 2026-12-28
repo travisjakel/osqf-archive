@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this topic.
 
 ## Talks
-- 2012 — Eddelbuettel — [Rcpp and RInside for R and C++ Integration](../notes/2012__eddelbuettel.md)
-- 2016 — Dirk Eddelbuettel — [Rblapi Revisited: One Year Later](../notes/2016__dirk_eddelbuettel_2.md)
+- 2012 — Eddelbuettel — [Rcpp and RInside for R and C++ Integration](../../notes/2012__eddelbuettel.md)
+- 2016 — Dirk Eddelbuettel — [Rblapi Revisited: One Year Later](../../notes/2016__dirk_eddelbuettel_2.md)
 

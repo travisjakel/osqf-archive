@@ -19,6 +19,6 @@ verified:
 2 talk(s) at OSQF.
 
 ## Talks
-- 2014 — [eventstudies: An R Package for Conducting Event Studies](../notes/2014__chirag_anand.md)
-- 2016 — [Liquidity provision in a high-frequency environment](../notes/2016__chirag_anand.md)
+- 2014 — [eventstudies: An R Package for Conducting Event Studies](../../notes/2014__chirag_anand.md)
+- 2016 — [Liquidity provision in a high-frequency environment](../../notes/2016__chirag_anand.md)
 

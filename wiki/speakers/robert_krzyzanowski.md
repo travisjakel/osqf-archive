@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2017 — [Syberia: A development framework for R](../notes/2017__robert_krzyzanowski.md)
+- 2017 — [Syberia: A development framework for R](../../notes/2017__robert_krzyzanowski.md)
 

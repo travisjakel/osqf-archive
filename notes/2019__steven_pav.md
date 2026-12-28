@@ -80,9 +80,9 @@ _2019 · Steven Pav_
 - A Short Sharpe Course. Steven Pav (2017), *SSRN Electronic Journal*. <https://doi.org/10.2139/ssrn.3036276>
 
 ## See also
-- [`years/2019.md`](../years/2019.md)
-- [`speakers/steven_pav.md`](../speakers/steven_pav.md)
-- [`methods/bonferroni_correction.md`](../methods/bonferroni_correction.md)
+- [`years/2019.md`](../wiki/years/2019.md)
+- [`speakers/steven_pav.md`](../wiki/speakers/steven_pav.md)
+- [`methods/bonferroni_correction.md`](../wiki/methods/bonferroni_correction.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3), source=ocr(paddle)*

@@ -85,8 +85,8 @@ version: 1.12.0
 - Machine Learning: The High Interest Credit Card of Technical Debt (2014) NIPS 2014 Workshop proceedings D. Sculley, Gary Holt, Daniel Golovin, et al
 
 ## See also
-- [`years/2017.md`](../years/2017.md)
-- [`speakers/robert_krzyzanowski.md`](../speakers/robert_krzyzanowski.md)
+- [`years/2017.md`](../wiki/years/2017.md)
+- [`speakers/robert_krzyzanowski.md`](../wiki/speakers/robert_krzyzanowski.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (7/7), source=ocr(paddle)*

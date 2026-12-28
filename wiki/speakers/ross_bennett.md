@@ -19,8 +19,8 @@ verified:
 4 talk(s) at OSQF.
 
 ## Talks
-- 2014 — [Complex Portfolio Optimization with PortfolioAnalytics](../notes/2014__ross_bennett.md)
-- 2015 — [PortfolioAnalytics: Advanced Moment Estimation & Optimization](../notes/2015__ross_bennett.md)
-- 2016 — [Feasible Space Analysis and Hierarchical Optimization with PortfolioAnalytics](../notes/2016__ross_bennett.md)
-- 2017 — [PortfolioAnalytics Tutorial](../notes/2017__ross_bennett.md)
+- 2014 — [Complex Portfolio Optimization with PortfolioAnalytics](../../notes/2014__ross_bennett.md)
+- 2015 — [PortfolioAnalytics: Advanced Moment Estimation & Optimization](../../notes/2015__ross_bennett.md)
+- 2016 — [Feasible Space Analysis and Hierarchical Optimization with PortfolioAnalytics](../../notes/2016__ross_bennett.md)
+- 2017 — [PortfolioAnalytics Tutorial](../../notes/2017__ross_bennett.md)
 

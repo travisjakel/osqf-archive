@@ -75,8 +75,8 @@ _2016 · Patrick Howerter (Schwab Equity Ratings Department)_
 - citation('ETLUtils') Jan Wijffels... (2015)
 
 ## See also
-- [`years/2016.md`](../years/2016.md)
-- [`speakers/patrick_howerter.md`](../speakers/patrick_howerter.md)
+- [`years/2016.md`](../wiki/years/2016.md)
+- [`speakers/patrick_howerter.md`](../wiki/speakers/patrick_howerter.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*

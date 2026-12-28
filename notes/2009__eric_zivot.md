@@ -83,8 +83,8 @@ _2009 · Eric Zivot (University of Washington)_
 - Factor-based, Non-parametric Risk Measurement Framework for Hedge Funds and Fund-of-Funds. T. R. J. Goodworth, C. M. Jones (2007), *The European Journal of Finance*. <https://doi.org/10.1080/13518470701322284>
 
 ## See also
-- [`years/2009.md`](../years/2009.md)
-- [`speakers/eric_zivot.md`](../speakers/eric_zivot.md)
+- [`years/2009.md`](../wiki/years/2009.md)
+- [`speakers/eric_zivot.md`](../wiki/speakers/eric_zivot.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=33% (1/3), source=ocr(paddle)*

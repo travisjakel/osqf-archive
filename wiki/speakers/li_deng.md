@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2018 — [AI In Finance](../notes/2018__li_deng.md)
+- 2018 — [AI In Finance](../../notes/2018__li_deng.md)
 

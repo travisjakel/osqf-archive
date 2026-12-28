@@ -76,8 +76,8 @@ _2018 · Stephen Rush (Bowling Green State University)_
 - Hou and Moskowitz (2004) Review of Financial Studies
 
 ## See also
-- [`years/2018.md`](../years/2018.md)
-- [`speakers/stephen_rush.md`](../speakers/stephen_rush.md)
+- [`years/2018.md`](../wiki/years/2018.md)
+- [`speakers/stephen_rush.md`](../wiki/speakers/stephen_rush.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3)*

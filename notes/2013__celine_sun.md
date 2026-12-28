@@ -69,9 +69,9 @@ _2013 · Celine Sun (UNIVERSITY of WASHINGTON)_
 *(none extracted)*
 
 ## See also
-- [`years/2013.md`](../years/2013.md)
-- [`speakers/celine_sun.md`](../speakers/celine_sun.md)
-- [`topics/covariance_matrix_estimation.md`](../topics/covariance_matrix_estimation.md)
+- [`years/2013.md`](../wiki/years/2013.md)
+- [`speakers/celine_sun.md`](../wiki/speakers/celine_sun.md)
+- [`topics/covariance_matrix_estimation.md`](../wiki/topics/covariance_matrix_estimation.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*

@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 """osqf-archive — MCP server (stdio core).
 
-Serves 18 years of osQF / R-in-finance conference talks from ONE self-contained
+Serves the talks of the osQF / R-in-finance conferences since 2009 from ONE self-contained
 DuckDB release asset (notes.duckdb, built by R/pipeline/07_mcp_precompute.R):
 chunks + embeddings, derived notes, manifest, tags, precomputed PPR
 related-talks/experts tables, and a persisted FTS index.
@@ -164,7 +164,7 @@ ABOUT_TERMS = {
                 "maintainer's contribution only. Speakers' quotes and slides stay "
                 "with their authors. Terms: NOTICE.md in the repo."),
     "citation": ("Jakel, T. S. (2026). osqf-archive: a searchable archive of osQF / "
-                 "R-in-finance conference talks, 2009-2026. "
+                 "R-in-finance conference talks, 2009-2025. "
                  "https://github.com/travisjakel/osqf-archive"),
     "affiliation": ("Independent and unofficial: not affiliated with or endorsed by "
                     "the osQF conference."),
@@ -192,7 +192,7 @@ def about() -> dict:
 @mcp.tool()
 def search_talks(query: str, k: int = 10, year=None, speaker: str = "",
                  topic: str = "") -> dict:
-    """Search 18 years of talk content. Semantic when a local embedder is
+    """Search the content of the talks. Semantic when a local embedder is
     available, BM25 otherwise. Optional filters: year (int or list),
     speaker (name or slug), topic (tag, e.g. 'portfolio_optimization').
     Returns chunk-level hits; follow up with get_talk(slug) for the full note."""
@@ -274,7 +274,7 @@ def related_talks(slug: str, k: int = 10) -> list:
 
 @mcp.tool()
 def find_experts(topic: str, k: int = 10) -> dict:
-    """Who has presented most centrally on a topic/method/tag across 18 years?
+    """Who has presented most centrally on a topic/method/tag, over all conferences?
     Precomputed PPR speaker ranking. Try e.g. 'portfolio optimization',
     'market microstructure', 'machine learning'."""
     s = _slugify(topic)

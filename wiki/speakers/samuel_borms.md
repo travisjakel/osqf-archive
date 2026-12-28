@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2018 — [The R Package sentometrics to Compute, Aggregate and Predict with Textual Sentiment](../notes/2018__samuel_borms.md)
+- 2018 — [The R Package sentometrics to Compute, Aggregate and Predict with Textual Sentiment](../../notes/2018__samuel_borms.md)
 

@@ -75,10 +75,10 @@ _2013 · Matthew Dowle_
 - http://datatable.r-forge.r-project.org/
 
 ## See also
-- [`years/2013.md`](../years/2013.md)
-- [`speakers/matthew_dowle.md`](../speakers/matthew_dowle.md)
-- [`topics/data_manipulation_r.md`](../topics/data_manipulation_r.md)
-- [`methods/fast_aggregation.md`](../methods/fast_aggregation.md)
+- [`years/2013.md`](../wiki/years/2013.md)
+- [`speakers/matthew_dowle.md`](../wiki/speakers/matthew_dowle.md)
+- [`topics/data_manipulation_r.md`](../wiki/topics/data_manipulation_r.md)
+- [`methods/fast_aggregation.md`](../wiki/methods/fast_aggregation.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=0% (0/4), source=ocr(paddle)*

@@ -70,8 +70,8 @@ _2014 · Bob McDonald (Kellogg School of Management, Northwestern University)_
 *(none extracted)*
 
 ## See also
-- [`years/2014.md`](../years/2014.md)
-- [`speakers/bob_mcdonald.md`](../speakers/bob_mcdonald.md)
+- [`years/2014.md`](../wiki/years/2014.md)
+- [`speakers/bob_mcdonald.md`](../wiki/speakers/bob_mcdonald.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=33% (1/3)*

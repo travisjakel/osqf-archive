@@ -97,10 +97,10 @@ _2014 · Gregor Kastner_
 - Inference with normal-gamma prior distributions in regression problems. Philip J. Brown, Jim E. Griffin (2010), *Bayesian Analysis*. <https://doi.org/10.1214/10-ba507>
 
 ## See also
-- [`years/2014.md`](../years/2014.md)
-- [`speakers/gregor_kastner.md`](../speakers/gregor_kastner.md)
-- [`topics/stochastic_volatility_modeling.md`](../topics/stochastic_volatility_modeling.md)
-- [`methods/mcmc_estimation.md`](../methods/mcmc_estimation.md)
+- [`years/2014.md`](../wiki/years/2014.md)
+- [`speakers/gregor_kastner.md`](../wiki/speakers/gregor_kastner.md)
+- [`topics/stochastic_volatility_modeling.md`](../wiki/topics/stochastic_volatility_modeling.md)
+- [`methods/mcmc_estimation.md`](../wiki/methods/mcmc_estimation.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=75% (3/4)*

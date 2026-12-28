@@ -56,8 +56,8 @@ _2017 · Carson Sievert_
 *(none extracted)*
 
 ## See also
-- [`years/2017.md`](../years/2017.md)
-- [`speakers/carson_sievert.md`](../speakers/carson_sievert.md)
+- [`years/2017.md`](../wiki/years/2017.md)
+- [`speakers/carson_sievert.md`](../wiki/speakers/carson_sievert.md)
 
 ---
 *Extraction: model=stub, evidence_quote pass rate=NA% (0/0), source=ocr(paddle)*

@@ -84,8 +84,8 @@ _2022 · Leopoldo Catania (Aarhus University)_
 - Quantile Spacings: An Interpretable and Scalable Approach to Distributional Modeling. Lawrence Schmidt, Yinchu Zhu (2013). <https://doi.org/10.2139/ssrn.2220901>
 
 ## See also
-- [`years/2022.md`](../years/2022.md)
-- [`speakers/leopoldo_catania.md`](../speakers/leopoldo_catania.md)
+- [`years/2022.md`](../wiki/years/2022.md)
+- [`speakers/leopoldo_catania.md`](../wiki/speakers/leopoldo_catania.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3), source=ocr(paddle)*

@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2010 — [](../notes/2010__opening_remarks.md)
+- 2010 — [](../../notes/2010__opening_remarks.md)
 

@@ -19,7 +19,7 @@ verified:
 3 talk(s) discuss this method.
 
 ## Talks
-- 2013 — Bernhard Pfaff — [Portfolio Selection with Probabilistic Utility: Revisited](../notes/2013__bernhard_pfaff.md)
-- 2014 — Kjell Konis — [The FlexBayes Package](../notes/2014__kjell_konis.md)
-- 2019 — Jingyu He — [Factor Investing: Hierarchical Ensemble Learning](../notes/2019__jingyu_he.md)
+- 2013 — Bernhard Pfaff — [Portfolio Selection with Probabilistic Utility: Revisited](../../notes/2013__bernhard_pfaff.md)
+- 2014 — Kjell Konis — [The FlexBayes Package](../../notes/2014__kjell_konis.md)
+- 2019 — Jingyu He — [Factor Investing: Hierarchical Ensemble Learning](../../notes/2019__jingyu_he.md)
 

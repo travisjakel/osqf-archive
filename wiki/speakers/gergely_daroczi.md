@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2015 — [Network analysis of the Hungarian interbank lending market](../notes/2015__gergely_daroczi.md)
+- 2015 — [Network analysis of the Hungarian interbank lending market](../../notes/2015__gergely_daroczi.md)
 

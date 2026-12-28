@@ -78,8 +78,8 @@ _2023 · Olivier Delmarcelle_
 - Heston & Sinha, 2017
 
 ## See also
-- [`years/2023.md`](../years/2023.md)
-- [`speakers/olivier_delmarcelle.md`](../speakers/olivier_delmarcelle.md)
+- [`years/2023.md`](../wiki/years/2023.md)
+- [`speakers/olivier_delmarcelle.md`](../wiki/speakers/olivier_delmarcelle.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*

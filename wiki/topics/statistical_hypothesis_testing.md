@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this topic.
 
 ## Talks
-- 2009 — Patrick Burns — [Random Portfolios: Theory and Practice](../notes/2009__patrick_burns.md)
-- 2014 — Doug Martin — [Tests for Robust versus Least Squares Factor Model Fits](../notes/2014__doug_martin.md)
+- 2009 — Patrick Burns — [Random Portfolios: Theory and Practice](../../notes/2009__patrick_burns.md)
+- 2014 — Doug Martin — [Tests for Robust versus Least Squares Factor Model Fits](../../notes/2014__doug_martin.md)
 

@@ -96,8 +96,8 @@ _2025 · Davide Pandini_
 - ARCH Models. T. Bollerslef, R.F. Engle, D.B. Nelson (1996), *ICPSR Data Holdings*. <https://doi.org/10.3886/icpsr01095.v1> (free copy: <https://doi.org/10.3886/icpsr01095>)
 
 ## See also
-- [`years/2025.md`](../years/2025.md)
-- [`speakers/davide_pandini.md`](../speakers/davide_pandini.md)
+- [`years/2025.md`](../wiki/years/2025.md)
+- [`speakers/davide_pandini.md`](../wiki/speakers/davide_pandini.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*

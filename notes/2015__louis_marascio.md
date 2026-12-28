@@ -79,9 +79,9 @@ _2015 · Louis Marascio_
 - CSFB report 'HFT 101 with Tradeworx', May 2014
 
 ## See also
-- [`years/2015.md`](../years/2015.md)
-- [`speakers/louis_marascio.md`](../speakers/louis_marascio.md)
-- [`methods/backtesting.md`](../methods/backtesting.md)
+- [`years/2015.md`](../wiki/years/2015.md)
+- [`speakers/louis_marascio.md`](../wiki/speakers/louis_marascio.md)
+- [`methods/backtesting.md`](../wiki/methods/backtesting.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=25% (1/4), source=ocr(paddle)*

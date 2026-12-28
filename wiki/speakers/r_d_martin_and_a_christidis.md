@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2019 — [Standard Errors for Risk and Performance Estimators](../notes/2019__r_d_martin_and_a_christidis.md)
+- 2019 — [Standard Errors for Risk and Performance Estimators](../../notes/2019__r_d_martin_and_a_christidis.md)
 

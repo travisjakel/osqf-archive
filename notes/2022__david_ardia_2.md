@@ -71,8 +71,8 @@ _2022 · David Ardia (HEC Montréal)_
 *(none extracted)*
 
 ## See also
-- [`years/2022.md`](../years/2022.md)
-- [`speakers/david_ardia.md`](../speakers/david_ardia.md)
+- [`years/2022.md`](../wiki/years/2022.md)
+- [`speakers/david_ardia.md`](../wiki/speakers/david_ardia.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (5/5), source=ocr(paddle)*

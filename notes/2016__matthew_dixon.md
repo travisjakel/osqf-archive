@@ -70,9 +70,9 @@ _2016 · Matthew Dixon (Illinois Institute of Technology & Quiota LLC)_
 - rugarch (2015)
 
 ## See also
-- [`years/2016.md`](../years/2016.md)
-- [`speakers/matthew_dixon.md`](../speakers/matthew_dixon.md)
-- [`topics/value_at_risk_var.md`](../topics/value_at_risk_var.md)
+- [`years/2016.md`](../wiki/years/2016.md)
+- [`speakers/matthew_dixon.md`](../wiki/speakers/matthew_dixon.md)
+- [`topics/value_at_risk_var.md`](../wiki/topics/value_at_risk_var.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=33% (1/3)*

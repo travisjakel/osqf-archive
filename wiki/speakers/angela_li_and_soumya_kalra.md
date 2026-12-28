@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2018 — [R-Ladies on Diversity](../notes/2018__angela_li_and_soumya_kalra.md)
+- 2018 — [R-Ladies on Diversity](../../notes/2018__angela_li_and_soumya_kalra.md)
 

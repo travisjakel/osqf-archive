@@ -73,9 +73,9 @@ _2009 · Joon-Hui Yoon (University of Florida)_
 - Estimation and comparison of multiple change-point models. Siddhartha Chib (1998), *Journal of Econometrics*. <https://doi.org/10.1016/s0304-4076(97)00115-2>
 
 ## See also
-- [`years/2009.md`](../years/2009.md)
-- [`speakers/joon_hui_yoon.md`](../speakers/joon_hui_yoon.md)
-- [`methods/gibbs_sampling.md`](../methods/gibbs_sampling.md)
+- [`years/2009.md`](../wiki/years/2009.md)
+- [`speakers/joon_hui_yoon.md`](../wiki/speakers/joon_hui_yoon.md)
+- [`methods/gibbs_sampling.md`](../wiki/methods/gibbs_sampling.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (2/2), source=ocr(paddle)*

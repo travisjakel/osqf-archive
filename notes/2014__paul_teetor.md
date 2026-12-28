@@ -66,8 +66,8 @@ _2014 · Paul Teetor (Quant Development LLC)_
 *(none extracted)*
 
 ## See also
-- [`years/2014.md`](../years/2014.md)
-- [`speakers/paul_teetor.md`](../speakers/paul_teetor.md)
+- [`years/2014.md`](../wiki/years/2014.md)
+- [`speakers/paul_teetor.md`](../wiki/speakers/paul_teetor.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (2/2), source=ocr(paddle)*

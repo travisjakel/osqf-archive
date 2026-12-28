@@ -72,9 +72,9 @@ _2014 · Maria Belianina_
 - Developing High-Frequency Equities Trading Models by Leandro Infantino and Savion Itzhaki, 2010
 
 ## See also
-- [`years/2014.md`](../years/2014.md)
-- [`speakers/maria_belianina.md`](../speakers/maria_belianina.md)
-- [`methods/principal_component_analysis_pca.md`](../methods/principal_component_analysis_pca.md)
+- [`years/2014.md`](../wiki/years/2014.md)
+- [`speakers/maria_belianina.md`](../wiki/speakers/maria_belianina.md)
+- [`methods/principal_component_analysis_pca.md`](../wiki/methods/principal_component_analysis_pca.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*

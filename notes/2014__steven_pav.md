@@ -68,8 +68,8 @@ _2014 · Steven Pav_
 - On the Likelihood Ratio Test of a Normal Multivariate Testing Problem. N. Giri (1964), *The Annals of Mathematical Statistics*. <https://doi.org/10.1214/aoms/1177703740> (free copy: <https://projecteuclid.org/journals/annals-of-mathematical-statistics/volume-35/issue-1/On-the-Likelihood-Ratio-Test-of-a-Normal-Multivariate-Testing/10.1214/aoms/1177703740.pdf>)
 
 ## See also
-- [`years/2014.md`](../years/2014.md)
-- [`speakers/steven_pav.md`](../speakers/steven_pav.md)
+- [`years/2014.md`](../wiki/years/2014.md)
+- [`speakers/steven_pav.md`](../wiki/speakers/steven_pav.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=NA% (0/0), source=ocr(paddle)*

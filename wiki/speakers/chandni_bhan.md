@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2023 — [Early Warning Indicators](../notes/2023__chandni_bhan.md)
+- 2023 — [Early Warning Indicators](../../notes/2023__chandni_bhan.md)
 

@@ -19,7 +19,7 @@ verified:
 3 talk(s) at OSQF.
 
 ## Talks
-- 2013 — [R Programming for Financial Data](../notes/2013__jeff_ryan.md)
-- 2022 — [Repeating R (and more!) with rpeat](../notes/2022__jeff_ryan.md)
-- 2025 — [Jeff’s Grab Bag of Projects and Ideas](../notes/2025__jeff_ryan.md)
+- 2013 — [R Programming for Financial Data](../../notes/2013__jeff_ryan.md)
+- 2022 — [Repeating R (and more!) with rpeat](../../notes/2022__jeff_ryan.md)
+- 2025 — [Jeff’s Grab Bag of Projects and Ideas](../../notes/2025__jeff_ryan.md)
 

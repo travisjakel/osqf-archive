@@ -19,7 +19,7 @@ verified:
 3 talk(s) discuss this method.
 
 ## Talks
-- 2011 — Rothermich — [Alt. Data Sources for Measuring Market Sentiment and Events](../notes/2011__rothermich.md)
-- 2011 — Lewis — [The betfair Package](../notes/2011__lewis.md)
-- 2023 — Majeed Simaan — [Buy the Dip?](../notes/2023__majeed_simaan.md)
+- 2011 — Rothermich — [Alt. Data Sources for Measuring Market Sentiment and Events](../../notes/2011__rothermich.md)
+- 2011 — Lewis — [The betfair Package](../../notes/2011__lewis.md)
+- 2023 — Majeed Simaan — [Buy the Dip?](../../notes/2023__majeed_simaan.md)
 

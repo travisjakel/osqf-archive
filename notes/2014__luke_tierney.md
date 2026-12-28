@@ -77,8 +77,8 @@ _2014 · Luke Tierney (University of Iowa)_
 *(none extracted)*
 
 ## See also
-- [`years/2014.md`](../years/2014.md)
-- [`speakers/luke_tierney.md`](../speakers/luke_tierney.md)
+- [`years/2014.md`](../wiki/years/2014.md)
+- [`speakers/luke_tierney.md`](../wiki/speakers/luke_tierney.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=50% (2/4), source=ocr(paddle)*

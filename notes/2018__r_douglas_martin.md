@@ -95,10 +95,10 @@ _2018 · R. Douglas Martin (University of Washington)_
 - Robust Statistics. Ricardo A. Maronna, R. Douglas Martin, Victor J. Yohai et al. (2018), *Wiley Series in Probability and Statistics*. <https://doi.org/10.1002/9781119214656>
 
 ## See also
-- [`years/2018.md`](../years/2018.md)
-- [`speakers/r_douglas_martin.md`](../speakers/r_douglas_martin.md)
-- [`topics/robust_statistics.md`](../topics/robust_statistics.md)
-- [`methods/m_estimators.md`](../methods/m_estimators.md)
+- [`years/2018.md`](../wiki/years/2018.md)
+- [`speakers/r_douglas_martin.md`](../wiki/speakers/r_douglas_martin.md)
+- [`topics/robust_statistics.md`](../wiki/topics/robust_statistics.md)
+- [`methods/m_estimators.md`](../wiki/methods/m_estimators.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=80% (4/5), source=ocr(paddle)*

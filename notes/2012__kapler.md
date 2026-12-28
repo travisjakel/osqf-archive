@@ -70,9 +70,9 @@ _2012 · Kapler_
 - Foundations of Technical Analysis by A. Lo, H. Mamaysky, J. Wang
 
 ## See also
-- [`years/2012.md`](../years/2012.md)
-- [`speakers/kapler.md`](../speakers/kapler.md)
-- [`topics/seasonality_analysis.md`](../topics/seasonality_analysis.md)
+- [`years/2012.md`](../wiki/years/2012.md)
+- [`speakers/kapler.md`](../wiki/speakers/kapler.md)
+- [`topics/seasonality_analysis.md`](../wiki/topics/seasonality_analysis.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*

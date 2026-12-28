@@ -81,9 +81,9 @@ _2025 · Michael Kane (MD Anderson Cancer Center, Telperian Inc.)_
 *(none extracted)*
 
 ## See also
-- [`years/2025.md`](../years/2025.md)
-- [`speakers/michael_kane.md`](../speakers/michael_kane.md)
-- [`topics/r_package_development.md`](../topics/r_package_development.md)
+- [`years/2025.md`](../wiki/years/2025.md)
+- [`speakers/michael_kane.md`](../wiki/speakers/michael_kane.md)
+- [`topics/r_package_development.md`](../wiki/topics/r_package_development.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=33% (1/3), source=ocr(paddle)*

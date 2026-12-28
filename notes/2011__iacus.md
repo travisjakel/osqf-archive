@@ -73,9 +73,9 @@ _2011 · Iacus_
 *(none extracted)*
 
 ## See also
-- [`years/2011.md`](../years/2011.md)
-- [`speakers/iacus.md`](../speakers/iacus.md)
-- [`topics/financial_time_series_analysis.md`](../topics/financial_time_series_analysis.md)
+- [`years/2011.md`](../wiki/years/2011.md)
+- [`speakers/iacus.md`](../wiki/speakers/iacus.md)
+- [`topics/financial_time_series_analysis.md`](../wiki/topics/financial_time_series_analysis.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=0% (0/4), source=ocr(paddle)*

@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this topic.
 
 ## Talks
-- 2018 — Phillip Guerra — [A Practitioner's Defense of the Use of Auto-Trading Algorithms](../notes/2018__phillip_guerra.md)
-- 2025 — Jason Foster — [screen: Yahoo Finance Screener in R and Python](../notes/2025__jason_foster.md)
+- 2018 — Phillip Guerra — [A Practitioner's Defense of the Use of Auto-Trading Algorithms](../../notes/2018__phillip_guerra.md)
+- 2025 — Jason Foster — [screen: Yahoo Finance Screener in R and Python](../../notes/2025__jason_foster.md)
 

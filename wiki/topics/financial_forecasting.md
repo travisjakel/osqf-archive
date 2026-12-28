@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this topic.
 
 ## Talks
-- 2017 — Guanhao Feng — [Regularizing Bayesian Predictive Regressions](../notes/2017__guanhao_feng.md)
-- 2022 — Matt Dancho — [M6 Financial Forecasting Competition: What we've learned](../notes/2022__matt_dancho.md)
+- 2017 — Guanhao Feng — [Regularizing Bayesian Predictive Regressions](../../notes/2017__guanhao_feng.md)
+- 2022 — Matt Dancho — [M6 Financial Forecasting Competition: What we've learned](../../notes/2022__matt_dancho.md)
 

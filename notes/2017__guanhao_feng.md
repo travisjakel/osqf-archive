@@ -72,8 +72,8 @@ _2017 · Guanhao Feng (Booth School of Business, University of Chicago)_
 - Lettau and Ludvigson (2001)
 
 ## See also
-- [`years/2017.md`](../years/2017.md)
-- [`speakers/guanhao_feng.md`](../speakers/guanhao_feng.md)
+- [`years/2017.md`](../wiki/years/2017.md)
+- [`speakers/guanhao_feng.md`](../wiki/speakers/guanhao_feng.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*

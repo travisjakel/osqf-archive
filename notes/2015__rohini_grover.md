@@ -81,10 +81,10 @@ _2015 · Rohini Grover (IGIDR Finance Research Group)_
 - Does Net Buying Pressure Affect the Shape of Implied Volatility Functions? Nicolas P. B. Bollen, Robert E. Whaley (2004), *The Journal of Finance*. <https://doi.org/10.1111/j.1540-6261.2004.00647.x> (free copy: <https://doi.org/10.2139/ssrn.319261>)
 
 ## See also
-- [`years/2015.md`](../years/2015.md)
-- [`speakers/rohini_grover.md`](../speakers/rohini_grover.md)
-- [`topics/algorithmic_trading.md`](../topics/algorithmic_trading.md)
-- [`methods/regression_analysis.md`](../methods/regression_analysis.md)
+- [`years/2015.md`](../wiki/years/2015.md)
+- [`speakers/rohini_grover.md`](../wiki/speakers/rohini_grover.md)
+- [`topics/algorithmic_trading.md`](../wiki/topics/algorithmic_trading.md)
+- [`methods/regression_analysis.md`](../wiki/methods/regression_analysis.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3), source=ocr(paddle)*

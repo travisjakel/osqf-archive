@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this topic.
 
 ## Talks
-- 2009 — David Kane — [Matching Portfolios](../notes/2009__david_kane.md)
-- 2016 — Nidhi Aggarwal — [The causal impact of algorithmic trading on market quality](../notes/2016__nidhi_aggarwal.md)
+- 2009 — David Kane — [Matching Portfolios](../../notes/2009__david_kane.md)
+- 2016 — Nidhi Aggarwal — [The causal impact of algorithmic trading on market quality](../../notes/2016__nidhi_aggarwal.md)
 

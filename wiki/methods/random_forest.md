@@ -19,8 +19,8 @@ verified:
 4 talk(s) discuss this method.
 
 ## Talks
-- 2017 — Maisa Aniceto — [Machine Learning and the Analysis of Consumer Lending](../notes/2017__maisa_aniceto.md)
-- 2017 — Szilard Pafka — [No-Bullshit Data Science](../notes/2017__szilard_pafka.md)
-- 2019 — Maisa Aniceto — [Stroll Through the Forest: Applying Random Forest to Predict Credit Risk](../notes/2019__maisa_aniceto.md)
-- 2023 — Paul Laux — [Machine Learning for Multi-Market Factor Timing](../notes/2023__paul_laux.md)
+- 2017 — Maisa Aniceto — [Machine Learning and the Analysis of Consumer Lending](../../notes/2017__maisa_aniceto.md)
+- 2017 — Szilard Pafka — [No-Bullshit Data Science](../../notes/2017__szilard_pafka.md)
+- 2019 — Maisa Aniceto — [Stroll Through the Forest: Applying Random Forest to Predict Credit Risk](../../notes/2019__maisa_aniceto.md)
+- 2023 — Paul Laux — [Machine Learning for Multi-Market Factor Timing](../../notes/2023__paul_laux.md)
 

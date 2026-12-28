@@ -96,8 +96,8 @@ _2017 · Thomas Harte (University of Passau, Germany)_
 - Training on Infrastructure Finance in Public Private Partnership Projects. World Bank (2010). <https://doi.org/10.1596/12392> (free copy: <https://openknowledge.worldbank.org/bitstreams/7888231f-95b8-58f8-9c61-4e3cc64c1588/download>)
 
 ## See also
-- [`years/2017.md`](../years/2017.md)
-- [`speakers/thomas_harte.md`](../speakers/thomas_harte.md)
+- [`years/2017.md`](../wiki/years/2017.md)
+- [`speakers/thomas_harte.md`](../wiki/speakers/thomas_harte.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=33% (1/3), source=ocr(paddle)*

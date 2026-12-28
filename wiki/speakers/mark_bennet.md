@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2024 — [Capital Markets Use Cases for Retrieval Augmented Generation Chatbots](../notes/2024__mark_bennet.md)
+- 2024 — [Capital Markets Use Cases for Retrieval Augmented Generation Chatbots](../../notes/2024__mark_bennet.md)
 

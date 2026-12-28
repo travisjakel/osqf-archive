@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this topic.
 
 ## Talks
-- 2014 — Dirk Eddelbuettel — [An Example-Driven Hands-on Introduction to Rcpp](../notes/2014__dirk_eddelbuettel.md)
-- 2016 — Dirk Eddelbuettel — [Introduction to Rcpp and RcppArmadillo](../notes/2016__dirk_eddelbuettel.md)
+- 2014 — Dirk Eddelbuettel — [An Example-Driven Hands-on Introduction to Rcpp](../../notes/2014__dirk_eddelbuettel.md)
+- 2016 — Dirk Eddelbuettel — [Introduction to Rcpp and RcppArmadillo](../../notes/2016__dirk_eddelbuettel.md)
 

@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2013 — [R on the Trading Desk](../notes/2013__ryan_sheftel.md)
+- 2013 — [R on the Trading Desk](../../notes/2013__ryan_sheftel.md)
 

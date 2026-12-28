@@ -94,8 +94,8 @@ _2023 · Kris Boudt (Ghent University)_
 - COVID-19 and Economic Inequality: Short-Term Impacts with Long-Term Consequences. Sarthak Agrawal, Ambar Narayan, Tom Bundervoet et al. (2022). <https://doi.org/10.1596/1813-9450-9902> (free copy: <https://hdl.handle.net/10986/36848>)
 
 ## See also
-- [`years/2023.md`](../years/2023.md)
-- [`speakers/kris_boudt.md`](../speakers/kris_boudt.md)
+- [`years/2023.md`](../wiki/years/2023.md)
+- [`speakers/kris_boudt.md`](../wiki/speakers/kris_boudt.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=25% (1/4), source=ocr(paddle)*

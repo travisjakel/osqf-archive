@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this method.
 
 ## Talks
-- 2012 — Wylie — [Insanely Cool Stuff from OpenGamma+R](../notes/2012__wylie.md)
-- 2025 — Jeff Ryan and Justin Shea — [7 Steps to Systematic Investing](../notes/2025__jeff_ryan_and_justin_shea.md)
+- 2012 — Wylie — [Insanely Cool Stuff from OpenGamma+R](../../notes/2012__wylie.md)
+- 2025 — Jeff Ryan and Justin Shea — [7 Steps to Systematic Investing](../../notes/2025__jeff_ryan_and_justin_shea.md)
 

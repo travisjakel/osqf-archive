@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2011 — [A Beautiful Paradigm: Functional Programming in Finance](../notes/2011__rowe.md)
+- 2011 — [A Beautiful Paradigm: Functional Programming in Finance](../../notes/2011__rowe.md)
 

@@ -73,8 +73,8 @@ _2023 · Hernando Cortina_
 - Charles Keeling 1960 CO2 measurements
 
 ## See also
-- [`years/2023.md`](../years/2023.md)
-- [`speakers/hernando_cortina.md`](../speakers/hernando_cortina.md)
+- [`years/2023.md`](../wiki/years/2023.md)
+- [`speakers/hernando_cortina.md`](../wiki/speakers/hernando_cortina.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=0% (0/3)*

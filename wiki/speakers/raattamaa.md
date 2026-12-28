@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2012 — [Carryover Costs in Zero Intelligence Double-Auction Markets](../notes/2012__raattamaa.md)
+- 2012 — [Carryover Costs in Zero Intelligence Double-Auction Markets](../../notes/2012__raattamaa.md)
 

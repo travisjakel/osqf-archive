@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2017 — [Revealing High-Frequency Trading Provisions of Liquidity with Visualization in R](../notes/2017__michael_hirsch.md)
+- 2017 — [Revealing High-Frequency Trading Provisions of Liquidity with Visualization in R](../../notes/2017__michael_hirsch.md)
 

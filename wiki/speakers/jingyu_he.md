@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2019 — [Factor Investing: Hierarchical Ensemble Learning](../notes/2019__jingyu_he.md)
+- 2019 — [Factor Investing: Hierarchical Ensemble Learning](../../notes/2019__jingyu_he.md)
 

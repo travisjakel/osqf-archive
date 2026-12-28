@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2010 — [R and Hadoop Integrated Processing Environment](../notes/2010__guha.md)
+- 2010 — [R and Hadoop Integrated Processing Environment](../../notes/2010__guha.md)
 

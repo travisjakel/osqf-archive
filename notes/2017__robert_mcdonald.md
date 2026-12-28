@@ -88,8 +88,8 @@ _2017 · Robert McDonald (Kellogg School, Northwestern University and NBER)_
 - Risk Aversion and Expected-utility Theory: A Calibration Theorem. Matthew Rabin (2000), *Econometrica*. <https://doi.org/10.1111/1468-0262.00158>
 
 ## See also
-- [`years/2017.md`](../years/2017.md)
-- [`speakers/robert_mcdonald.md`](../speakers/robert_mcdonald.md)
+- [`years/2017.md`](../wiki/years/2017.md)
+- [`speakers/robert_mcdonald.md`](../wiki/speakers/robert_mcdonald.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*

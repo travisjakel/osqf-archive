@@ -19,6 +19,6 @@ verified:
 2 talk(s) at OSQF.
 
 ## Talks
-- 2014 — [A Greeks Tour with R in Greektown](../notes/2014__krishna_kumar.md)
-- 2018 — [Genetic Programming Applied to FX Trading](../notes/2018__krishna_kumar.md)
+- 2014 — [A Greeks Tour with R in Greektown](../../notes/2014__krishna_kumar.md)
+- 2018 — [Genetic Programming Applied to FX Trading](../../notes/2018__krishna_kumar.md)
 

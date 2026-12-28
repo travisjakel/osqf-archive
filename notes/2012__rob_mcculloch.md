@@ -70,9 +70,9 @@ _2012 · Rob McCulloch (Booth School of Business, University of Chicago)_
 *(none extracted)*
 
 ## See also
-- [`years/2012.md`](../years/2012.md)
-- [`speakers/rob_mcculloch.md`](../speakers/rob_mcculloch.md)
-- [`topics/state_space_models.md`](../topics/state_space_models.md)
+- [`years/2012.md`](../wiki/years/2012.md)
+- [`speakers/rob_mcculloch.md`](../wiki/speakers/rob_mcculloch.md)
+- [`topics/state_space_models.md`](../wiki/topics/state_space_models.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3)*

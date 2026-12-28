@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2011 — [RStudio](../notes/2011__cheng.md)
+- 2011 — [RStudio](../../notes/2011__cheng.md)
 

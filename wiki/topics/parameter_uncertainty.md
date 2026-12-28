@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this topic.
 
 ## Talks
-- 2015 — Matt Brigida — [Markov Regime-Switching (and some State Space) Models in Energy Markets](../notes/2015__matt_brigida.md)
-- 2017 — Lukas Elmiger — [Risk Parity Under Parameter Uncertainty](../notes/2017__lukas_elmiger.md)
+- 2015 — Matt Brigida — [Markov Regime-Switching (and some State Space) Models in Energy Markets](../../notes/2015__matt_brigida.md)
+- 2017 — Lukas Elmiger — [Risk Parity Under Parameter Uncertainty](../../notes/2017__lukas_elmiger.md)
 

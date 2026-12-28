@@ -91,9 +91,9 @@ Time Series, Multi-model
 - DBMS rankings (2025)
 
 ## See also
-- [`years/2025.md`](../years/2025.md)
-- [`speakers/steven_sklar.md`](../speakers/steven_sklar.md)
-- [`topics/time_series_databases.md`](../topics/time_series_databases.md)
+- [`years/2025.md`](../wiki/years/2025.md)
+- [`speakers/steven_sklar.md`](../wiki/speakers/steven_sklar.md)
+- [`topics/time_series_databases.md`](../wiki/topics/time_series_databases.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=75% (3/4), source=ocr(paddle)*

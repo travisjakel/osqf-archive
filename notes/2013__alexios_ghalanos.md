@@ -86,8 +86,8 @@ _2013 · Alexios Ghalanos_
 - Wilhelmsson [2009]
 
 ## See also
-- [`years/2013.md`](../years/2013.md)
-- [`speakers/alexios_ghalanos.md`](../speakers/alexios_ghalanos.md)
+- [`years/2013.md`](../wiki/years/2013.md)
+- [`speakers/alexios_ghalanos.md`](../wiki/speakers/alexios_ghalanos.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=33% (1/3), source=ocr(paddle)*

@@ -67,9 +67,9 @@ _2009 · Dale Rosenthal (University of Illinois at Chicago)_
 - Kyle (1985)
 
 ## See also
-- [`years/2009.md`](../years/2009.md)
-- [`speakers/dale_rosenthal.md`](../speakers/dale_rosenthal.md)
-- [`topics/market_microstructure.md`](../topics/market_microstructure.md)
+- [`years/2009.md`](../wiki/years/2009.md)
+- [`speakers/dale_rosenthal.md`](../wiki/speakers/dale_rosenthal.md)
+- [`topics/market_microstructure.md`](../wiki/topics/market_microstructure.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*

@@ -70,9 +70,9 @@ _2024 · Kent Hoxsey (Microsoft)_
 *(none extracted)*
 
 ## See also
-- [`years/2024.md`](../years/2024.md)
-- [`speakers/kent_hoxsey.md`](../speakers/kent_hoxsey.md)
-- [`methods/backtesting.md`](../methods/backtesting.md)
+- [`years/2024.md`](../wiki/years/2024.md)
+- [`speakers/kent_hoxsey.md`](../wiki/speakers/kent_hoxsey.md)
+- [`methods/backtesting.md`](../wiki/methods/backtesting.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*

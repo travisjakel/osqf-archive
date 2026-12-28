@@ -82,10 +82,10 @@ _2014 · Mark Bennett (University of Chicago)_
 - Statistics and Data Analysis for Financial Engineering. David Ruppert (2011), *Springer Texts in Statistics*. <https://doi.org/10.1007/978-1-4419-7787-8>
 
 ## See also
-- [`years/2014.md`](../years/2014.md)
-- [`speakers/mark_bennett.md`](../speakers/mark_bennett.md)
-- [`topics/portfolio_optimization.md`](../topics/portfolio_optimization.md)
-- [`methods/markowitz_portfolio_optimization.md`](../methods/markowitz_portfolio_optimization.md)
+- [`years/2014.md`](../wiki/years/2014.md)
+- [`speakers/mark_bennett.md`](../wiki/speakers/mark_bennett.md)
+- [`topics/portfolio_optimization.md`](../wiki/topics/portfolio_optimization.md)
+- [`methods/markowitz_portfolio_optimization.md`](../wiki/methods/markowitz_portfolio_optimization.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (4/4), source=ocr(paddle)*

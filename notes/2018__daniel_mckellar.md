@@ -71,8 +71,8 @@ _2018 · Daniel McKellar (Bailard Inc.)_
 - Bailard Research
 
 ## See also
-- [`years/2018.md`](../years/2018.md)
-- [`speakers/daniel_mckellar.md`](../speakers/daniel_mckellar.md)
+- [`years/2018.md`](../wiki/years/2018.md)
+- [`speakers/daniel_mckellar.md`](../wiki/speakers/daniel_mckellar.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*

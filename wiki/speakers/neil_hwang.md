@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2018 — [Dynamic k-Partite Stochastic Block Model](../notes/2018__neil_hwang.md)
+- 2018 — [Dynamic k-Partite Stochastic Block Model](../../notes/2018__neil_hwang.md)
 

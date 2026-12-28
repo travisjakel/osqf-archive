@@ -80,8 +80,8 @@ _2022 · Seth Therrien_
 *(none extracted)*
 
 ## See also
-- [`years/2022.md`](../years/2022.md)
-- [`speakers/seth_therrien.md`](../speakers/seth_therrien.md)
+- [`years/2022.md`](../wiki/years/2022.md)
+- [`speakers/seth_therrien.md`](../wiki/speakers/seth_therrien.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (4/4), source=ocr(paddle)*

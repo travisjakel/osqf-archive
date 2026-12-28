@@ -71,8 +71,8 @@ _2019 · Hongyu Zhang (University of Illinois at Urbana-Champaign)_
 - USZ14
 
 ## See also
-- [`years/2019.md`](../years/2019.md)
-- [`speakers/hongyu_zhang.md`](../speakers/hongyu_zhang.md)
+- [`years/2019.md`](../wiki/years/2019.md)
+- [`speakers/hongyu_zhang.md`](../wiki/speakers/hongyu_zhang.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=80% (4/5), source=ocr(paddle)*

@@ -15,7 +15,7 @@ file_local: "./_cache/files/2013/2013__bernhard_pfaff.pdf"
 slug: 2013__bernhard_pfaff
 status: archived
 tags: [osqf, 2013, bernhard_pfaff, portfolio_selection]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T23:02:31Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -90,16 +90,16 @@ _2013 · Bernhard Pfaff (Invesco Asset Management GmbH Frankfurt am Main)_
 
 - The Markowitz Optimization Enigma: Is ‘Optimized’ Optimal? Richard O. Michaud (1989), *Financial Analysts Journal*. <https://doi.org/10.2469/faj.v45.n1.31> (free copy: <https://doi.org/10.2139/ssrn.2387669>)
 - MCMC Using Hamiltonian Dynamics. Radford M. Neal (2011), *Handbook of Markov Chain Monte Carlo*. <https://doi.org/10.1201/b10905-6> (free copy: <https://api.taylorfrancis.com/content/chapters/edit/download?identifierName=doi&identifierValue=10.1201/b10905-6&type=chapterpdf>)
-- FRAPO: Financial Risk Modelling and Portfolio Optimisation with R. Bernhard Pfaff (2012), *CRAN: Contributed Packages*. <https://doi.org/10.32614/cran.package.frapo> (free copy: <https://cran.r-project.org/web/packages/FRAPO/FRAPO.pdf>)
 - Handbook of Markov Chain Monte Carlo. Steve Brooks, Andrew Gelman, Galin Jones et al. (2011). <https://doi.org/10.1201/b10905>
 - Hybrid Monte Carlo. Simon Duane, A.D. Kennedy, Brian J. Pendleton et al. (1987), *Physics Letters B*. <https://doi.org/10.1016/0370-2693(87)91197-x>
 - Portfolio selection with probabilistic utility. Robert Marschinski, Pietro Rossi, Massimo Tavoni et al. (2006), *Annals of Operations Research*. <https://doi.org/10.1007/s10479-006-0117-5> (free copy: <https://arxiv.org/pdf/cond-mat/0211480>)
 - Portfolio Selection with Probabilistic Utility, Bayesian Statistics and Markov Chain Monte Carlo. P. Rossi, M. Tavoni, F. Cocco et al. (2002), *arXiv*. <https://arxiv.org/abs/cond-mat/0211480> (free copy: <https://arxiv.org/abs/cond-mat/0211480>)
+- Financial Risk Modelling and Portfolio Optimization with R. Bernhard Pfaff (2012). <https://doi.org/10.1002/9781118477144>
 
 ## See also
-- [`years/2013.md`](../years/2013.md)
-- [`speakers/bernhard_pfaff.md`](../speakers/bernhard_pfaff.md)
-- [`topics/portfolio_selection.md`](../topics/portfolio_selection.md)
+- [`years/2013.md`](../wiki/years/2013.md)
+- [`speakers/bernhard_pfaff.md`](../wiki/speakers/bernhard_pfaff.md)
+- [`topics/portfolio_selection.md`](../wiki/topics/portfolio_selection.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3), source=ocr(paddle)*

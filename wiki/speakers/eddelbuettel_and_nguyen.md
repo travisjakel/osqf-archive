@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2010 — [RQuantLib: Interfacing QuantLib from R](../notes/2010__eddelbuettel_and_nguyen.md)
+- 2010 — [RQuantLib: Interfacing QuantLib from R](../../notes/2010__eddelbuettel_and_nguyen.md)
 

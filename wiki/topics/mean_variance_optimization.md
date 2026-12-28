@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this topic.
 
 ## Talks
-- 2013 — David Ardia — [Implied expected returns and the choice of a mean-variance efficient portfolio proxy](../notes/2013__david_ardia.md)
-- 2023 — Ryan Brown — [Risk Management Challenges in Sustainability Themed Portfolios](../notes/2023__ryan_brown.md)
+- 2013 — David Ardia — [Implied expected returns and the choice of a mean-variance efficient portfolio proxy](../../notes/2013__david_ardia.md)
+- 2023 — Ryan Brown — [Risk Management Challenges in Sustainability Themed Portfolios](../../notes/2023__ryan_brown.md)
 

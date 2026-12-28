@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2015 — [Implementation of Quality Minus Junk](../notes/2015__anthoney_tsou.md)
+- 2015 — [Implementation of Quality Minus Junk](../../notes/2015__anthoney_tsou.md)
 

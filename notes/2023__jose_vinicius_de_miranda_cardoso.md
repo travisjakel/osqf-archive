@@ -77,8 +77,8 @@ _2023 · José Vinícius de Miranda Cardoso (The Hong Kong University of Science
 - Learning Bipartite Graphs: Heavy Tails and Multiple Components. José Vinícius De Miranda Cardoso, Jiaxi Ying, Daniel Palomar (2022), *Advances in Neural Information Processing Systems 35*. <https://doi.org/10.52202/068431-1021> (free copy: <https://proceedings.neurips.cc/paper_files/paper/2022/file/5adff4d5402703418f7210a4004e1314-Paper-Conference.pdf>)
 
 ## See also
-- [`years/2023.md`](../years/2023.md)
-- [`speakers/jose_vinicius_de_miranda_cardoso.md`](../speakers/jose_vinicius_de_miranda_cardoso.md)
+- [`years/2023.md`](../wiki/years/2023.md)
+- [`speakers/jose_vinicius_de_miranda_cardoso.md`](../wiki/speakers/jose_vinicius_de_miranda_cardoso.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*

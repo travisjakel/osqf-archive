@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2015 — [Credit Default Swaps with R (with Zijie Zhu)](../notes/2015__yuanchu_dang.md)
+- 2015 — [Credit Default Swaps with R (with Zijie Zhu)](../../notes/2015__yuanchu_dang.md)
 

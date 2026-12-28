@@ -72,9 +72,9 @@ _2025 · Helena Ristov (University of Illinois at Chicago)_
 *(none extracted)*
 
 ## See also
-- [`years/2025.md`](../years/2025.md)
-- [`speakers/helena_ristov.md`](../speakers/helena_ristov.md)
-- [`methods/long_short_term_memory_lstm_networks.md`](../methods/long_short_term_memory_lstm_networks.md)
+- [`years/2025.md`](../wiki/years/2025.md)
+- [`speakers/helena_ristov.md`](../wiki/speakers/helena_ristov.md)
+- [`methods/long_short_term_memory_lstm_networks.md`](../wiki/methods/long_short_term_memory_lstm_networks.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*

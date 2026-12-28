@@ -80,9 +80,9 @@ _2012 · Armstrong (KLS Diversified Asset Management)_
 - http://stat-computing.org/dataexpo/2009/
 
 ## See also
-- [`years/2012.md`](../years/2012.md)
-- [`speakers/armstrong.md`](../speakers/armstrong.md)
-- [`topics/distributed_computing.md`](../topics/distributed_computing.md)
+- [`years/2012.md`](../wiki/years/2012.md)
+- [`speakers/armstrong.md`](../wiki/speakers/armstrong.md)
+- [`topics/distributed_computing.md`](../wiki/topics/distributed_computing.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (4/4), source=ocr(paddle)*

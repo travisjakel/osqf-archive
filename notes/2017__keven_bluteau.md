@@ -80,9 +80,9 @@ _2017 · Keven Bluteau_
 - Creal et al. (2013)
 
 ## See also
-- [`years/2017.md`](../years/2017.md)
-- [`speakers/keven_bluteau.md`](../speakers/keven_bluteau.md)
-- [`methods/maximum_likelihood_estimation_mle.md`](../methods/maximum_likelihood_estimation_mle.md)
+- [`years/2017.md`](../wiki/years/2017.md)
+- [`speakers/keven_bluteau.md`](../wiki/speakers/keven_bluteau.md)
+- [`methods/maximum_likelihood_estimation_mle.md`](../wiki/methods/maximum_likelihood_estimation_mle.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*

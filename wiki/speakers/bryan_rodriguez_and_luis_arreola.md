@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2022 — [Trading Commodities in Lower Earth Orbit](../notes/2022__bryan_rodriguez_and_luis_arreola.md)
+- 2022 — [Trading Commodities in Lower Earth Orbit](../../notes/2022__bryan_rodriguez_and_luis_arreola.md)
 

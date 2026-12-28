@@ -19,6 +19,6 @@ verified:
 2 talk(s) at OSQF.
 
 ## Talks
-- 2011 — [The Impact of Oil Prices on the Houston Housing Market and Economy](../notes/2011__ang.md)
-- 2012 — [Estimating the Market Value of Illiquid Debt Using WRDS TRACE Data](../notes/2012__ang.md)
+- 2011 — [The Impact of Oil Prices on the Houston Housing Market and Economy](../../notes/2011__ang.md)
+- 2012 — [Estimating the Market Value of Illiquid Debt Using WRDS TRACE Data](../../notes/2012__ang.md)
 

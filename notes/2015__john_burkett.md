@@ -75,10 +75,10 @@ _2015 · John Burkett (University of Rhode Island)_
 - Samuelson (1977)
 
 ## See also
-- [`years/2015.md`](../years/2015.md)
-- [`speakers/john_burkett.md`](../speakers/john_burkett.md)
-- [`topics/portfolio_optimization.md`](../topics/portfolio_optimization.md)
-- [`methods/differential_evolution_algorithm.md`](../methods/differential_evolution_algorithm.md)
+- [`years/2015.md`](../wiki/years/2015.md)
+- [`speakers/john_burkett.md`](../wiki/speakers/john_burkett.md)
+- [`topics/portfolio_optimization.md`](../wiki/topics/portfolio_optimization.md)
+- [`methods/differential_evolution_algorithm.md`](../wiki/methods/differential_evolution_algorithm.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3), source=ocr(paddle)*

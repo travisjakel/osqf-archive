@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2018 — [Global Financial Communities: Geography and Industry Effects](../notes/2018__daniel_mckellar.md)
+- 2018 — [Global Financial Communities: Geography and Industry Effects](../../notes/2018__daniel_mckellar.md)
 

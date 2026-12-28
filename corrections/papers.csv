@@ -1,10 +1,20 @@
 talk,paper,verdict,by,source,note,title,authors,year
+2010__carl_and_peterson_and_boudt,10.32614/cran.package.rcppde,not_cited,model,,the slide names the book; this is an R package on the same subject,,,
+2010__carl_and_peterson_and_boudt,10.1007/3-540-31306-0,cited,model,,the book the slide names,Differential Evolution: A Practical Approach to Global Optimization,Kenneth V. Price; Rainer M. Storn; Jouni A. Lampinen,2005
+2012__carl_and_peterson,10.32614/cran.package.rcppde,not_cited,model,,the slide names the book; this is an R package on the same subject,,,
+2012__carl_and_peterson,10.1007/3-540-31306-0,cited,model,,the book the slide names,Differential Evolution: A Practical Approach to Global Optimization,Kenneth V. Price; Rainer M. Storn; Jouni A. Lampinen,2005
 2012__pfaff,10.32614/cran.package.frapo,not_cited,model,,the slide names the book; this is the package that goes with it,,,
 2012__pfaff,10.1002/9781118477144,cited,model,,the book the slide names,,,
+2012__yollin_and_zivot,10.1007/b135794_2,not_cited,model,,the slide names the whole book; this is one chapter,,,
+2012__yollin_and_zivot,10.1007/b135794,cited,model,,the book the slide names,,,
+2013__bernhard_pfaff,10.32614/cran.package.frapo,not_cited,model,,the slide names the book; this is the package that goes with it,,,
+2013__bernhard_pfaff,10.1002/9781118477144,cited,model,,the book the slide names,,,
 2014__mark_bennett,10.32614/cran.package.huge,not_cited,model,,the slide names the 2012 paper in the Journal of Machine Learning Research; this is the package,,,
 2016__bernhard_pfaff,10.1007/978-3-642-19893-9_25,not_cited,model,,the slide names a KanGAL report with another title by the same authors,,,
 2016__bernhard_pfaff,10.1007/978-1-4419-5771-9_2,not_cited,model,,the slide names the whole book; this is one chapter,,,
 2016__bernhard_pfaff,10.1007/978-1-4419-5771-9,cited,model,,the book the slide names,,,
+2016__bernhard_pfaff,10.32614/cran.package.frapo,not_cited,model,,the slide names the book; this is the package that goes with it,,,
+2016__bernhard_pfaff,10.1002/9781118477144,cited,model,,the book the slide names,,,
 2016__klaus_spanderen,10.2139/ssrn.2766990,not_cited,model,,another paper by the same authors; the slide gives SSRN 2278122,,,
 2016__klaus_spanderen,10.2139/ssrn.2278122,cited,model,,the SSRN number is on the slide,,,
 2017__guanhao_feng_2,10.1016/j.cub.2012.06.077,not_cited,model,,a profile of David Sumpter; the slide names his book Soccermatics,,,
@@ -17,3 +27,5 @@ talk,paper,verdict,by,source,note,title,authors,year
 2024__giles_heywood,10.2307/1057316,not_cited,model,,a review of the book the slide names,,,
 2024__giles_heywood,https://www.nber.org/books-and-chapters/long-swings-urban-development,cited,model,,the slide links to this page,Long Swings in Urban Development,Manuel Gottlieb,1976
 2025__davide_pandini,10.1007/978-3-642-04898-2_319,not_cited,model,,the slide names the test and cites no work; this is an encyclopedia entry,,,
+2025__petri_fast,10.32614/cran.package.paclasso,not_cited,model,,the slide names the article; this is the authors' package,,,
+2025__petri_fast,10.1080/01621459.2019.1609970,cited,model,,the article the slide names,,,

@@ -70,8 +70,8 @@ _2023 · Roberto Delgado Castro_
 *(none extracted)*
 
 ## See also
-- [`years/2023.md`](../years/2023.md)
-- [`speakers/roberto_delgado_castro.md`](../speakers/roberto_delgado_castro.md)
+- [`years/2023.md`](../wiki/years/2023.md)
+- [`speakers/roberto_delgado_castro.md`](../wiki/speakers/roberto_delgado_castro.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*

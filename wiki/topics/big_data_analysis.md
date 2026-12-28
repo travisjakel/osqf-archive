@@ -19,7 +19,7 @@ verified:
 3 talk(s) discuss this topic.
 
 ## Talks
-- 2014 — Bill Cleveland — [Divide and Recombine for the Analysis of Large Complex Data with R](../notes/2014__bill_cleveland.md)
-- 2017 — Szilard Pafka — [No-Bullshit Data Science](../notes/2017__szilard_pafka.md)
-- 2024 — Tyson Barrett — [Using and Contributing to the data.table Package for Efficient Big Data Analysis](../notes/2024__tyson_barrett.md)
+- 2014 — Bill Cleveland — [Divide and Recombine for the Analysis of Large Complex Data with R](../../notes/2014__bill_cleveland.md)
+- 2017 — Szilard Pafka — [No-Bullshit Data Science](../../notes/2017__szilard_pafka.md)
+- 2024 — Tyson Barrett — [Using and Contributing to the data.table Package for Efficient Big Data Analysis](../../notes/2024__tyson_barrett.md)
 

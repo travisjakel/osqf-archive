@@ -19,7 +19,7 @@ verified:
 3 talk(s) discuss this topic.
 
 ## Talks
-- 2009 — Klaus Rheinberger — [VEC and GVAR Models using R](../notes/2009__klaus_rheinberger.md)
-- 2015 — Matthew Clegg — [The partialAR Package for Modeling Time Series with both Permanent and Transient Components](../notes/2015__matthew_clegg.md)
-- 2024 — Marc Wildi — [Forecasting vs. Looking-Ahead: Instilling Effective Leads into Classic Forecast Designs](../notes/2024__marc_wildi.md)
+- 2009 — Klaus Rheinberger — [VEC and GVAR Models using R](../../notes/2009__klaus_rheinberger.md)
+- 2015 — Matthew Clegg — [The partialAR Package for Modeling Time Series with both Permanent and Transient Components](../../notes/2015__matthew_clegg.md)
+- 2024 — Marc Wildi — [Forecasting vs. Looking-Ahead: Instilling Effective Leads into Classic Forecast Designs](../../notes/2024__marc_wildi.md)
 

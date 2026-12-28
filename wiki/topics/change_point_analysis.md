@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this topic.
 
 ## Talks
-- 2013 — David Matteson — [Nonparametric Estimation of Stationarity and Change Points in Finance](../notes/2013__david_matteson.md)
-- 2015 — Nicholas James — [Efficient Multivariate Analysis of Change Points](../notes/2015__nicholas_james.md)
+- 2013 — David Matteson — [Nonparametric Estimation of Stationarity and Change Points in Finance](../../notes/2013__david_matteson.md)
+- 2015 — Nicholas James — [Efficient Multivariate Analysis of Change Points](../../notes/2015__nicholas_james.md)
 

@@ -78,8 +78,8 @@ _2018 · Phillip Guerra (Sizemore Capital Management (dba PhysicianCapitalPartne
 *(none extracted)*
 
 ## See also
-- [`years/2018.md`](../years/2018.md)
-- [`speakers/phillip_guerra.md`](../speakers/phillip_guerra.md)
+- [`years/2018.md`](../wiki/years/2018.md)
+- [`speakers/phillip_guerra.md`](../wiki/speakers/phillip_guerra.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3)*

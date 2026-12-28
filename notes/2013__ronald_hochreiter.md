@@ -79,9 +79,9 @@ _2013 · Ronald Hochreiter (WU Vienna University of Economics and Business)_
 - Heitsch et al. 2006
 
 ## See also
-- [`years/2013.md`](../years/2013.md)
-- [`speakers/ronald_hochreiter.md`](../speakers/ronald_hochreiter.md)
-- [`topics/portfolio_optimization.md`](../topics/portfolio_optimization.md)
+- [`years/2013.md`](../wiki/years/2013.md)
+- [`speakers/ronald_hochreiter.md`](../wiki/speakers/ronald_hochreiter.md)
+- [`topics/portfolio_optimization.md`](../wiki/topics/portfolio_optimization.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=33% (1/3), source=ocr(paddle)*

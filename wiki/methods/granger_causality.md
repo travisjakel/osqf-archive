@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this method.
 
 ## Talks
-- 2011 — Rothermich — [Alt. Data Sources for Measuring Market Sentiment and Events](../notes/2011__rothermich.md)
-- 2017 — Dave DeMers — [Risk Fast and Slow](../notes/2017__dave_demers.md)
+- 2011 — Rothermich — [Alt. Data Sources for Measuring Market Sentiment and Events](../../notes/2011__rothermich.md)
+- 2017 — Dave DeMers — [Risk Fast and Slow](../../notes/2017__dave_demers.md)
 

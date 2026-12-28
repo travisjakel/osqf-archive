@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this method.
 
 ## Talks
-- 2015 — Jerzy Pawlowksi — [Are High Frequency Traders Prudent and Temperate?](../notes/2015__jerzy_pawlowksi.md)
-- 2016 — Jerzy Pawlowski — [Exploring Higher Order Risk Premia Using High Frequency Data](../notes/2016__jerzy_pawlowski.md)
+- 2015 — Jerzy Pawlowksi — [Are High Frequency Traders Prudent and Temperate?](../../notes/2015__jerzy_pawlowksi.md)
+- 2016 — Jerzy Pawlowski — [Exploring Higher Order Risk Premia Using High Frequency Data](../../notes/2016__jerzy_pawlowski.md)
 

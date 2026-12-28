@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2011 — [Shrinkage Regression for Multivariate Inference with missing data](../notes/2011__gramacy.md)
+- 2011 — [Shrinkage Regression for Multivariate Inference with missing data](../../notes/2011__gramacy.md)
 

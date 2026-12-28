@@ -71,8 +71,8 @@ _2024 · Loan Robinson_
 *(none extracted)*
 
 ## See also
-- [`years/2024.md`](../years/2024.md)
-- [`speakers/loan_robinson.md`](../speakers/loan_robinson.md)
+- [`years/2024.md`](../wiki/years/2024.md)
+- [`speakers/loan_robinson.md`](../wiki/speakers/loan_robinson.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=33% (1/3), source=ocr(paddle)*

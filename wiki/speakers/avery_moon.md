@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2014 — [Tax Efficient Portfolios](../notes/2014__avery_moon.md)
+- 2014 — [Tax Efficient Portfolios](../../notes/2014__avery_moon.md)
 

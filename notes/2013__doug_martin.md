@@ -85,9 +85,9 @@ _2013 · Doug Martin (University of Washington)_
 - Martin (2012)
 
 ## See also
-- [`years/2013.md`](../years/2013.md)
-- [`speakers/doug_martin.md`](../speakers/doug_martin.md)
-- [`methods/minimum_covariance_determinant_mcd.md`](../methods/minimum_covariance_determinant_mcd.md)
+- [`years/2013.md`](../wiki/years/2013.md)
+- [`speakers/doug_martin.md`](../wiki/speakers/doug_martin.md)
+- [`methods/minimum_covariance_determinant_mcd.md`](../wiki/methods/minimum_covariance_determinant_mcd.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3), source=ocr(paddle)*

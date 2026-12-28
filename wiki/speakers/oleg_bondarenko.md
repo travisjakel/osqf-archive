@@ -19,10 +19,10 @@ verified:
 6 talk(s) at OSQF.
 
 ## Talks
-- 2015 — [High-Frequency Trading Invariants for Equity Index Futures](../notes/2015__oleg_bondarenko.md)
-- 2017 — [Rearrangement Algorithm and Maximum Entropy](../notes/2017__oleg_bondarenko.md)
-- 2019 — [Option Implied Dependence](../notes/2019__oleg_bondarenko.md)
-- 2023 — [How Common is Insider Trading? Evidence from the Options Market](../notes/2023__oleg_bondarenko.md)
-- 2024 — [FX Futures Invariance](../notes/2024__oleg_bondarenko.md)
-- 2025 — [Cross-Over Options](../notes/2025__oleg_bondarenko.md)
+- 2015 — [High-Frequency Trading Invariants for Equity Index Futures](../../notes/2015__oleg_bondarenko.md)
+- 2017 — [Rearrangement Algorithm and Maximum Entropy](../../notes/2017__oleg_bondarenko.md)
+- 2019 — [Option Implied Dependence](../../notes/2019__oleg_bondarenko.md)
+- 2023 — [How Common is Insider Trading? Evidence from the Options Market](../../notes/2023__oleg_bondarenko.md)
+- 2024 — [FX Futures Invariance](../../notes/2024__oleg_bondarenko.md)
+- 2025 — [Cross-Over Options](../../notes/2025__oleg_bondarenko.md)
 

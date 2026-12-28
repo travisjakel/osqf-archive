@@ -84,9 +84,9 @@ _2016 · Klaus Spanderen_
 - ADI Finite Difference Schemes for Option Pricing in the Heston Model with Correlation. K. J. In ’t Hout, S. Foulon (2010), *International Journal of Numerical Analysis and Modeling*. <https://doi.org/10.4208/ijnam.v7.n2.p303> (free copy: <https://repository.uantwerpen.be/docman/irua/54ec4b/4501.pdf>)
 
 ## See also
-- [`years/2016.md`](../years/2016.md)
-- [`speakers/klaus_spanderen.md`](../speakers/klaus_spanderen.md)
-- [`topics/options_pricing.md`](../topics/options_pricing.md)
+- [`years/2016.md`](../wiki/years/2016.md)
+- [`speakers/klaus_spanderen.md`](../wiki/speakers/klaus_spanderen.md)
+- [`topics/options_pricing.md`](../wiki/topics/options_pricing.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3)*

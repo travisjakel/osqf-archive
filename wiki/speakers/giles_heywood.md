@@ -19,6 +19,6 @@ verified:
 2 talk(s) at OSQF.
 
 ## Talks
-- 2013 — [Covariance forecasting for portfolio optimisation](../notes/2013__giles_heywood.md)
-- 2024 — [Factor Drivers of the UK Residential Property Cycle](../notes/2024__giles_heywood.md)
+- 2013 — [Covariance forecasting for portfolio optimisation](../../notes/2013__giles_heywood.md)
+- 2024 — [Factor Drivers of the UK Residential Property Cycle](../../notes/2024__giles_heywood.md)
 

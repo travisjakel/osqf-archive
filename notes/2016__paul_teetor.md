@@ -70,8 +70,8 @@ _2016 · Paul Teetor (William Blair)_
 *(none extracted)*
 
 ## See also
-- [`years/2016.md`](../years/2016.md)
-- [`speakers/paul_teetor.md`](../speakers/paul_teetor.md)
+- [`years/2016.md`](../wiki/years/2016.md)
+- [`speakers/paul_teetor.md`](../wiki/speakers/paul_teetor.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*

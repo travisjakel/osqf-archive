@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2013 — [Advanced Risk and Portfolio Management - A Visual Introduction](../notes/2013__attilio_meucci.md)
+- 2013 — [Advanced Risk and Portfolio Management - A Visual Introduction](../../notes/2013__attilio_meucci.md)
 

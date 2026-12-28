@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2011 — [Mutually Exciting Hawkes Processes for Microstructure Noise Modelling](../notes/2011__dunand_chatellet.md)
+- 2011 — [Mutually Exciting Hawkes Processes for Microstructure Noise Modelling](../../notes/2011__dunand_chatellet.md)
 

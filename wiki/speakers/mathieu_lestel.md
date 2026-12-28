@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2013 — [Ex post risk analysis: How the GSoC contributed to PerformanceAnalytics](../notes/2013__mathieu_lestel.md)
+- 2013 — [Ex post risk analysis: How the GSoC contributed to PerformanceAnalytics](../../notes/2013__mathieu_lestel.md)
 

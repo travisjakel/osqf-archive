@@ -73,8 +73,8 @@ _2017 · Thomas Zakrzewski (S&P Global Market Intelligence Risk Services)_
 *(none extracted)*
 
 ## See also
-- [`years/2017.md`](../years/2017.md)
-- [`speakers/thomas_zakrzewski.md`](../speakers/thomas_zakrzewski.md)
+- [`years/2017.md`](../wiki/years/2017.md)
+- [`speakers/thomas_zakrzewski.md`](../wiki/speakers/thomas_zakrzewski.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=33% (1/3), source=ocr(paddle)*

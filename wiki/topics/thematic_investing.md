@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this topic.
 
 ## Talks
-- 2023 — Olivier Delmarcelle — [News-based Factor Zoo for Portfolio Management](../notes/2023__olivier_delmarcelle.md)
-- 2025 — Ryan Brown — [Supplementing Covariance Matrices: An Application to Thematic Investing](../notes/2025__ryan_brown.md)
+- 2023 — Olivier Delmarcelle — [News-based Factor Zoo for Portfolio Management](../../notes/2023__olivier_delmarcelle.md)
+- 2025 — Ryan Brown — [Supplementing Covariance Matrices: An Application to Thematic Investing](../../notes/2025__ryan_brown.md)
 

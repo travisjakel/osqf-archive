@@ -71,10 +71,10 @@ _2009 · Guy Yollin (Rotella Capital Management)_
 *(none extracted)*
 
 ## See also
-- [`years/2009.md`](../years/2009.md)
-- [`speakers/guy_yollin.md`](../speakers/guy_yollin.md)
-- [`topics/portfolio_optimization.md`](../topics/portfolio_optimization.md)
-- [`methods/quadratic_programming.md`](../methods/quadratic_programming.md)
+- [`years/2009.md`](../wiki/years/2009.md)
+- [`speakers/guy_yollin.md`](../wiki/speakers/guy_yollin.md)
+- [`topics/portfolio_optimization.md`](../wiki/topics/portfolio_optimization.md)
+- [`methods/quadratic_programming.md`](../wiki/methods/quadratic_programming.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=33% (1/3)*

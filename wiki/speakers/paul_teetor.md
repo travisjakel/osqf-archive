@@ -19,8 +19,8 @@ verified:
 4 talk(s) at OSQF.
 
 ## Talks
-- 2014 — [Bootstrapping Seasonal Spreads](../notes/2014__paul_teetor.md)
-- 2016 — [Are You Trading Mean Reversion or Oscillation?](../notes/2016__paul_teetor.md)
-- 2022 — [Taming of Portfolio of Spreads](../notes/2022__paul_teetor.md)
-- 2025 — [Building Portfolios of Spreads](../notes/2025__paul_teetor.md)
+- 2014 — [Bootstrapping Seasonal Spreads](../../notes/2014__paul_teetor.md)
+- 2016 — [Are You Trading Mean Reversion or Oscillation?](../../notes/2016__paul_teetor.md)
+- 2022 — [Taming of Portfolio of Spreads](../../notes/2022__paul_teetor.md)
+- 2025 — [Building Portfolios of Spreads](../../notes/2025__paul_teetor.md)
 

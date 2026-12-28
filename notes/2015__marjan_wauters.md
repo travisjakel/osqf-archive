@@ -1,6 +1,6 @@
 ---
 type: Talk
-title: Characteristic-based equity portfolioseconomic value and dynamic style allocation
+title: "Characteristic-based equity portfolios: economic value and dynamic style allocation"
 description: The talk explores the economic value of characteristic-based equity portfolios and the benefits of dynamic style allocation in portfolio management.
 timestamp: "2026-12-28T00:00:00Z"
 year: 2015
@@ -15,14 +15,14 @@ file_local: "./_cache/files/2015/2015__marjan_wauters.pdf"
 slug: 2015__marjan_wauters
 status: archived
 tags: [osqf, 2015, marjan_wauters, mean_variance_optimization]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T21:34:42Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
     checked: [links]
 ---
 
-# Characteristic-based equity portfolioseconomic value and dynamic style allocation
+# Characteristic-based equity portfolios: economic value and dynamic style allocation
 
 _2015 · Marjan Wauters (KU Leuven)_
 
@@ -81,9 +81,9 @@ _2015 · Marjan Wauters (KU Leuven)_
 - Characteristic-Based Equity Portfolios: Economic Value and Dynamic Style-Allocation. Kris Boudt, Marjan Wauters, David Ardia (2014), *SSRN Electronic Journal*. <https://doi.org/10.2139/ssrn.2458851>
 
 ## See also
-- [`years/2015.md`](../years/2015.md)
-- [`speakers/marjan_wauters.md`](../speakers/marjan_wauters.md)
-- [`methods/mean_variance_optimization.md`](../methods/mean_variance_optimization.md)
+- [`years/2015.md`](../wiki/years/2015.md)
+- [`speakers/marjan_wauters.md`](../wiki/speakers/marjan_wauters.md)
+- [`methods/mean_variance_optimization.md`](../wiki/methods/mean_variance_optimization.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=50% (1/2), source=ocr(paddle)*

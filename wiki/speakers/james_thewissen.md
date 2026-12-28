@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2014 — [Sentiment Dynamics and Information Content within CEO Letters](../notes/2014__james_thewissen.md)
+- 2014 — [Sentiment Dynamics and Information Content within CEO Letters](../../notes/2014__james_thewissen.md)
 

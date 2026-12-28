@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2014 — [Stress Testing your way to Better Portfolio Management](../notes/2014__steven_greiner.md)
+- 2014 — [Stress Testing your way to Better Portfolio Management](../../notes/2014__steven_greiner.md)
 

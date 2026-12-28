@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this topic.
 
 ## Talks
-- 2015 — Mark Seligman — [The Arborist a High-Performance Random Forest Implementation](../notes/2015__mark_seligman.md)
-- 2018 — David Smith — [Speeding up R with Parallel Programming in the Cloud](../notes/2018__david_smith.md)
+- 2015 — Mark Seligman — [The Arborist a High-Performance Random Forest Implementation](../../notes/2015__mark_seligman.md)
+- 2018 — David Smith — [Speeding up R with Parallel Programming in the Cloud](../../notes/2018__david_smith.md)
 

@@ -73,10 +73,10 @@ _2010 · North (Argonne National Laboratory)_
 *(none extracted)*
 
 ## See also
-- [`years/2010.md`](../years/2010.md)
-- [`speakers/north.md`](../speakers/north.md)
-- [`topics/agent_based_modeling.md`](../topics/agent_based_modeling.md)
-- [`methods/agent_based_modeling.md`](../methods/agent_based_modeling.md)
+- [`years/2010.md`](../wiki/years/2010.md)
+- [`speakers/north.md`](../wiki/speakers/north.md)
+- [`topics/agent_based_modeling.md`](../wiki/topics/agent_based_modeling.md)
+- [`methods/agent_based_modeling.md`](../wiki/methods/agent_based_modeling.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3)*

@@ -80,9 +80,9 @@ _2024 · Dale Rosenthal (Parametric/Morgan Stanley)_
 - Liquid Factor Models. Dale W. R. Rosenthal (2024). <https://doi.org/10.2139/ssrn.4825468>
 
 ## See also
-- [`years/2024.md`](../years/2024.md)
-- [`speakers/dale_rosenthal.md`](../speakers/dale_rosenthal.md)
-- [`methods/principal_component_analysis_pca.md`](../methods/principal_component_analysis_pca.md)
+- [`years/2024.md`](../wiki/years/2024.md)
+- [`speakers/dale_rosenthal.md`](../wiki/speakers/dale_rosenthal.md)
+- [`methods/principal_component_analysis_pca.md`](../wiki/methods/principal_component_analysis_pca.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (4/4)*

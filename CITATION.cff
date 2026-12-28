@@ -4,16 +4,16 @@ message: >-
   below. Credit for each talk belongs to its speaker; cite the talk itself
   when you rely on what it says.
 type: software
-title: "osqf-archive: a searchable archive of osQF / R-in-finance conference talks, 2009-2026"
+title: "osqf-archive: a searchable archive of osQF / R-in-finance conference talks, 2009-2025"
 abstract: >-
-  Derived notes, embeddings, an entity graph and an MCP server over eighteen
-  years of publicly posted osQF / R-in-finance conference talks, built end to
-  end with local open-weight models. An independent, unofficial project: not
-  affiliated with or endorsed by the osQF conference.
+  Derived notes, embeddings, an entity graph and an MCP server over the
+  publicly posted talks of fifteen osQF / R-in-finance conferences, 2009 to
+  2025, built end to end with local open-weight models. An independent,
+  unofficial project: not affiliated with or endorsed by the osQF conference.
 authors:
   - family-names: Jakel
     given-names: Travis S.
-version: "0.3"
+version: "0.4"
 license:
   - Apache-2.0
   - CC-BY-4.0

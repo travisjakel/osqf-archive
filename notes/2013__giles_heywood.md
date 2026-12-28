@@ -76,9 +76,9 @@ _2013 · Giles Heywood_
 *(none extracted)*
 
 ## See also
-- [`years/2013.md`](../years/2013.md)
-- [`speakers/giles_heywood.md`](../speakers/giles_heywood.md)
-- [`methods/principal_components_analysis_pca.md`](../methods/principal_components_analysis_pca.md)
+- [`years/2013.md`](../wiki/years/2013.md)
+- [`speakers/giles_heywood.md`](../wiki/speakers/giles_heywood.md)
+- [`methods/principal_components_analysis_pca.md`](../wiki/methods/principal_components_analysis_pca.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=75% (3/4), source=ocr(paddle)*

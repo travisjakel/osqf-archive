@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2022 — [Optimization for Wealth Management via Linear Programming](../notes/2022__rex_macey.md)
+- 2022 — [Optimization for Wealth Management via Linear Programming](../../notes/2022__rex_macey.md)
 

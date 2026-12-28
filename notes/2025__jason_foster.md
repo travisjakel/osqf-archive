@@ -83,9 +83,9 @@ _2025 · Jason Foster_
 *(none extracted)*
 
 ## See also
-- [`years/2025.md`](../years/2025.md)
-- [`speakers/jason_foster.md`](../speakers/jason_foster.md)
-- [`topics/financial_data_retrieval.md`](../topics/financial_data_retrieval.md)
+- [`years/2025.md`](../wiki/years/2025.md)
+- [`speakers/jason_foster.md`](../wiki/speakers/jason_foster.md)
+- [`topics/financial_data_retrieval.md`](../wiki/topics/financial_data_retrieval.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=80% (4/5), source=ocr(paddle)*

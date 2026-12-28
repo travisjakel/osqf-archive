@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2019 — [BondValuation: An R Package for Fixed Coupon Bond Analysis](../notes/2019__wadim_djatschenko.md)
+- 2019 — [BondValuation: An R Package for Fixed Coupon Bond Analysis](../../notes/2019__wadim_djatschenko.md)
 

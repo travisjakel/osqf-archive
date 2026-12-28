@@ -74,9 +74,9 @@ _2017 · Andy Tang (William Blair)_
 *(none extracted)*
 
 ## See also
-- [`years/2017.md`](../years/2017.md)
-- [`speakers/andy_tang.md`](../speakers/andy_tang.md)
-- [`topics/covariance_matrix_estimation.md`](../topics/covariance_matrix_estimation.md)
+- [`years/2017.md`](../wiki/years/2017.md)
+- [`speakers/andy_tang.md`](../wiki/speakers/andy_tang.md)
+- [`topics/covariance_matrix_estimation.md`](../wiki/topics/covariance_matrix_estimation.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (4/4), source=ocr(paddle)*

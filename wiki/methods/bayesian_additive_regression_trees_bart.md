@@ -19,7 +19,7 @@ verified:
 3 talk(s) discuss this method.
 
 ## Talks
-- 2018 — Matthew Ginley — [Approximations for Rare Events Forecasting Under Monotonic Constraints](../notes/2018__matthew_ginley.md)
-- 2023 — Carlos Carvalho — [Bayesian Time Series](../notes/2023__carlos_carvalho.md)
-- 2024 — Tengjia Shu — [Evaluating Hedge Funds with Machine Learning-Based Benchmarks](../notes/2024__tengjia_shu.md)
+- 2018 — Matthew Ginley — [Approximations for Rare Events Forecasting Under Monotonic Constraints](../../notes/2018__matthew_ginley.md)
+- 2023 — Carlos Carvalho — [Bayesian Time Series](../../notes/2023__carlos_carvalho.md)
+- 2024 — Tengjia Shu — [Evaluating Hedge Funds with Machine Learning-Based Benchmarks](../../notes/2024__tengjia_shu.md)
 

@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2010 — [The blotter / instrument / strategy toolchain](../notes/2010__carl.md)
+- 2010 — [The blotter / instrument / strategy toolchain](../../notes/2010__carl.md)
 

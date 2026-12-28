@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2014 — [Quantitative Portfolios, Trading Strategies via Factor Entropy Pooling](../notes/2014__marcello_colasante.md)
+- 2014 — [Quantitative Portfolios, Trading Strategies via Factor Entropy Pooling](../../notes/2014__marcello_colasante.md)
 

@@ -67,8 +67,8 @@ _2013 · Thomas Harte (Morgan Stanley)_
 - Hull
 
 ## See also
-- [`years/2013.md`](../years/2013.md)
-- [`speakers/thomas_harte.md`](../speakers/thomas_harte.md)
+- [`years/2013.md`](../wiki/years/2013.md)
+- [`speakers/thomas_harte.md`](../wiki/speakers/thomas_harte.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*

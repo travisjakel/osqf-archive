@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2016 — [Quantitative Analysis of Dual Moving Average Indicators in Automated Trading Systems](../notes/2016__douglas_service.md)
+- 2016 — [Quantitative Analysis of Dual Moving Average Indicators in Automated Trading Systems](../../notes/2016__douglas_service.md)
 

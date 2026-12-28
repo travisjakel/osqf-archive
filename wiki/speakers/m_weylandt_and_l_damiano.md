@@ -19,6 +19,6 @@ verified:
 2 talk(s) at OSQF.
 
 ## Talks
-- 2018 — [Bayesian Inference and Volatility Modeling Using Stan](../notes/2018__m_weylandt_and_l_damiano.md)
-- 2019 — [Bayesian Inference and Volatility Modeling Using Stan](../notes/2019__m_weylandt_and_l_damiano.md)
+- 2018 — [Bayesian Inference and Volatility Modeling Using Stan](../../notes/2018__m_weylandt_and_l_damiano.md)
+- 2019 — [Bayesian Inference and Volatility Modeling Using Stan](../../notes/2019__m_weylandt_and_l_damiano.md)
 

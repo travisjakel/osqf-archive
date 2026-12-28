@@ -87,9 +87,9 @@ _2017 · Dries Cornilly (VUB, KU Leuven)_
 - The Fundamental Theorem of Parameter-Preference Security Valuation. Mark E. Rubinstein (1973), *The Journal of Financial and Quantitative Analysis*. <https://doi.org/10.2307/2329748>
 
 ## See also
-- [`years/2017.md`](../years/2017.md)
-- [`speakers/dries_cornilly.md`](../speakers/dries_cornilly.md)
-- [`topics/higher_order_moments.md`](../topics/higher_order_moments.md)
+- [`years/2017.md`](../wiki/years/2017.md)
+- [`speakers/dries_cornilly.md`](../wiki/speakers/dries_cornilly.md)
+- [`topics/higher_order_moments.md`](../wiki/topics/higher_order_moments.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=0% (0/3), source=ocr(paddle)*

@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this topic.
 
 ## Talks
-- 2014 — Doug Martin — [Tests for Robust versus Least Squares Factor Model Fits](../notes/2014__doug_martin.md)
-- 2019 — Mido Shammaa — [Refactoring Factor Analytics](../notes/2019__mido_shammaa.md)
+- 2014 — Doug Martin — [Tests for Robust versus Least Squares Factor Model Fits](../../notes/2014__doug_martin.md)
+- 2019 — Mido Shammaa — [Refactoring Factor Analytics](../../notes/2019__mido_shammaa.md)
 

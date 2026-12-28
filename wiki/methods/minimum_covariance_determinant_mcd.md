@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this method.
 
 ## Talks
-- 2013 — Doug Martin — [Robust Covariances And Distances: Common Risk Factor Versus Idiosyncratic Outliers](../notes/2013__doug_martin.md)
-- 2015 — Chris Green — [Detecting Multivariate Financial Data Outliers using Calibrated Robust Mahalanobis Distances](../notes/2015__chris_green.md)
+- 2013 — Doug Martin — [Robust Covariances And Distances: Common Risk Factor Versus Idiosyncratic Outliers](../../notes/2013__doug_martin.md)
+- 2015 — Chris Green — [Detecting Multivariate Financial Data Outliers using Calibrated Robust Mahalanobis Distances](../../notes/2015__chris_green.md)
 

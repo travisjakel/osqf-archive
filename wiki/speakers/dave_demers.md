@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2017 — [Risk Fast and Slow](../notes/2017__dave_demers.md)
+- 2017 — [Risk Fast and Slow](../../notes/2017__dave_demers.md)
 

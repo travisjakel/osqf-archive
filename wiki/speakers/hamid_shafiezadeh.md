@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2023 — [fedz1 Package: An Easier Access to Financial Accounts of the U.S. (Z.1)](../notes/2023__hamid_shafiezadeh.md)
+- 2023 — [fedz1 Package: An Easier Access to Financial Accounts of the U.S. (Z.1)](../../notes/2023__hamid_shafiezadeh.md)
 

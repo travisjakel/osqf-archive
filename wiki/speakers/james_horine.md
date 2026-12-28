@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2025 — [Tidyagronomy: An R package to Quantify Growing Degree Units](../notes/2025__james_horine.md)
+- 2025 — [Tidyagronomy: An R package to Quantify Growing Degree Units](../../notes/2025__james_horine.md)
 

@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2024 — [Vol Targeting is Trendy](../notes/2024__cam_raughtigan.md)
+- 2024 — [Vol Targeting is Trendy](../../notes/2024__cam_raughtigan.md)
 

@@ -76,8 +76,8 @@ Aluminium/Alumina trade with China also at a record
 - Kpler
 
 ## See also
-- [`years/2023.md`](../years/2023.md)
-- [`speakers/christopher_thomas.md`](../speakers/christopher_thomas.md)
+- [`years/2023.md`](../wiki/years/2023.md)
+- [`speakers/christopher_thomas.md`](../wiki/speakers/christopher_thomas.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=80% (4/5), source=ocr(paddle)*

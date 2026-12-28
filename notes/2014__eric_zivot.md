@@ -128,9 +128,9 @@ _2014 · Eric Zivot_
 *(none extracted)*
 
 ## See also
-- [`years/2014.md`](../years/2014.md)
-- [`speakers/eric_zivot.md`](../speakers/eric_zivot.md)
-- [`topics/time_series_analysis.md`](../topics/time_series_analysis.md)
+- [`years/2014.md`](../wiki/years/2014.md)
+- [`speakers/eric_zivot.md`](../wiki/speakers/eric_zivot.md)
+- [`topics/time_series_analysis.md`](../wiki/topics/time_series_analysis.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=50% (2/4), source=ocr(paddle)*

@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2010 — [Thick Tails, Thin Tails, or Dependence](../notes/2010__koning.md)
+- 2010 — [Thick Tails, Thin Tails, or Dependence](../../notes/2010__koning.md)
 

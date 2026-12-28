@@ -69,9 +69,9 @@ _2017 · Oliver Haynold (CME Group)_
 *(none extracted)*
 
 ## See also
-- [`years/2017.md`](../years/2017.md)
-- [`speakers/oliver_haynold.md`](../speakers/oliver_haynold.md)
-- [`topics/options_pricing.md`](../topics/options_pricing.md)
+- [`years/2017.md`](../wiki/years/2017.md)
+- [`speakers/oliver_haynold.md`](../wiki/speakers/oliver_haynold.md)
+- [`topics/options_pricing.md`](../wiki/topics/options_pricing.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3)*

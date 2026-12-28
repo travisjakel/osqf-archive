@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2017 — [A Bayesian Multivariate Functional Dynamic Linear Model](../notes/2017__daniel_kowal.md)
+- 2017 — [A Bayesian Multivariate Functional Dynamic Linear Model](../../notes/2017__daniel_kowal.md)
 

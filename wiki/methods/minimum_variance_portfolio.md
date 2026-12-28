@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this method.
 
 ## Talks
-- 2014 — John Burkett — [Portfolio Optimization: Utility, Computaton, Equities Applications](../notes/2014__john_burkett.md)
-- 2022 — Jerzy Pawlowski — [Package backpack for Fast Backtest Simulations of Trading Strategies](../notes/2022__jerzy_pawlowski.md)
+- 2014 — John Burkett — [Portfolio Optimization: Utility, Computaton, Equities Applications](../../notes/2014__john_burkett.md)
+- 2022 — Jerzy Pawlowski — [Package backpack for Fast Backtest Simulations of Trading Strategies](../../notes/2022__jerzy_pawlowski.md)
 

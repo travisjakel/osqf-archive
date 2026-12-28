@@ -81,9 +81,9 @@ _2017 · Daniel Kowal (Cornell University and Rice University)_
 - KFAS: Exponential Family State Space Models in R. Jouni Helske (2017), *Journal of Statistical Software*. <https://doi.org/10.18637/jss.v078.i10> (free copy: <https://www.jstatsoft.org/index.php/jss/article/view/v078i10/v78i10.pdf>)
 
 ## See also
-- [`years/2017.md`](../years/2017.md)
-- [`speakers/daniel_kowal.md`](../speakers/daniel_kowal.md)
-- [`methods/gibbs_sampling.md`](../methods/gibbs_sampling.md)
+- [`years/2017.md`](../wiki/years/2017.md)
+- [`speakers/daniel_kowal.md`](../wiki/speakers/daniel_kowal.md)
+- [`methods/gibbs_sampling.md`](../wiki/methods/gibbs_sampling.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3), source=ocr(paddle)*

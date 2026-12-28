@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2016 — [Portfolio Selection with Support Vector Regression](../notes/2016__pedro_alexander.md)
+- 2016 — [Portfolio Selection with Support Vector Regression](../../notes/2016__pedro_alexander.md)
 

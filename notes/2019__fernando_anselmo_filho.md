@@ -80,8 +80,8 @@ _2019 · Fernando Anselmo Filho (Universidade de Brasília, Brazil)_
 - Can preemptive bidding in takeover auctions be socially optimal? Yes it can. Anna Dodonova, Yuri Khoroshilov (2014), *The North American Journal of Economics and Finance*. <https://doi.org/10.1016/j.najef.2013.11.001>
 
 ## See also
-- [`years/2019.md`](../years/2019.md)
-- [`speakers/fernando_anselmo_filho.md`](../speakers/fernando_anselmo_filho.md)
+- [`years/2019.md`](../wiki/years/2019.md)
+- [`speakers/fernando_anselmo_filho.md`](../wiki/speakers/fernando_anselmo_filho.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=33% (1/3), source=ocr(paddle)*

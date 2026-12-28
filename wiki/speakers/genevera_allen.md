@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2019 — [Tensor Decompositions for Time-Varying Networks with Applications to Finance and Neuroscience](../notes/2019__genevera_allen.md)
+- 2019 — [Tensor Decompositions for Time-Varying Networks with Applications to Finance and Neuroscience](../../notes/2019__genevera_allen.md)
 

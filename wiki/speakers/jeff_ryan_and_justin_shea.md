@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2025 — [7 Steps to Systematic Investing](../notes/2025__jeff_ryan_and_justin_shea.md)
+- 2025 — [7 Steps to Systematic Investing](../../notes/2025__jeff_ryan_and_justin_shea.md)
 

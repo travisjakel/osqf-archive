@@ -73,9 +73,9 @@ _2011 · Teetor_
 - The Total Least Squares Problem. Sabine Van Huffel, Joos Vandewalle (1991). <https://doi.org/10.1137/1.9781611971002>
 
 ## See also
-- [`years/2011.md`](../years/2011.md)
-- [`speakers/teetor.md`](../speakers/teetor.md)
-- [`methods/ordinary_least_squares_ols.md`](../methods/ordinary_least_squares_ols.md)
+- [`years/2011.md`](../wiki/years/2011.md)
+- [`speakers/teetor.md`](../wiki/speakers/teetor.md)
+- [`methods/ordinary_least_squares_ols.md`](../wiki/methods/ordinary_least_squares_ols.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=33% (1/3)*

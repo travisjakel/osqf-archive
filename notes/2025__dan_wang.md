@@ -14,8 +14,8 @@ file_url: "https://www.osqf.org/archive/2025/DanWang.pptx"
 file_local: "./_cache/files/2025/2025__dan_wang.pptx"
 slug: 2025__dan_wang
 status: archived
-tags: [osqf, 2025, dan_wang]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
+tags: [osqf, 2025, dan_wang, backtesting_methodologies]
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T23:02:31Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -74,8 +74,9 @@ _2025 · Dan Wang (Chicago Trading Company)_
 *(none extracted)*
 
 ## See also
-- [`years/2025.md`](../years/2025.md)
-- [`speakers/dan_wang.md`](../speakers/dan_wang.md)
+- [`years/2025.md`](../wiki/years/2025.md)
+- [`speakers/dan_wang.md`](../wiki/speakers/dan_wang.md)
+- [`topics/backtesting_methodologies.md`](../wiki/topics/backtesting_methodologies.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=40% (2/5), source=ocr(paddle)*

@@ -78,8 +78,8 @@ _2014 · Alexios Ghalanos_
 - Kauppi and Saikkonen (2008)
 
 ## See also
-- [`years/2014.md`](../years/2014.md)
-- [`speakers/alexios_ghalanos.md`](../speakers/alexios_ghalanos.md)
+- [`years/2014.md`](../wiki/years/2014.md)
+- [`speakers/alexios_ghalanos.md`](../wiki/speakers/alexios_ghalanos.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=75% (3/4), source=ocr(paddle)*

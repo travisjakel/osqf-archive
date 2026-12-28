@@ -19,6 +19,6 @@ verified:
 2 talk(s) at OSQF.
 
 ## Talks
-- 2017 — [Practical Options Modeling with the sn Package, Fat Tails, and How to Avoid the Ultraviolet Catastrophe](../notes/2017__oliver_haynold.md)
-- 2025 — [Make Literate Slides!](../notes/2025__oliver_haynold.md)
+- 2017 — [Practical Options Modeling with the sn Package, Fat Tails, and How to Avoid the Ultraviolet Catastrophe](../../notes/2017__oliver_haynold.md)
+- 2025 — [Make Literate Slides!](../../notes/2025__oliver_haynold.md)
 

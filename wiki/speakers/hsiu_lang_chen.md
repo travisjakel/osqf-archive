@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2016 — [Do Mutual Funds Exploit Information from Option Prices for Equity Investment?](../notes/2016__hsiu_lang_chen.md)
+- 2016 — [Do Mutual Funds Exploit Information from Option Prices for Equity Investment?](../../notes/2016__hsiu_lang_chen.md)
 

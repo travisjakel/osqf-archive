@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this topic.
 
 ## Talks
-- 2013 — David Ardia — [Implied expected returns and the choice of a mean-variance efficient portfolio proxy](../notes/2013__david_ardia.md)
-- 2017 — Lukas Elmiger — [Risk Parity Under Parameter Uncertainty](../notes/2017__lukas_elmiger.md)
+- 2013 — David Ardia — [Implied expected returns and the choice of a mean-variance efficient portfolio proxy](../../notes/2013__david_ardia.md)
+- 2017 — Lukas Elmiger — [Risk Parity Under Parameter Uncertainty](../../notes/2017__lukas_elmiger.md)
 

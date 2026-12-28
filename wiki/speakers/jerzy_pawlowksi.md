@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2015 — [Are High Frequency Traders Prudent and Temperate?](../notes/2015__jerzy_pawlowksi.md)
+- 2015 — [Are High Frequency Traders Prudent and Temperate?](../../notes/2015__jerzy_pawlowksi.md)
 

@@ -80,9 +80,9 @@ _2016 · Douglas Service (University of Washington, CFRM Program, Applied Mathem
 - Oksendal(2000)
 
 ## See also
-- [`years/2016.md`](../years/2016.md)
-- [`speakers/douglas_service.md`](../speakers/douglas_service.md)
-- [`methods/stochastic_differential_equations_sdes.md`](../methods/stochastic_differential_equations_sdes.md)
+- [`years/2016.md`](../wiki/years/2016.md)
+- [`speakers/douglas_service.md`](../wiki/speakers/douglas_service.md)
+- [`methods/stochastic_differential_equations_sdes.md`](../wiki/methods/stochastic_differential_equations_sdes.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=75% (3/4), source=ocr(paddle)*

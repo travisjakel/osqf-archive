@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2016 — [Eyes on FX](../notes/2016__robert_franolic.md)
+- 2016 — [Eyes on FX](../../notes/2016__robert_franolic.md)
 

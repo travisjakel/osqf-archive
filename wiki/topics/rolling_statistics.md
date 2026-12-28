@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this topic.
 
 ## Talks
-- 2016 — Jason Foster — [Multi-Asset Principal Component Regression using RcppParallel](../notes/2016__jason_foster.md)
-- 2024 — Jason Foster — [Time-Series of Implied Shocks Using Principal Component Analysis](../notes/2024__jason_foster.md)
+- 2016 — Jason Foster — [Multi-Asset Principal Component Regression using RcppParallel](../../notes/2016__jason_foster.md)
+- 2024 — Jason Foster — [Time-Series of Implied Shocks Using Principal Component Analysis](../../notes/2024__jason_foster.md)
 

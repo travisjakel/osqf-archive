@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this topic.
 
 ## Talks
-- 2016 — Pedro Alexander — [Portfolio Selection with Support Vector Regression](../notes/2016__pedro_alexander.md)
-- 2025 — Davide Pandini — [From Regression to Neural Networks: Evaluating AI Models for Real-World Financial Trading Strategies](../notes/2025__davide_pandini.md)
+- 2016 — Pedro Alexander — [Portfolio Selection with Support Vector Regression](../../notes/2016__pedro_alexander.md)
+- 2025 — Davide Pandini — [From Regression to Neural Networks: Evaluating AI Models for Real-World Financial Trading Strategies](../../notes/2025__davide_pandini.md)
 

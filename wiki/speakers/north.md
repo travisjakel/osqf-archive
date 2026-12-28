@@ -19,6 +19,6 @@ verified:
 2 talk(s) at OSQF.
 
 ## Talks
-- 2010 — [R and Repast Simphony](../notes/2010__north.md)
-- 2011 — [Repast Simphony](../notes/2011__north.md)
+- 2010 — [R and Repast Simphony](../../notes/2010__north.md)
+- 2011 — [Repast Simphony](../../notes/2011__north.md)
 

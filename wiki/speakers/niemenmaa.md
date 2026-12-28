@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2011 — [Benchmarking Parallel Loops Without Data Dependency in R](../notes/2011__niemenmaa.md)
+- 2011 — [Benchmarking Parallel Loops Without Data Dependency in R](../../notes/2011__niemenmaa.md)
 

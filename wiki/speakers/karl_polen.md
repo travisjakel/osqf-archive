@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2014 — [Private Equity Performance Analytics Implemented in R](../notes/2014__karl_polen.md)
+- 2014 — [Private Equity Performance Analytics Implemented in R](../../notes/2014__karl_polen.md)
 

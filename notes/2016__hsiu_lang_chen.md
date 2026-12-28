@@ -76,9 +76,9 @@ _2016 · Hsiu-lang Chen (University of Illinois at Chicago)_
 - Cici and Palacios (2015)
 
 ## See also
-- [`years/2016.md`](../years/2016.md)
-- [`speakers/hsiu_lang_chen.md`](../speakers/hsiu_lang_chen.md)
-- [`topics/options_pricing.md`](../topics/options_pricing.md)
+- [`years/2016.md`](../wiki/years/2016.md)
+- [`speakers/hsiu_lang_chen.md`](../wiki/speakers/hsiu_lang_chen.md)
+- [`topics/options_pricing.md`](../wiki/topics/options_pricing.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (2/2), source=ocr(paddle)*

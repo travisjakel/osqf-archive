@@ -81,10 +81,10 @@ _2012 · Martin (University of Washington)_
 - Robust Portfolio Construction. R. Douglas Martin, Andrew Clark, Christopher G. Green (2010), *Handbook of Portfolio Construction*. <https://doi.org/10.1007/978-0-387-77439-8_11>
 
 ## See also
-- [`years/2012.md`](../years/2012.md)
-- [`speakers/martin.md`](../speakers/martin.md)
-- [`topics/robust_statistics.md`](../topics/robust_statistics.md)
-- [`methods/robust_regression.md`](../methods/robust_regression.md)
+- [`years/2012.md`](../wiki/years/2012.md)
+- [`speakers/martin.md`](../wiki/speakers/martin.md)
+- [`topics/robust_statistics.md`](../wiki/topics/robust_statistics.md)
+- [`methods/robust_regression.md`](../wiki/methods/robust_regression.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=0% (0/3), source=ocr(paddle)*

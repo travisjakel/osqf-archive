@@ -84,8 +84,8 @@ _2023 · Arno De Block_
 - Loughran & McDonald, 2011
 
 ## See also
-- [`years/2023.md`](../years/2023.md)
-- [`speakers/arno_de_block.md`](../speakers/arno_de_block.md)
+- [`years/2023.md`](../wiki/years/2023.md)
+- [`speakers/arno_de_block.md`](../wiki/speakers/arno_de_block.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3), source=ocr(paddle)*

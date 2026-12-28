@@ -19,7 +19,7 @@ verified:
 3 talk(s) at OSQF.
 
 ## Talks
-- 2009 — [xts/quantmod](../notes/2009__xts_and_quantmod.md)
-- 2013 — [Options Trading with R: An Introduction to the greeks Package](../notes/2013__jeffrey_ryan.md)
-- 2024 — [Extending Open Finance: A Shared Symbology](../notes/2024__jeffrey_ryan.md)
+- 2009 — [xts/quantmod](../../notes/2009__xts_and_quantmod.md)
+- 2013 — [Options Trading with R: An Introduction to the greeks Package](../../notes/2013__jeffrey_ryan.md)
+- 2024 — [Extending Open Finance: A Shared Symbology](../../notes/2024__jeffrey_ryan.md)
 

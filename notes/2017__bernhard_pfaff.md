@@ -76,9 +76,9 @@ _2017 · Bernhard Pfaff (Invesco Asset Management GmbH)_
 - Roncalli (2013)
 
 ## See also
-- [`years/2017.md`](../years/2017.md)
-- [`speakers/bernhard_pfaff.md`](../speakers/bernhard_pfaff.md)
-- [`topics/risk_parity.md`](../topics/risk_parity.md)
+- [`years/2017.md`](../wiki/years/2017.md)
+- [`speakers/bernhard_pfaff.md`](../wiki/speakers/bernhard_pfaff.md)
+- [`topics/risk_parity.md`](../wiki/topics/risk_parity.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3), source=ocr(paddle)*

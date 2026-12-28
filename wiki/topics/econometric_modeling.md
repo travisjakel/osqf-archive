@@ -19,8 +19,8 @@ verified:
 4 talk(s) discuss this topic.
 
 ## Talks
-- 2013 — Stephen Rush — [The Bond Coupon's Impact on Liquidity](../notes/2013__stephen_rush.md)
-- 2014 — Stephen Rush — [Twenty Years of VPIN](../notes/2014__stephen_rush.md)
-- 2016 — Xiao Qiao — [A Practitioner's Defense of Return Predictability](../notes/2016__xiao_qiao.md)
-- 2018 — Leopoldo Catania — [Predicting Cryptocurrencies Time-Series](../notes/2018__leopoldo_catania.md)
+- 2013 — Stephen Rush — [The Bond Coupon's Impact on Liquidity](../../notes/2013__stephen_rush.md)
+- 2014 — Stephen Rush — [Twenty Years of VPIN](../../notes/2014__stephen_rush.md)
+- 2016 — Xiao Qiao — [A Practitioner's Defense of Return Predictability](../../notes/2016__xiao_qiao.md)
+- 2018 — Leopoldo Catania — [Predicting Cryptocurrencies Time-Series](../../notes/2018__leopoldo_catania.md)
 

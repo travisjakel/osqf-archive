@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this method.
 
 ## Talks
-- 2012 — Theussl — [ROI: The R Optimization Infrastructure Package](../notes/2012__theussl.md)
-- 2022 — Rex Macey — [Optimization for Wealth Management via Linear Programming](../notes/2022__rex_macey.md)
+- 2012 — Theussl — [ROI: The R Optimization Infrastructure Package](../../notes/2012__theussl.md)
+- 2022 — Rex Macey — [Optimization for Wealth Management via Linear Programming](../../notes/2022__rex_macey.md)
 

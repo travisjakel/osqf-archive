@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2011 — [Independent Component Analysis via Distance Covariance](../notes/2011__matteson.md)
+- 2011 — [Independent Component Analysis via Distance Covariance](../../notes/2011__matteson.md)
 

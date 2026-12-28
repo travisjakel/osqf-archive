@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this method.
 
 ## Talks
-- 2015 — Dirk Eddelbuettel — [Hands-on Introduction to Rcpp](../notes/2015__dirk_eddelbuettel.md)
-- 2018 — Dirk Eddelbuettel — [Rcpp: From Simple Examples to Machine Learning](../notes/2018__dirk_eddelbuettel.md)
+- 2015 — Dirk Eddelbuettel — [Hands-on Introduction to Rcpp](../../notes/2015__dirk_eddelbuettel.md)
+- 2018 — Dirk Eddelbuettel — [Rcpp: From Simple Examples to Machine Learning](../../notes/2018__dirk_eddelbuettel.md)
 

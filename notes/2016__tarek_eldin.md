@@ -79,8 +79,8 @@ _2016 · Tarek Eldin (Geode Capital Management)_
 - Poterba/Summers 1986
 
 ## See also
-- [`years/2016.md`](../years/2016.md)
-- [`speakers/tarek_eldin.md`](../speakers/tarek_eldin.md)
+- [`years/2016.md`](../wiki/years/2016.md)
+- [`speakers/tarek_eldin.md`](../wiki/speakers/tarek_eldin.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3), source=ocr(paddle)*

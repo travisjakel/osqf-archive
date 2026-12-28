@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2023 — [Bayesian Time Series](../notes/2023__carlos_carvalho.md)
+- 2023 — [Bayesian Time Series](../../notes/2023__carlos_carvalho.md)
 

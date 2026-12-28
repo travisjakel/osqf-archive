@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this topic.
 
 ## Talks
-- 2012 — Humke — [Achieving High-Performing, Simulation-Based Operational Risk Measurement with R and RevoScaleR](../notes/2012__humke.md)
-- 2017 — Matteo Crimella — [Operational Risk Stress Testing: An Empirical Comparison of Machine Learning Algorithms and Time Series Forecasting Methods](../notes/2017__matteo_crimella.md)
+- 2012 — Humke — [Achieving High-Performing, Simulation-Based Operational Risk Measurement with R and RevoScaleR](../../notes/2012__humke.md)
+- 2017 — Matteo Crimella — [Operational Risk Stress Testing: An Empirical Comparison of Machine Learning Algorithms and Time Series Forecasting Methods](../../notes/2017__matteo_crimella.md)
 

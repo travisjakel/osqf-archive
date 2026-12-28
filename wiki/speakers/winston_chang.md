@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2013 — [Shiny: Building interactive web applications with R](../notes/2013__winston_chang.md)
+- 2013 — [Shiny: Building interactive web applications with R](../../notes/2013__winston_chang.md)
 

@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this method.
 
 ## Talks
-- 2011 — Zivot — [Factor Risk and Performance Attribution](../notes/2011__zivot.md)
-- 2019 — Daniel Palomar — [Risk Parity Portfolios with the package riskParityPortfolio](../notes/2019__daniel_palomar.md)
+- 2011 — Zivot — [Factor Risk and Performance Attribution](../../notes/2011__zivot.md)
+- 2019 — Daniel Palomar — [Risk Parity Portfolios with the package riskParityPortfolio](../../notes/2019__daniel_palomar.md)
 

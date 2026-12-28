@@ -77,8 +77,8 @@ _2019 · Smitha Shivakumar_
 - Black-Derman-Toy model (Financial Analysts Journal 1990)
 
 ## See also
-- [`years/2019.md`](../years/2019.md)
-- [`speakers/smitha_shivakumar.md`](../speakers/smitha_shivakumar.md)
+- [`years/2019.md`](../wiki/years/2019.md)
+- [`speakers/smitha_shivakumar.md`](../wiki/speakers/smitha_shivakumar.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=75% (3/4), source=ocr(paddle)*

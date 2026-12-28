@@ -65,8 +65,8 @@ _2015 · Mark Bennett (University of Chicago)_
 *(none extracted)*
 
 ## See also
-- [`years/2015.md`](../years/2015.md)
-- [`speakers/mark_bennett.md`](../speakers/mark_bennett.md)
+- [`years/2015.md`](../wiki/years/2015.md)
+- [`speakers/mark_bennett.md`](../wiki/speakers/mark_bennett.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=50% (1/2), source=ocr(paddle)*

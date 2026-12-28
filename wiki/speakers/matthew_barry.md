@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2014 — [Package pbo: Probability of Backtest Overfitting](../notes/2014__matthew_barry.md)
+- 2014 — [Package pbo: Probability of Backtest Overfitting](../../notes/2014__matthew_barry.md)
 

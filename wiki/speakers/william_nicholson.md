@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2015 — [Structured Regularization for Large Vector Autoregression](../notes/2015__william_nicholson.md)
+- 2015 — [Structured Regularization for Large Vector Autoregression](../../notes/2015__william_nicholson.md)
 

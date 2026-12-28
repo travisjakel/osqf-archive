@@ -69,8 +69,8 @@ _2017 · Eina Ooka (The Energy Authority)_
 *(none extracted)*
 
 ## See also
-- [`years/2017.md`](../years/2017.md)
-- [`speakers/eina_ooka.md`](../speakers/eina_ooka.md)
+- [`years/2017.md`](../wiki/years/2017.md)
+- [`speakers/eina_ooka.md`](../wiki/speakers/eina_ooka.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=33% (1/3)*

@@ -69,9 +69,9 @@ _2023 · Marc Wildi (ZHAW)_
 - Wildi-Hadji (2023)
 
 ## See also
-- [`years/2023.md`](../years/2023.md)
-- [`speakers/marc_wildi.md`](../speakers/marc_wildi.md)
-- [`topics/neural_networks.md`](../topics/neural_networks.md)
+- [`years/2023.md`](../wiki/years/2023.md)
+- [`speakers/marc_wildi.md`](../wiki/speakers/marc_wildi.md)
+- [`topics/neural_networks.md`](../wiki/topics/neural_networks.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3)*

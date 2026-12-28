@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2013 — [An Introduction to Distributed Computing in R](../notes/2013__armstrong_and_lewis.md)
+- 2013 — [An Introduction to Distributed Computing in R](../../notes/2013__armstrong_and_lewis.md)
 

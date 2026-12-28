@@ -19,7 +19,7 @@ verified:
 3 talk(s) discuss this method.
 
 ## Talks
-- 2015 — Chris Green — [Detecting Multivariate Financial Data Outliers using Calibrated Robust Mahalanobis Distances](../notes/2015__chris_green.md)
-- 2019 — Steven Pav — [Inference on the asset with maximal Sharpe ratio](../notes/2019__steven_pav.md)
-- 2023 — Brian Peterson — [Design and Analysis of (Backtest) Experiments](../notes/2023__brian_peterson.md)
+- 2015 — Chris Green — [Detecting Multivariate Financial Data Outliers using Calibrated Robust Mahalanobis Distances](../../notes/2015__chris_green.md)
+- 2019 — Steven Pav — [Inference on the asset with maximal Sharpe ratio](../../notes/2019__steven_pav.md)
+- 2023 — Brian Peterson — [Design and Analysis of (Backtest) Experiments](../../notes/2023__brian_peterson.md)
 

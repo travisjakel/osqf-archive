@@ -78,9 +78,9 @@ _2014 · Kjell Konis (University of Washington)_
 - Introduction to Modern Portfolio optimization with NUOPT and S-PLUS. Bernd Scherer, R. Douglas Martin (2005). <https://doi.org/10.1007/978-0-387-27586-4>
 
 ## See also
-- [`years/2014.md`](../years/2014.md)
-- [`speakers/kjell_konis.md`](../speakers/kjell_konis.md)
-- [`topics/bayesian_statistics.md`](../topics/bayesian_statistics.md)
+- [`years/2014.md`](../wiki/years/2014.md)
+- [`speakers/kjell_konis.md`](../wiki/speakers/kjell_konis.md)
+- [`topics/bayesian_statistics.md`](../wiki/topics/bayesian_statistics.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3)*

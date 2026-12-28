@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this method.
 
 ## Talks
-- 2017 — Maisa Aniceto — [Machine Learning and the Analysis of Consumer Lending](../notes/2017__maisa_aniceto.md)
-- 2025 — Davide Pandini — [From Regression to Neural Networks: Evaluating AI Models for Real-World Financial Trading Strategies](../notes/2025__davide_pandini.md)
+- 2017 — Maisa Aniceto — [Machine Learning and the Analysis of Consumer Lending](../../notes/2017__maisa_aniceto.md)
+- 2025 — Davide Pandini — [From Regression to Neural Networks: Evaluating AI Models for Real-World Financial Trading Strategies](../../notes/2025__davide_pandini.md)
 

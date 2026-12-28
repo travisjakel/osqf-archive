@@ -19,6 +19,6 @@ verified:
 2 talk(s) at OSQF.
 
 ## Talks
-- 2016 — [Deep learning in R using MxNet](../notes/2016__qiang_kou.md)
-- 2017 — [Text analysis using Apache MxNet](../notes/2017__qiang_kou.md)
+- 2016 — [Deep learning in R using MxNet](../../notes/2016__qiang_kou.md)
+- 2017 — [Text analysis using Apache MxNet](../../notes/2017__qiang_kou.md)
 

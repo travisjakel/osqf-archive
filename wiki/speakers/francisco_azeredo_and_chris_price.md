@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2019 — [A study of the time series behavior of securities lending fees](../notes/2019__francisco_azeredo_and_chris_price.md)
+- 2019 — [A study of the time series behavior of securities lending fees](../../notes/2019__francisco_azeredo_and_chris_price.md)
 

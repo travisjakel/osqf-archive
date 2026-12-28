@@ -82,9 +82,9 @@ _2017 · Lukas Elmiger_
 - How Many Factors? Campbell R. Harvey, Yan Liu (2014), *SSRN Electronic Journal*. <https://doi.org/10.2139/ssrn.2528780>
 
 ## See also
-- [`years/2017.md`](../years/2017.md)
-- [`speakers/lukas_elmiger.md`](../speakers/lukas_elmiger.md)
-- [`topics/risk_parity.md`](../topics/risk_parity.md)
+- [`years/2017.md`](../wiki/years/2017.md)
+- [`speakers/lukas_elmiger.md`](../wiki/speakers/lukas_elmiger.md)
+- [`topics/risk_parity.md`](../wiki/topics/risk_parity.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=33% (1/3)*

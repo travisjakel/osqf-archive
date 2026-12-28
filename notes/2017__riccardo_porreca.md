@@ -75,9 +75,9 @@ _2017 · Riccardo Porreca (Mirai Solutions GmbH)_
 - H. Bauke, http://numbercrunch.de/trng
 
 ## See also
-- [`years/2017.md`](../years/2017.md)
-- [`speakers/riccardo_porreca.md`](../speakers/riccardo_porreca.md)
-- [`methods/monte_carlo_simulation.md`](../methods/monte_carlo_simulation.md)
+- [`years/2017.md`](../wiki/years/2017.md)
+- [`speakers/riccardo_porreca.md`](../wiki/speakers/riccardo_porreca.md)
+- [`methods/monte_carlo_simulation.md`](../wiki/methods/monte_carlo_simulation.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*

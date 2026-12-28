@@ -79,8 +79,8 @@ _2017 · Nabil Bouamara (KU Leuven, Vrije Universiteit Brussel & Amsterdam, Rego
 - Capocci and Hübner (2004)
 
 ## See also
-- [`years/2017.md`](../years/2017.md)
-- [`speakers/nabil_bouamara.md`](../speakers/nabil_bouamara.md)
+- [`years/2017.md`](../wiki/years/2017.md)
+- [`speakers/nabil_bouamara.md`](../wiki/speakers/nabil_bouamara.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*

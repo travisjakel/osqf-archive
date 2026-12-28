@@ -78,9 +78,9 @@ _2015 · Guy Yollin_
 *(none extracted)*
 
 ## See also
-- [`years/2015.md`](../years/2015.md)
-- [`speakers/guy_yollin.md`](../speakers/guy_yollin.md)
-- [`topics/factor_models.md`](../topics/factor_models.md)
+- [`years/2015.md`](../wiki/years/2015.md)
+- [`speakers/guy_yollin.md`](../wiki/speakers/guy_yollin.md)
+- [`topics/factor_models.md`](../wiki/topics/factor_models.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=25% (1/4), source=ocr(paddle)*

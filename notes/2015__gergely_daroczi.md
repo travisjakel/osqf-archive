@@ -14,8 +14,8 @@ file_url: "https://rinfinance.s3.amazonaws.com/past.rinfinance.com/agenda/2015/t
 file_local: "./_cache/files/2015/2015__gergely_daroczi.pdf"
 slug: 2015__gergely_daroczi
 status: archived
-tags: [osqf, 2015, gergely_daroczi, network_analysis]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
+tags: [osqf, 2015, gergely_daroczi, network_analysis, graph_theory]
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T23:02:31Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -59,9 +59,10 @@ _2015 · Gergely Daroczi_
 *(none extracted)*
 
 ## See also
-- [`years/2015.md`](../years/2015.md)
-- [`speakers/gergely_daroczi.md`](../speakers/gergely_daroczi.md)
-- [`topics/network_analysis.md`](../topics/network_analysis.md)
+- [`years/2015.md`](../wiki/years/2015.md)
+- [`speakers/gergely_daroczi.md`](../wiki/speakers/gergely_daroczi.md)
+- [`topics/network_analysis.md`](../wiki/topics/network_analysis.md)
+- [`methods/graph_theory.md`](../wiki/methods/graph_theory.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=NA% (0/0), source=ocr(paddle)*

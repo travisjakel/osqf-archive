@@ -19,7 +19,7 @@ verified:
 3 talk(s) discuss this topic.
 
 ## Talks
-- 2014 — Bill Cleveland — [Divide and Recombine for the Analysis of Large Complex Data with R](../notes/2014__bill_cleveland.md)
-- 2014 — Kent Hoxsey — [Exploring Trading System Expectation](../notes/2014__kent_hoxsey.md)
-- 2022 — Matt Dancho — [M6 Financial Forecasting Competition: What we've learned](../notes/2022__matt_dancho.md)
+- 2014 — Bill Cleveland — [Divide and Recombine for the Analysis of Large Complex Data with R](../../notes/2014__bill_cleveland.md)
+- 2014 — Kent Hoxsey — [Exploring Trading System Expectation](../../notes/2014__kent_hoxsey.md)
+- 2022 — Matt Dancho — [M6 Financial Forecasting Competition: What we've learned](../../notes/2022__matt_dancho.md)
 

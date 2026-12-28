@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this method.
 
 ## Talks
-- 2015 — Oleg Bondarenko — [High-Frequency Trading Invariants for Equity Index Futures](../notes/2015__oleg_bondarenko.md)
-- 2024 — Oleg Bondarenko — [FX Futures Invariance](../notes/2024__oleg_bondarenko.md)
+- 2015 — Oleg Bondarenko — [High-Frequency Trading Invariants for Equity Index Futures](../../notes/2015__oleg_bondarenko.md)
+- 2024 — Oleg Bondarenko — [FX Futures Invariance](../../notes/2024__oleg_bondarenko.md)
 

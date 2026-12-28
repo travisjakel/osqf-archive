@@ -14,8 +14,8 @@ file_url: "https://rinfinance.s3.amazonaws.com/past.rinfinance.com/agenda/2015/t
 file_local: "./_cache/files/2015/2015__eric_zivot.pptx"
 slug: 2015__eric_zivot
 status: archived
-tags: [osqf, 2015, eric_zivot]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
+tags: [osqf, 2015, eric_zivot, price_discovery]
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T23:02:31Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -71,8 +71,9 @@ _2015 · Eric Zivot (University of Washington)_
 - Marshal et al. (2013)
 
 ## See also
-- [`years/2015.md`](../years/2015.md)
-- [`speakers/eric_zivot.md`](../speakers/eric_zivot.md)
+- [`years/2015.md`](../wiki/years/2015.md)
+- [`speakers/eric_zivot.md`](../wiki/speakers/eric_zivot.md)
+- [`topics/price_discovery.md`](../wiki/topics/price_discovery.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3), source=ocr(paddle)*

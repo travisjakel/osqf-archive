@@ -82,9 +82,9 @@ _2019 · Majeed Simaan (Stevens Institute of Technology)_
 - Ledoit & Wolf, 2017
 
 ## See also
-- [`years/2019.md`](../years/2019.md)
-- [`speakers/majeed_simaan.md`](../speakers/majeed_simaan.md)
-- [`topics/tactical_asset_allocation.md`](../topics/tactical_asset_allocation.md)
+- [`years/2019.md`](../wiki/years/2019.md)
+- [`speakers/majeed_simaan.md`](../wiki/speakers/majeed_simaan.md)
+- [`topics/tactical_asset_allocation.md`](../wiki/topics/tactical_asset_allocation.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=33% (1/3)*

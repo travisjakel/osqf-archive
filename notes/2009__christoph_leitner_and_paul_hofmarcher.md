@@ -76,8 +76,8 @@ _2009 · Christoph Leitner and Paul Hofmarcher (WU Wien)_
 - Stefanescu et al. (2009)
 
 ## See also
-- [`years/2009.md`](../years/2009.md)
-- [`speakers/christoph_leitner_and_paul_hofmarcher.md`](../speakers/christoph_leitner_and_paul_hofmarcher.md)
+- [`years/2009.md`](../wiki/years/2009.md)
+- [`speakers/christoph_leitner_and_paul_hofmarcher.md`](../wiki/speakers/christoph_leitner_and_paul_hofmarcher.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=0% (0/3)*

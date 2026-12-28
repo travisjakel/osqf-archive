@@ -89,8 +89,8 @@ _2015 · Kris Boudt (Free University of Brussels and Amsterdam)_
 - Robust estimation of intraweek periodicity in volatility and jump detection. Kris Boudt, Christophe Croux, Sébastien Laurent (2011), *Journal of Empirical Finance*. <https://doi.org/10.1016/j.jempfin.2010.11.005> (free copy: <https://doi.org/10.2139/ssrn.1297371>)
 
 ## See also
-- [`years/2015.md`](../years/2015.md)
-- [`speakers/kris_boudt.md`](../speakers/kris_boudt.md)
+- [`years/2015.md`](../wiki/years/2015.md)
+- [`speakers/kris_boudt.md`](../wiki/speakers/kris_boudt.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=75% (3/4), source=ocr(paddle)*

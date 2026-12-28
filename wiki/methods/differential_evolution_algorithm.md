@@ -19,7 +19,7 @@ verified:
 3 talk(s) discuss this method.
 
 ## Talks
-- 2009 — Guy Yollin — [R tools for Portfolio Optimization](../notes/2009__guy_yollin.md)
-- 2014 — John Burkett — [Portfolio Optimization: Utility, Computaton, Equities Applications](../notes/2014__john_burkett.md)
-- 2015 — John Burkett — [Portfolio Optimization: Price Predictability, Utility Functions, Computational Methods, and Applications](../notes/2015__john_burkett.md)
+- 2009 — Guy Yollin — [R tools for Portfolio Optimization](../../notes/2009__guy_yollin.md)
+- 2014 — John Burkett — [Portfolio Optimization: Utility, Computaton, Equities Applications](../../notes/2014__john_burkett.md)
+- 2015 — John Burkett — [Portfolio Optimization: Price Predictability, Utility Functions, Computational Methods, and Applications](../../notes/2015__john_burkett.md)
 

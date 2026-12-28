@@ -1,6 +1,6 @@
 ---
 type: Talk
-title: Markov-Switching GARCH Models in RThe MSGARCH Package
+title: "Markov-Switching GARCH Models in R: The MSGARCH Package"
 description: "Empirical study shows Markov-Switching GARCH (MSGARCH) models outperform single-regime GARCH models in risk forecasting, especially for stocks, using MCMC estimation."
 timestamp: "2026-12-28T00:00:00Z"
 year: 2017
@@ -15,14 +15,14 @@ file_local: "./_cache/files/2017/2017__david_ardia.pdf"
 slug: 2017__david_ardia
 status: archived
 tags: [osqf, 2017, david_ardia, volatility_modeling]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T21:34:42Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
     checked: [links]
 ---
 
-# Markov-Switching GARCH Models in RThe MSGARCH Package
+# Markov-Switching GARCH Models in R: The MSGARCH Package
 
 _2017 · David Ardia_
 
@@ -100,9 +100,9 @@ _2017 · David Ardia_
 - Robust adaptive Metropolis algorithm with coerced acceptance rate. Matti Vihola (2011), *Statistics and Computing*. <https://doi.org/10.1007/s11222-011-9269-5> (free copy: <https://arxiv.org/pdf/1011.4381>)
 
 ## See also
-- [`years/2017.md`](../years/2017.md)
-- [`speakers/david_ardia.md`](../speakers/david_ardia.md)
-- [`topics/volatility_modeling.md`](../topics/volatility_modeling.md)
+- [`years/2017.md`](../wiki/years/2017.md)
+- [`speakers/david_ardia.md`](../wiki/speakers/david_ardia.md)
+- [`topics/volatility_modeling.md`](../wiki/topics/volatility_modeling.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=75% (3/4), source=ocr(paddle)*

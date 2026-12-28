@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2019 — [Hierarchical nonparametric Hawkes processes with applications to finance](../notes/2019__dean_markwick.md)
+- 2019 — [Hierarchical nonparametric Hawkes processes with applications to finance](../../notes/2019__dean_markwick.md)
 

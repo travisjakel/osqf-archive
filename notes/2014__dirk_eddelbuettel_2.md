@@ -75,8 +75,8 @@ _2014 · Dirk Eddelbuettel_
 - hiredis (GitHub repository)
 
 ## See also
-- [`years/2014.md`](../years/2014.md)
-- [`speakers/dirk_eddelbuettel.md`](../speakers/dirk_eddelbuettel.md)
+- [`years/2014.md`](../wiki/years/2014.md)
+- [`speakers/dirk_eddelbuettel.md`](../wiki/speakers/dirk_eddelbuettel.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*

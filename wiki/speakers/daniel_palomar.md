@@ -19,6 +19,6 @@ verified:
 2 talk(s) at OSQF.
 
 ## Talks
-- 2019 — [Risk Parity Portfolios with the package riskParityPortfolio](../notes/2019__daniel_palomar.md)
-- 2023 — [Estimation of Heavy-Tailed Distributions for Portfolio Design](../notes/2023__daniel_palomar.md)
+- 2019 — [Risk Parity Portfolios with the package riskParityPortfolio](../../notes/2019__daniel_palomar.md)
+- 2023 — [Estimation of Heavy-Tailed Distributions for Portfolio Design](../../notes/2023__daniel_palomar.md)
 

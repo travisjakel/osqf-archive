@@ -89,8 +89,8 @@ _2016 · Eran Raviv_
 - Yang, 2004
 
 ## See also
-- [`years/2016.md`](../years/2016.md)
-- [`speakers/eran_raviv.md`](../speakers/eran_raviv.md)
+- [`years/2016.md`](../wiki/years/2016.md)
+- [`speakers/eran_raviv.md`](../wiki/speakers/eran_raviv.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (5/5), source=ocr(paddle)*

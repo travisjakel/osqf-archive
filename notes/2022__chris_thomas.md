@@ -75,9 +75,9 @@ _2022 · Chris Thomas_
 *(none extracted)*
 
 ## See also
-- [`years/2022.md`](../years/2022.md)
-- [`speakers/chris_thomas.md`](../speakers/chris_thomas.md)
-- [`methods/linear_regression.md`](../methods/linear_regression.md)
+- [`years/2022.md`](../wiki/years/2022.md)
+- [`speakers/chris_thomas.md`](../wiki/speakers/chris_thomas.md)
+- [`methods/linear_regression.md`](../wiki/methods/linear_regression.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=25% (1/4), source=ocr(paddle)*

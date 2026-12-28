@@ -19,7 +19,7 @@ verified:
 3 talk(s) discuss this topic.
 
 ## Talks
-- 2011 — Rowe — [A Beautiful Paradigm: Functional Programming in Finance](../notes/2011__rowe.md)
-- 2012 — Teetor — [Fast(er) R Code](../notes/2012__teetor.md)
-- 2024 — Thomas Harte — [A Cunning Plan: The Lambda Calculus, Lisp, Scheme, and R](../notes/2024__thomas_harte.md)
+- 2011 — Rowe — [A Beautiful Paradigm: Functional Programming in Finance](../../notes/2011__rowe.md)
+- 2012 — Teetor — [Fast(er) R Code](../../notes/2012__teetor.md)
+- 2024 — Thomas Harte — [A Cunning Plan: The Lambda Calculus, Lisp, Scheme, and R](../../notes/2024__thomas_harte.md)
 

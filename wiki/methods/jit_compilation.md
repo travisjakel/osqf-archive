@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this method.
 
 ## Talks
-- 2009 — Dirk Eddelbuettel — [High Performance Computing with R](../notes/2009__dirk_eddelbuettel.md)
-- 2025 — Steven Sklar — [The Future of Fast Databases: Lessons from a Decade of QuestDB](../notes/2025__steven_sklar.md)
+- 2009 — Dirk Eddelbuettel — [High Performance Computing with R](../../notes/2009__dirk_eddelbuettel.md)
+- 2025 — Steven Sklar — [The Future of Fast Databases: Lessons from a Decade of QuestDB](../../notes/2025__steven_sklar.md)
 

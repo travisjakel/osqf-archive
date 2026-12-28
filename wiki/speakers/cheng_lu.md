@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2023 — [Non-Myopic Equity Risk Premium](../notes/2023__cheng_lu.md)
+- 2023 — [Non-Myopic Equity Risk Premium](../../notes/2023__cheng_lu.md)
 

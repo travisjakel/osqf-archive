@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2013 — [Understanding moving averages strategies with the help of toy models using R](../notes/2013__christian_silva.md)
+- 2013 — [Understanding moving averages strategies with the help of toy models using R](../../notes/2013__christian_silva.md)
 

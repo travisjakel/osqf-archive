@@ -80,8 +80,8 @@ _2013 · Ryan Sheftel_
 *(none extracted)*
 
 ## See also
-- [`years/2013.md`](../years/2013.md)
-- [`speakers/ryan_sheftel.md`](../speakers/ryan_sheftel.md)
+- [`years/2013.md`](../wiki/years/2013.md)
+- [`speakers/ryan_sheftel.md`](../wiki/speakers/ryan_sheftel.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=33% (1/3), source=ocr(paddle)*

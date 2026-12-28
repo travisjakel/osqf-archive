@@ -79,9 +79,9 @@ _2013 · Maria Belianina (Director, Pre-Sales Engineering Support)_
 *(none extracted)*
 
 ## See also
-- [`years/2013.md`](../years/2013.md)
-- [`speakers/maria_belianina.md`](../speakers/maria_belianina.md)
-- [`topics/time_series_databases.md`](../topics/time_series_databases.md)
+- [`years/2013.md`](../wiki/years/2013.md)
+- [`speakers/maria_belianina.md`](../wiki/speakers/maria_belianina.md)
+- [`topics/time_series_databases.md`](../wiki/topics/time_series_databases.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3)*

@@ -92,9 +92,9 @@ _2019 · Daniel Palomar (Hong Kong University of Science and Technology (HKUST))
 - A Fast Algorithm for Computing High-Dimensional Risk Parity Portfolios. Thhophile Griveau-Billion, Jean-Charles Richard, Thierry Roncalli (2013), *SSRN Electronic Journal*. <https://doi.org/10.2139/ssrn.2325255>
 
 ## See also
-- [`years/2019.md`](../years/2019.md)
-- [`speakers/daniel_palomar.md`](../speakers/daniel_palomar.md)
-- [`methods/euler_s_theorem_risk_decomposition.md`](../methods/euler_s_theorem_risk_decomposition.md)
+- [`years/2019.md`](../wiki/years/2019.md)
+- [`speakers/daniel_palomar.md`](../wiki/speakers/daniel_palomar.md)
+- [`methods/euler_s_theorem_risk_decomposition.md`](../wiki/methods/euler_s_theorem_risk_decomposition.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=50% (2/4)*

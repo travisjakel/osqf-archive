@@ -80,8 +80,8 @@ _2019 · Wadim Djatschenko (European University Viadrina Frankfurt (Oder), Germa
 - The Nitty Gritty of Bond Valuation. Wadim Djatschenko (2018), *SSRN Electronic Journal*. <https://doi.org/10.2139/ssrn.3205167>
 
 ## See also
-- [`years/2019.md`](../years/2019.md)
-- [`speakers/wadim_djatschenko.md`](../speakers/wadim_djatschenko.md)
+- [`years/2019.md`](../wiki/years/2019.md)
+- [`speakers/wadim_djatschenko.md`](../wiki/speakers/wadim_djatschenko.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3), source=ocr(paddle)*

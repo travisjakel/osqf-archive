@@ -19,6 +19,6 @@ verified:
 2 talk(s) at OSQF.
 
 ## Talks
-- 2014 — [Portfolio Optimization: Utility, Computaton, Equities Applications](../notes/2014__john_burkett.md)
-- 2015 — [Portfolio Optimization: Price Predictability, Utility Functions, Computational Methods, and Applications](../notes/2015__john_burkett.md)
+- 2014 — [Portfolio Optimization: Utility, Computaton, Equities Applications](../../notes/2014__john_burkett.md)
+- 2015 — [Portfolio Optimization: Price Predictability, Utility Functions, Computational Methods, and Applications](../../notes/2015__john_burkett.md)
 

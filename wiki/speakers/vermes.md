@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2011 — [Stochastic Volatility Models Massively Parallel in R](../notes/2011__vermes.md)
+- 2011 — [Stochastic Volatility Models Massively Parallel in R](../../notes/2011__vermes.md)
 

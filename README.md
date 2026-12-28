@@ -1,6 +1,6 @@
 # osqf-archive
 
-**Eighteen years of osQF / R-in-finance conference talks (2009–2026), turned into
+**The talks of fifteen osQF / R-in-finance conferences (2009–2025), turned into
 a searchable, chattable archive** — derived notes, embeddings, an entity graph,
 and an MCP server — built end-to-end with local open-weight models on a single
 workstation GPU (one RTX 3090 Ti, zero cloud calls in the pipeline).
@@ -24,7 +24,7 @@ No models, no GPU, no server needed. You need Python 3.10 or newer.
 
 2. Download
    [`notes.duckdb`](https://github.com/travisjakel/osqf-archive/releases/latest/download/notes.duckdb)
-   (about 30 MB) from this repo's **Releases**.
+   (about 35 MB) from this repo's **Releases**.
 3. Check that it answers. In the folder that holds the file:
 
    ```bash
@@ -37,7 +37,7 @@ No models, no GPU, no server needed. You need Python 3.10 or newer.
 
 Then ask things like *"Who are the recurring experts on portfolio optimization
 and what did they present most recently?"* or *"Which talks covered regime
-switching, across all 18 years?"*
+switching, across all fifteen conferences?"*
 
 Or use the **hosted endpoint** at `https://osqf.assetflow.ai` — same tools,
 zero install, semantic search included (the server embeds queries for you).
@@ -48,10 +48,11 @@ It needs the shared bearer token from the conference talk's closing slide.
 | path | contents |
 |---|---|
 | `notes/` | 626 derived talk notes (markdown; headline, key findings with verbatim evidence quotes, methods, source URL) |
-| `wiki/` | rollup pages: years, speakers, 199 topics, 111 methods |
+| `wiki/` | rollup pages: years, speakers, 219 topics, 126 methods |
 | `corrections/` | what people have put right: titles, speakers, papers, slides. The build applies it last |
 | `R/pipeline/` | the 8-stage build pipeline (scrape → text extract → OCR gate → LLM extraction → render → embed → paper harvest → MCP precompute) |
-| `R/query.R`, `R/assoc.R` | the same search from R, plus Personalized-PageRank associative retrieval (setup below) |
+| `osqfarchive/` | an R package: search and query the archive from R, offline, with no model |
+| `R/query.R`, `R/assoc.R` | search by meaning from R, plus Personalized-PageRank associative retrieval (setup below) |
 | `python/pixel/` | PixelRAG layer: page rendering, pixel embedding (late-interaction), VLM reader with crop-on-demand zoom, OCR serving |
 | `osqf_mcp/` | the MCP server (stdio + authenticated HTTP), see its `CLIENT_SETUP.md` |
 | `docs/` | the retrieval **decision matrix** and the paper |
@@ -62,9 +63,21 @@ full-text index so search works with zero models.
 
 ## Search it from R
 
-`R/query.R` searches the same database. Unlike the Python route it needs a
-local embedding server: [Ollama](https://ollama.com) with
-`ollama pull nomic-embed-text`, or see the settings under "Rebuild it yourself".
+```r
+# install.packages("pak")
+pak::pak("travisjakel/osqf-archive/osqfarchive")
+
+library(osqfarchive)
+osqf_download()       # once, about 35 MB
+osqf_search("regime switching", k = 5)
+```
+
+[`osqfarchive/README.md`](osqfarchive/README.md) shows the rest. It matches
+words and needs nothing else.
+
+To search by meaning, use `R/query.R`. That needs a local embedding server:
+[Ollama](https://ollama.com) with `ollama pull nomic-embed-text`, or see the
+settings under "Rebuild it yourself".
 
 1. Clone or download this repo.
 2. Make a folder `embeddings/` in it and put two files from the **Releases**
@@ -86,8 +99,8 @@ local embedding server: [Ollama](https://ollama.com) with
    notes where every key finding must carry a **verbatim evidence quote**
    validated against the source text (69% corpus pass rate).
 4. **Embeddings** (nomic-embed-text, 768-d) into DuckDB with an HNSW index;
-   4,166 chunks: 3,649 from the notes of 462 talks, and one for each of the
-   517 papers their slides cite (title, authors and journal only; the release
+   4,577 chunks: 4,007 from the notes of 507 talks, and one for each of the
+   570 papers their slides cite (title, authors and journal only; the release
    database carries no paper text).
 5. **Pixel layer**: 12,276 page images at 300 dpi, late-interaction
    (ColQwen-style MaxSim) retrieval — for the chart/table questions where all

@@ -93,8 +93,8 @@ _2018 · Matthew Ginley_
 - mBART: Multidimensional Monotone BART. Hugh A. Chipman, Edward I. George, Robert E. McCulloch et al. (2016), *arXiv*. <https://arxiv.org/abs/1612.01619> (free copy: <https://arxiv.org/abs/1612.01619>)
 
 ## See also
-- [`years/2018.md`](../years/2018.md)
-- [`speakers/matthew_ginley.md`](../speakers/matthew_ginley.md)
+- [`years/2018.md`](../wiki/years/2018.md)
+- [`speakers/matthew_ginley.md`](../wiki/speakers/matthew_ginley.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3), source=ocr(paddle)*

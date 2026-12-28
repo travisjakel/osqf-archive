@@ -89,9 +89,9 @@ _2022 · Jerzy Pawlowski (NYU Tandon School of Engineering)_
 - Victor DeMiguel et al. research on regularization
 
 ## See also
-- [`years/2022.md`](../years/2022.md)
-- [`speakers/jerzy_pawlowski.md`](../speakers/jerzy_pawlowski.md)
-- [`topics/portfolio_optimization.md`](../topics/portfolio_optimization.md)
+- [`years/2022.md`](../wiki/years/2022.md)
+- [`speakers/jerzy_pawlowski.md`](../wiki/speakers/jerzy_pawlowski.md)
+- [`topics/portfolio_optimization.md`](../wiki/topics/portfolio_optimization.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=50% (2/4), source=ocr(paddle)*

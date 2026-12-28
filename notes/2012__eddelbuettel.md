@@ -82,8 +82,8 @@ extern "C" SEXP v2(SEXP a, SEXP b) {
 - Software for Data Analysis. John Chambers (2008), *Statistics and Computing*. <https://doi.org/10.1007/978-0-387-75936-4>
 
 ## See also
-- [`years/2012.md`](../years/2012.md)
-- [`speakers/eddelbuettel.md`](../speakers/eddelbuettel.md)
+- [`years/2012.md`](../wiki/years/2012.md)
+- [`speakers/eddelbuettel.md`](../wiki/speakers/eddelbuettel.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*

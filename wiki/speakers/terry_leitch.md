@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2019 — [Alternative Investing with R](../notes/2019__terry_leitch.md)
+- 2019 — [Alternative Investing with R](../../notes/2019__terry_leitch.md)
 

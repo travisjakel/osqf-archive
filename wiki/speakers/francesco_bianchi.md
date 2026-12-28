@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2017 — [Measuring Risk with Continuous Time Generalized Autoregressive Conditional Heteroscedasticity Models](../notes/2017__francesco_bianchi.md)
+- 2017 — [Measuring Risk with Continuous Time Generalized Autoregressive Conditional Heteroscedasticity Models](../../notes/2017__francesco_bianchi.md)
 

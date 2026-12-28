@@ -19,6 +19,6 @@ verified:
 2 talk(s) at OSQF.
 
 ## Talks
-- 2016 — [Calibrating Parsimonious Models Of Equity-Linked Default Intensity](../notes/2016__brian_boonstra.md)
-- 2019 — [Empirical Statistics of Cryptocurrency Returns](../notes/2019__brian_boonstra.md)
+- 2016 — [Calibrating Parsimonious Models Of Equity-Linked Default Intensity](../../notes/2016__brian_boonstra.md)
+- 2019 — [Empirical Statistics of Cryptocurrency Returns](../../notes/2019__brian_boonstra.md)
 

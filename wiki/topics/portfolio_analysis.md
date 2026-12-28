@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this topic.
 
 ## Talks
-- 2011 — Zivot — [Factor Risk and Performance Attribution](../notes/2011__zivot.md)
-- 2017 — Matt Dancho — [New Tools for Performing Financial Analysis Within the 'Tidy' Ecosystem](../notes/2017__matt_dancho.md)
+- 2011 — Zivot — [Factor Risk and Performance Attribution](../../notes/2011__zivot.md)
+- 2017 — Matt Dancho — [New Tools for Performing Financial Analysis Within the 'Tidy' Ecosystem](../../notes/2017__matt_dancho.md)
 

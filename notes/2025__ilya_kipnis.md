@@ -64,8 +64,8 @@ _2025 · Ilya Kipnis_
 - https://cssanalytics.wordpress.com/2020/12/23/how-should-trendfollowers-adjust-to-the-modern-environment-enter-adaptivemomentum/#:~:text=Notice%20that%20the%20adaptive%20moving,like%20vs%20typical%20static%20lookbacks:
 
 ## See also
-- [`years/2025.md`](../years/2025.md)
-- [`speakers/ilya_kipnis.md`](../speakers/ilya_kipnis.md)
+- [`years/2025.md`](../wiki/years/2025.md)
+- [`speakers/ilya_kipnis.md`](../wiki/speakers/ilya_kipnis.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*

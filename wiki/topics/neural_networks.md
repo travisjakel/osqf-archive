@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this topic.
 
 ## Talks
-- 2016 — Qiang Kou — [Deep learning in R using MxNet](../notes/2016__qiang_kou.md)
-- 2023 — Marc Wildi — [A Time Series Approach to Explainability for Neural Nets with Applications to Risk Management](../notes/2023__marc_wildi.md)
+- 2016 — Qiang Kou — [Deep learning in R using MxNet](../../notes/2016__qiang_kou.md)
+- 2023 — Marc Wildi — [A Time Series Approach to Explainability for Neural Nets with Applications to Risk Management](../../notes/2023__marc_wildi.md)
 

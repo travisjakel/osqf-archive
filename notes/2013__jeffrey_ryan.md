@@ -73,10 +73,10 @@ nextExp(n=5) # 2013-10-18
 *(none extracted)*
 
 ## See also
-- [`years/2013.md`](../years/2013.md)
-- [`speakers/jeffrey_ryan.md`](../speakers/jeffrey_ryan.md)
-- [`topics/options_pricing.md`](../topics/options_pricing.md)
-- [`methods/black_scholes_model.md`](../methods/black_scholes_model.md)
+- [`years/2013.md`](../wiki/years/2013.md)
+- [`speakers/jeffrey_ryan.md`](../wiki/speakers/jeffrey_ryan.md)
+- [`topics/options_pricing.md`](../wiki/topics/options_pricing.md)
+- [`methods/black_scholes_model.md`](../wiki/methods/black_scholes_model.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=33% (1/3), source=ocr(paddle)*

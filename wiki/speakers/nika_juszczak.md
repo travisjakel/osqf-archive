@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2023 — [Detecting Fraud in Financial Services Applications Over Time](../notes/2023__nika_juszczak.md)
+- 2023 — [Detecting Fraud in Financial Services Applications Over Time](../../notes/2023__nika_juszczak.md)
 

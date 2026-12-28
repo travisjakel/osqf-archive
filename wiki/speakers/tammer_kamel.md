@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2013 — [Quandl: A new source of financial data for R users](../notes/2013__tammer_kamel.md)
+- 2013 — [Quandl: A new source of financial data for R users](../../notes/2013__tammer_kamel.md)
 

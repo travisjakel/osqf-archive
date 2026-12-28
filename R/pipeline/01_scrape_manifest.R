@@ -299,6 +299,9 @@ if (nrow(m) == 0) {
 # conference page says.
 if (nrow(m)) m <- apply_slide_corrections(m)
 
+# Slides that live at an address without a file ending are web pages; a recording is not slides
+m[!is.na(file_url) & is.na(file_ext) & !grepl("channel9[.]msdn|youtube|youtu[.]be|vimeo", file_url), file_ext := "html"]
+
 # Build local file path & download status fields
 m[, file_local := file.path(FILES_DIR, year, paste0(slug, ".", file_ext))]
 m[, fetched_at := as.character(NA)]
@@ -306,6 +309,9 @@ m[, sha256     := as.character(NA)]
 m[, download_status := "pending"]
 
 # ---- Download files ----------------------------------------------------------
+# An address that worked is kept: the spelling on the page may not (address_variants())
+worked <- if (file.exists(MANIFEST_PATH)) as.data.table(read_fst(MANIFEST_PATH))[download_status == "ok" & !is.na(file_url)] else NULL
+file_of <- function(u) tolower(trimws(basename(utils::URLdecode(sub("[?#].*$", "", u)))))
 cat(sprintf("\nDownloading %d files...\n", nrow(m)))
 n_ok <- 0L; n_skip <- 0L; n_fail <- 0L
 for (i in seq_len(nrow(m))) {
@@ -316,6 +322,8 @@ for (i in seq_len(nrow(m))) {
     set(m, i, "download_status", "ok")
     set(m, i, "sha256",
         digest::digest(file = m$file_local[i], algo = "sha256"))
+    j <- match(m$slug[i], worked$slug)
+    if (!is.na(j) && file_of(worked$file_url[j]) == file_of(m$file_url[i])) set(m, i, "file_url", worked$file_url[j])
     n_skip <- n_skip + 1L
     next
   }
@@ -324,6 +332,7 @@ for (i in seq_len(nrow(m))) {
   set(m, i, "fetched_at", as.character(Sys.time()))
   if (res$ok) {
     set(m, i, "sha256", res$sha256)
+    set(m, i, "file_url", res$url)
     n_ok <- n_ok + 1L
   } else {
     set(m, i, "file_local", NA_character_)

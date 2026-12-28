@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this method.
 
 ## Talks
-- 2009 — Klaus Rheinberger — [VEC and GVAR Models using R](../notes/2009__klaus_rheinberger.md)
-- 2012 — Wylie — [Insanely Cool Stuff from OpenGamma+R](../notes/2012__wylie.md)
+- 2009 — Klaus Rheinberger — [VEC and GVAR Models using R](../../notes/2009__klaus_rheinberger.md)
+- 2012 — Wylie — [Insanely Cool Stuff from OpenGamma+R](../../notes/2012__wylie.md)
 

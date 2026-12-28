@@ -74,9 +74,9 @@ _2024 · Thomas Harte (University of Illinois at Chicago)_
 - Sussman and Steele, 1975
 
 ## See also
-- [`years/2024.md`](../years/2024.md)
-- [`speakers/thomas_harte.md`](../speakers/thomas_harte.md)
-- [`topics/functional_programming.md`](../topics/functional_programming.md)
+- [`years/2024.md`](../wiki/years/2024.md)
+- [`speakers/thomas_harte.md`](../wiki/speakers/thomas_harte.md)
+- [`topics/functional_programming.md`](../wiki/topics/functional_programming.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=33% (1/3), source=ocr(paddle)*

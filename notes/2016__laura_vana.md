@@ -73,9 +73,9 @@ _2016 · Laura Vana (WU Vienna University of Economics and Business)_
 - Kurt Hornik, David Meyer, Florian Schwendinger, and Stefan Theussl. ROI: R Optimization Infrastructure, 2016.
 
 ## See also
-- [`years/2016.md`](../years/2016.md)
-- [`speakers/laura_vana.md`](../speakers/laura_vana.md)
-- [`topics/portfolio_optimization.md`](../topics/portfolio_optimization.md)
+- [`years/2016.md`](../wiki/years/2016.md)
+- [`speakers/laura_vana.md`](../wiki/speakers/laura_vana.md)
+- [`topics/portfolio_optimization.md`](../wiki/topics/portfolio_optimization.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=75% (3/4), source=ocr(paddle)*

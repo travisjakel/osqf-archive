@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2022 — [sentopics: An R package for joint sentiment and topic analysis of textual data](../notes/2022__oliver_delmarcelle.md)
+- 2022 — [sentopics: An R package for joint sentiment and topic analysis of textual data](../../notes/2022__oliver_delmarcelle.md)
 

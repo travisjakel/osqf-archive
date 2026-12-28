@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2018 — [Fixed Income Analytics at Scale: Using R and Bond Lab to Improve the UST Securities Market](../notes/2018__glenn_schultz.md)
+- 2018 — [Fixed Income Analytics at Scale: Using R and Bond Lab to Improve the UST Securities Market](../../notes/2018__glenn_schultz.md)
 

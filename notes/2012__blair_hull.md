@@ -83,9 +83,9 @@ _2012 · Blair Hull_
 - Ananth Madhavan, January 13, 2012
 
 ## See also
-- [`years/2012.md`](../years/2012.md)
-- [`speakers/blair_hull.md`](../speakers/blair_hull.md)
-- [`topics/high_frequency_trading_hft.md`](../topics/high_frequency_trading_hft.md)
+- [`years/2012.md`](../wiki/years/2012.md)
+- [`speakers/blair_hull.md`](../wiki/speakers/blair_hull.md)
+- [`topics/high_frequency_trading_hft.md`](../wiki/topics/high_frequency_trading_hft.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*

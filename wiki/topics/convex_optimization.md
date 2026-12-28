@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this topic.
 
 ## Talks
-- 2014 — Bernhard Pfaff — [The R package cccp: Solving Cone Constrained Convex Programs](../notes/2014__bernhard_pfaff.md)
-- 2017 — Michael Weylandt — [Convex Optimization for High-Dimensional Portfolio Construction](../notes/2017__michael_weylandt.md)
+- 2014 — Bernhard Pfaff — [The R package cccp: Solving Cone Constrained Convex Programs](../../notes/2014__bernhard_pfaff.md)
+- 2017 — Michael Weylandt — [Convex Optimization for High-Dimensional Portfolio Construction](../../notes/2017__michael_weylandt.md)
 

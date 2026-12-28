@@ -68,8 +68,8 @@ _2023 · Andy Tang (William Blair/EDHEC)_
 *(none extracted)*
 
 ## See also
-- [`years/2023.md`](../years/2023.md)
-- [`speakers/andy_tang.md`](../speakers/andy_tang.md)
+- [`years/2023.md`](../wiki/years/2023.md)
+- [`speakers/andy_tang.md`](../wiki/speakers/andy_tang.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*

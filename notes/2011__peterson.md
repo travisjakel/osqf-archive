@@ -86,8 +86,8 @@ _2011 · Peterson_
 - A Quantitative Approach to Tactical Asset Allocation. Mebane T. Faber (2007), *The Journal of Wealth Management*. <https://doi.org/10.3905/jwm.2007.674809>
 
 ## See also
-- [`years/2011.md`](../years/2011.md)
-- [`speakers/peterson.md`](../speakers/peterson.md)
+- [`years/2011.md`](../wiki/years/2011.md)
+- [`speakers/peterson.md`](../wiki/speakers/peterson.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (4/4), source=ocr(paddle)*

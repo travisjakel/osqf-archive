@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2016 — [The causal impact of algorithmic trading on market quality](../notes/2016__nidhi_aggarwal.md)
+- 2016 — [The causal impact of algorithmic trading on market quality](../../notes/2016__nidhi_aggarwal.md)
 

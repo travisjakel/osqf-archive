@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2023 — [Python Package, IMFDataPy](../notes/2023__sou_cheng_choi.md)
+- 2023 — [Python Package, IMFDataPy](../../notes/2023__sou_cheng_choi.md)
 

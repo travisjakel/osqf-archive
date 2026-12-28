@@ -87,8 +87,8 @@ _2012 · Paul Gilbert (No Fixed Affiliation)_
 *(none extracted)*
 
 ## See also
-- [`years/2012.md`](../years/2012.md)
-- [`speakers/paul_gilbert.md`](../speakers/paul_gilbert.md)
+- [`years/2012.md`](../wiki/years/2012.md)
+- [`speakers/paul_gilbert.md`](../wiki/speakers/paul_gilbert.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (4/4), source=ocr(paddle)*

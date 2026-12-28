@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2015 — [Financial network analysis using SWIFT and R](../notes/2015__kresimir_kalafatic.md)
+- 2015 — [Financial network analysis using SWIFT and R](../../notes/2015__kresimir_kalafatic.md)
 

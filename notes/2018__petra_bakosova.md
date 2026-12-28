@@ -77,8 +77,8 @@ _2018 · Petra Bakosova_
 - Forecasting Stock Returns in Good and Bad Times: The Role of Market States. Dashan Huang, Fuwei Jiang, Jun Tu et al. (2012). <https://doi.org/10.2139/ssrn.2188989> (free copy: <https://ink.library.smu.edu.sg/context/lkcsb_research/article/6155/viewcontent/SSRN_id2188989.pdf>)
 
 ## See also
-- [`years/2018.md`](../years/2018.md)
-- [`speakers/petra_bakosova.md`](../speakers/petra_bakosova.md)
+- [`years/2018.md`](../wiki/years/2018.md)
+- [`speakers/petra_bakosova.md`](../wiki/speakers/petra_bakosova.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=33% (1/3), source=ocr(paddle)*

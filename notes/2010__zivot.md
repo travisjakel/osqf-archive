@@ -88,8 +88,8 @@ _2010 · Zivot (University of Washington)_
 - Estimating nonlinear time-series models using simulated vector autoregressions. A. A. Smith (1993), *Journal of Applied Econometrics*. <https://doi.org/10.1002/jae.3950080506>
 
 ## See also
-- [`years/2010.md`](../years/2010.md)
-- [`speakers/zivot.md`](../speakers/zivot.md)
+- [`years/2010.md`](../wiki/years/2010.md)
+- [`speakers/zivot.md`](../wiki/speakers/zivot.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3), source=ocr(paddle)*

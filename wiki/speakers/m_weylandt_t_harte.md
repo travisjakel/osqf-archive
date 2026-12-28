@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2017 — [Advanced Bayesian Time Series Analysis using Stan](../notes/2017__m_weylandt_t_harte.md)
+- 2017 — [Advanced Bayesian Time Series Analysis using Stan](../../notes/2017__m_weylandt_t_harte.md)
 

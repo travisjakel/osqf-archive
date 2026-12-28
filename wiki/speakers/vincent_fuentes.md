@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2019 — [Large scale portfolio optimization: which sigma works?](../notes/2019__vincent_fuentes.md)
+- 2019 — [Large scale portfolio optimization: which sigma works?](../../notes/2019__vincent_fuentes.md)
 

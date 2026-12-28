@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2012 — [Using Historical Market Data in R - Quality Models are Built from Quality Data](../notes/2012__myers.md)
+- 2012 — [Using Historical Market Data in R - Quality Models are Built from Quality Data](../../notes/2012__myers.md)
 

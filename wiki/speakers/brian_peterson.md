@@ -19,7 +19,7 @@ verified:
 3 talk(s) at OSQF.
 
 ## Talks
-- 2013 — [Implementing Meucci's Work in R](../notes/2013__brian_peterson.md)
-- 2018 — [Quantitative Strategy Evaluation with quantstrat/blotter](../notes/2018__brian_peterson.md)
-- 2023 — [Design and Analysis of (Backtest) Experiments](../notes/2023__brian_peterson.md)
+- 2013 — [Implementing Meucci's Work in R](../../notes/2013__brian_peterson.md)
+- 2018 — [Quantitative Strategy Evaluation with quantstrat/blotter](../../notes/2018__brian_peterson.md)
+- 2023 — [Design and Analysis of (Backtest) Experiments](../../notes/2023__brian_peterson.md)
 

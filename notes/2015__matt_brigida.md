@@ -93,9 +93,9 @@ _2015 · Matt Brigida (Clarion University of Pennsylvania)_
 - Dynamic linear models with Markov-switching. Chang-Jin Kim (1994), *Journal of Econometrics*. <https://doi.org/10.1016/0304-4076(94)90036-1>
 
 ## See also
-- [`years/2015.md`](../years/2015.md)
-- [`speakers/matt_brigida.md`](../speakers/matt_brigida.md)
-- [`topics/energy_markets.md`](../topics/energy_markets.md)
+- [`years/2015.md`](../wiki/years/2015.md)
+- [`speakers/matt_brigida.md`](../wiki/speakers/matt_brigida.md)
+- [`topics/energy_markets.md`](../wiki/topics/energy_markets.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=0% (0/3), source=ocr(paddle)*

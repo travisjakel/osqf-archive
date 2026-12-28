@@ -76,8 +76,8 @@ _2019 · Renato Staub (William Blair & Company, LLC)_
 - Multilayer Modeling of a Market Covariance Matrix. Renato Staub (2006), *The Journal of Portfolio Management*. <https://doi.org/10.3905/jpm.2006.628404>
 
 ## See also
-- [`years/2019.md`](../years/2019.md)
-- [`speakers/renato_staub.md`](../speakers/renato_staub.md)
+- [`years/2019.md`](../wiki/years/2019.md)
+- [`speakers/renato_staub.md`](../wiki/speakers/renato_staub.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=33% (1/3), source=ocr(paddle)*

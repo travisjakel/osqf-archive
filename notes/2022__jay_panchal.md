@@ -94,9 +94,9 @@ _2022 · Jay Panchal_
 - Quantum Computation and Quantum Information. Michael A. Nielsen, Isaac L. Chuang (2012). <https://doi.org/10.1017/cbo9780511976667>
 
 ## See also
-- [`years/2022.md`](../years/2022.md)
-- [`speakers/jay_panchal.md`](../speakers/jay_panchal.md)
-- [`methods/variational_quantum_eigensolver_vqe.md`](../methods/variational_quantum_eigensolver_vqe.md)
+- [`years/2022.md`](../wiki/years/2022.md)
+- [`speakers/jay_panchal.md`](../wiki/speakers/jay_panchal.md)
+- [`methods/variational_quantum_eigensolver_vqe.md`](../wiki/methods/variational_quantum_eigensolver_vqe.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=75% (3/4), source=ocr(paddle)*

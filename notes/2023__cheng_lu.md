@@ -79,8 +79,8 @@ _2023 · Cheng Lu (Stevens Institute of Technology)_
 - Ardia and Boudt (2015)
 
 ## See also
-- [`years/2023.md`](../years/2023.md)
-- [`speakers/cheng_lu.md`](../speakers/cheng_lu.md)
+- [`years/2023.md`](../wiki/years/2023.md)
+- [`speakers/cheng_lu.md`](../wiki/speakers/cheng_lu.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*

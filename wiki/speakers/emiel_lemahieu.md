@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2022 — [Portfolio drawdown optimization with generative machine learning: opportunities and pitfalls](../notes/2022__emiel_lemahieu.md)
+- 2022 — [Portfolio drawdown optimization with generative machine learning: opportunities and pitfalls](../../notes/2022__emiel_lemahieu.md)
 

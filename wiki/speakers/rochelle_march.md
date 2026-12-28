@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2019 — [Quantifying Company Impact on the UN Sustainable Development Goals](../notes/2019__rochelle_march.md)
+- 2019 — [Quantifying Company Impact on the UN Sustainable Development Goals](../../notes/2019__rochelle_march.md)
 

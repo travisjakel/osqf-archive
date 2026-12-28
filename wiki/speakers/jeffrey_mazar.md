@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2017 — [The obmodeling Package](../notes/2017__jeffrey_mazar.md)
+- 2017 — [The obmodeling Package](../../notes/2017__jeffrey_mazar.md)
 

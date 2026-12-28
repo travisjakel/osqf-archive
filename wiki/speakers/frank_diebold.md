@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2016 — [Estimating Global Bank Network Connectedness](../notes/2016__frank_diebold.md)
+- 2016 — [Estimating Global Bank Network Connectedness](../../notes/2016__frank_diebold.md)
 

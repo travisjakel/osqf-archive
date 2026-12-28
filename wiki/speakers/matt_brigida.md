@@ -19,6 +19,6 @@ verified:
 2 talk(s) at OSQF.
 
 ## Talks
-- 2015 — [Markov Regime-Switching (and some State Space) Models in Energy Markets](../notes/2015__matt_brigida.md)
-- 2016 — [Community Finance Teaching Resources with R/Shiny](../notes/2016__matt_brigida.md)
+- 2015 — [Markov Regime-Switching (and some State Space) Models in Energy Markets](../../notes/2015__matt_brigida.md)
+- 2016 — [Community Finance Teaching Resources with R/Shiny](../../notes/2016__matt_brigida.md)
 

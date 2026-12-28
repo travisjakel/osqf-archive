@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this method.
 
 ## Talks
-- 2018 — Majeed Simaan — [Rational Explanation for Rule-of-Thumb Practices in Asset Allocation](../notes/2018__majeed_simaan.md)
-- 2023 — Ryan Brown — [Risk Management Challenges in Sustainability Themed Portfolios](../notes/2023__ryan_brown.md)
+- 2018 — Majeed Simaan — [Rational Explanation for Rule-of-Thumb Practices in Asset Allocation](../../notes/2018__majeed_simaan.md)
+- 2023 — Ryan Brown — [Risk Management Challenges in Sustainability Themed Portfolios](../../notes/2023__ryan_brown.md)
 

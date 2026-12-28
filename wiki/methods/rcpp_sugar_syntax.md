@@ -19,7 +19,7 @@ verified:
 3 talk(s) discuss this method.
 
 ## Talks
-- 2012 — Eddelbuettel — [Rcpp and RInside for R and C++ Integration](../notes/2012__eddelbuettel.md)
-- 2014 — Dirk Eddelbuettel — [An Example-Driven Hands-on Introduction to Rcpp](../notes/2014__dirk_eddelbuettel.md)
-- 2016 — Dirk Eddelbuettel — [Introduction to Rcpp and RcppArmadillo](../notes/2016__dirk_eddelbuettel.md)
+- 2012 — Eddelbuettel — [Rcpp and RInside for R and C++ Integration](../../notes/2012__eddelbuettel.md)
+- 2014 — Dirk Eddelbuettel — [An Example-Driven Hands-on Introduction to Rcpp](../../notes/2014__dirk_eddelbuettel.md)
+- 2016 — Dirk Eddelbuettel — [Introduction to Rcpp and RcppArmadillo](../../notes/2016__dirk_eddelbuettel.md)
 

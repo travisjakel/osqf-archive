@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2019 — [State Space Modeling for Mixed Frequency Time Series Applications](../notes/2019__r_andrew_butters.md)
+- 2019 — [State Space Modeling for Mixed Frequency Time Series Applications](../../notes/2019__r_andrew_butters.md)
 

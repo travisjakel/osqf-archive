@@ -65,8 +65,8 @@ _2016 · Kyle Balkissoon_
 *(none extracted)*
 
 ## See also
-- [`years/2016.md`](../years/2016.md)
-- [`speakers/kyle_balkissoon.md`](../speakers/kyle_balkissoon.md)
+- [`years/2016.md`](../wiki/years/2016.md)
+- [`speakers/kyle_balkissoon.md`](../wiki/speakers/kyle_balkissoon.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*

@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2012 — [All Words Are Not Made Equal](../notes/2012__sinha.md)
+- 2012 — [All Words Are Not Made Equal](../../notes/2012__sinha.md)
 

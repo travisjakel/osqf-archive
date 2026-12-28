@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2023 — [Why is R Beating Python at Microprediction?](../notes/2023__peter_cotton.md)
+- 2023 — [Why is R Beating Python at Microprediction?](../../notes/2023__peter_cotton.md)
 

@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this method.
 
 ## Talks
-- 2016 — Qiang Kou — [Deep learning in R using MxNet](../notes/2016__qiang_kou.md)
-- 2025 — Helena Ristov — [AI Pattern Recognition and Deep Learning for Trading](../notes/2025__helena_ristov.md)
+- 2016 — Qiang Kou — [Deep learning in R using MxNet](../../notes/2016__qiang_kou.md)
+- 2025 — Helena Ristov — [AI Pattern Recognition and Deep Learning for Trading](../../notes/2025__helena_ristov.md)
 

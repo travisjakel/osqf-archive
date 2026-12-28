@@ -79,8 +79,8 @@ _2019 · Mido Shammaa (Charles Schwab & Co.)_
 - The fundamental law of active management: Redux. Zhuanxin Ding, R. Douglas Martin (2017), *Journal of Empirical Finance*. <https://doi.org/10.1016/j.jempfin.2017.05.005> (free copy: <https://www.sciencedirect.com/science/article/pii/S0927539817300543/pdf>)
 
 ## See also
-- [`years/2019.md`](../years/2019.md)
-- [`speakers/mido_shammaa.md`](../speakers/mido_shammaa.md)
+- [`years/2019.md`](../wiki/years/2019.md)
+- [`speakers/mido_shammaa.md`](../wiki/speakers/mido_shammaa.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=50% (2/4), source=ocr(paddle)*

@@ -57,8 +57,8 @@ _2024 · Michael Kane_
 *(none extracted)*
 
 ## See also
-- [`years/2024.md`](../years/2024.md)
-- [`speakers/michael_kane.md`](../speakers/michael_kane.md)
+- [`years/2024.md`](../wiki/years/2024.md)
+- [`speakers/michael_kane.md`](../wiki/speakers/michael_kane.md)
 
 ---
 *Extraction: model=stub, evidence_quote pass rate=NA% (0/0)*

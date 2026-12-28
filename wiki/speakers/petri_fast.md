@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2025 — [Build a Better Elastic Net Forecast With Custom Penalties](../notes/2025__petri_fast.md)
+- 2025 — [Build a Better Elastic Net Forecast With Custom Penalties](../../notes/2025__petri_fast.md)
 

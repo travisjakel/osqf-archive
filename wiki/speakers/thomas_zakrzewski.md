@@ -19,6 +19,6 @@ verified:
 2 talk(s) at OSQF.
 
 ## Talks
-- 2017 — [Using R for Regulatory Stress Testing Modeling](../notes/2017__thomas_zakrzewski.md)
-- 2018 — [Q-Gaussian Probability of Defaults Model](../notes/2018__thomas_zakrzewski.md)
+- 2017 — [Using R for Regulatory Stress Testing Modeling](../../notes/2017__thomas_zakrzewski.md)
+- 2018 — [Q-Gaussian Probability of Defaults Model](../../notes/2018__thomas_zakrzewski.md)
 

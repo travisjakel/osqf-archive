@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this topic.
 
 ## Talks
-- 2022 — Steven Pav — [Performance Estimation with the Sharpe Ratio](../notes/2022__steven_pav.md)
-- 2023 — Paul Laux — [Machine Learning for Multi-Market Factor Timing](../notes/2023__paul_laux.md)
+- 2022 — Steven Pav — [Performance Estimation with the Sharpe Ratio](../../notes/2022__steven_pav.md)
+- 2023 — Paul Laux — [Machine Learning for Multi-Market Factor Timing](../../notes/2023__paul_laux.md)
 

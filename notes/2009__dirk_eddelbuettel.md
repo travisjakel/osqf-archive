@@ -85,8 +85,8 @@ _2009 · Dirk Eddelbuettel_
 - Simon Urbanek's benchmarks page (http://r.research.att.com/benchmarks/)
 
 ## See also
-- [`years/2009.md`](../years/2009.md)
-- [`speakers/dirk_eddelbuettel.md`](../speakers/dirk_eddelbuettel.md)
+- [`years/2009.md`](../wiki/years/2009.md)
+- [`speakers/dirk_eddelbuettel.md`](../wiki/speakers/dirk_eddelbuettel.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=0% (0/3)*

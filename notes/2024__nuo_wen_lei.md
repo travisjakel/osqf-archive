@@ -65,8 +65,8 @@ _2024 · Nuo Wen Lei_
 *(none extracted)*
 
 ## See also
-- [`years/2024.md`](../years/2024.md)
-- [`speakers/nuo_wen_lei.md`](../speakers/nuo_wen_lei.md)
+- [`years/2024.md`](../wiki/years/2024.md)
+- [`speakers/nuo_wen_lei.md`](../wiki/speakers/nuo_wen_lei.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (2/2), source=ocr(paddle)*

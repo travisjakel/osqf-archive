@@ -82,8 +82,8 @@ _2016 · Mark Bennett (University of Iowa, Department of Statistics and Actuaria
 - Financial Analytics with R. Mark J. Bennett, Dirk L. Hugen (2016). <https://doi.org/10.1017/cbo9781316584460>
 
 ## See also
-- [`years/2016.md`](../years/2016.md)
-- [`speakers/mark_bennett.md`](../speakers/mark_bennett.md)
+- [`years/2016.md`](../wiki/years/2016.md)
+- [`speakers/mark_bennett.md`](../wiki/speakers/mark_bennett.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=0% (0/3), source=ocr(paddle)*

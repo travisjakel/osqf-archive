@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2019 — [R-view on Prepayment and Interest rate risk in MBS](../notes/2019__smitha_shivakumar.md)
+- 2019 — [R-view on Prepayment and Interest rate risk in MBS](../../notes/2019__smitha_shivakumar.md)
 

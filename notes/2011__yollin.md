@@ -83,9 +83,9 @@ _2011 · Yollin (Principal Consultant, r-programming.org; Visiting Lecturer, Uni
 - Modeling Financial Time Series with S-PLUS®. Eric Zivot, Jiahui Wang (2006). <https://doi.org/10.1007/978-0-387-32348-0>
 
 ## See also
-- [`years/2011.md`](../years/2011.md)
-- [`speakers/yollin.md`](../speakers/yollin.md)
-- [`methods/mean_variance_portfolio_optimization.md`](../methods/mean_variance_portfolio_optimization.md)
+- [`years/2011.md`](../wiki/years/2011.md)
+- [`speakers/yollin.md`](../wiki/speakers/yollin.md)
+- [`methods/mean_variance_portfolio_optimization.md`](../wiki/methods/mean_variance_portfolio_optimization.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=33% (1/3), source=ocr(paddle)*

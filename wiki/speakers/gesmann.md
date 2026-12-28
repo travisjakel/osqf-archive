@@ -19,6 +19,6 @@ verified:
 2 talk(s) at OSQF.
 
 ## Talks
-- 2012 — [An Interactive Overview of Lloyd's Using R and the googleVis Package](../notes/2012__gesmann_2.md)
-- 2012 — [Modelling Insurance Claim Reserves with R and the ChainLadder Package](../notes/2012__gesmann.md)
+- 2012 — [An Interactive Overview of Lloyd's Using R and the googleVis Package](../../notes/2012__gesmann_2.md)
+- 2012 — [Modelling Insurance Claim Reserves with R and the ChainLadder Package](../../notes/2012__gesmann.md)
 

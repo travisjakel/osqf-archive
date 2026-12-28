@@ -71,8 +71,8 @@ _2013 · Dirk Eddelbuettel_
 - Rcpp book
 
 ## See also
-- [`years/2013.md`](../years/2013.md)
-- [`speakers/dirk_eddelbuettel.md`](../speakers/dirk_eddelbuettel.md)
+- [`years/2013.md`](../wiki/years/2013.md)
+- [`speakers/dirk_eddelbuettel.md`](../wiki/speakers/dirk_eddelbuettel.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=50% (1/2), source=ocr(paddle)*

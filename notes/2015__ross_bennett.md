@@ -92,9 +92,9 @@ _2015 · Ross Bennett_
 - Portfolios from Sorts. Neil A. Chriss, Robert Almgren (2005). <https://doi.org/10.2139/ssrn.720041>
 
 ## See also
-- [`years/2015.md`](../years/2015.md)
-- [`speakers/ross_bennett.md`](../speakers/ross_bennett.md)
-- [`topics/portfolio_optimization.md`](../topics/portfolio_optimization.md)
+- [`years/2015.md`](../wiki/years/2015.md)
+- [`speakers/ross_bennett.md`](../wiki/speakers/ross_bennett.md)
+- [`topics/portfolio_optimization.md`](../wiki/topics/portfolio_optimization.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3)*

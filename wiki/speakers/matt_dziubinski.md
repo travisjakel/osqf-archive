@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2016 — [Getting the most out of Rcpp: High-Performance C++ in Practice](../notes/2016__matt_dziubinski.md)
+- 2016 — [Getting the most out of Rcpp: High-Performance C++ in Practice](../../notes/2016__matt_dziubinski.md)
 

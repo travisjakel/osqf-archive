@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2012 — [Trader's DFA — A Practitioner's Introduction to the Direct Filter Approach](../notes/2012__hoxsey_and_wildi.md)
+- 2012 — [Trader's DFA — A Practitioner's Introduction to the Direct Filter Approach](../../notes/2012__hoxsey_and_wildi.md)
 

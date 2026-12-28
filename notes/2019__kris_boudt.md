@@ -96,8 +96,8 @@ _2019 · Kris Boudt (Ghent University and VU Brussel/Amsterdam)_
 - Multivariate GARCH models for large-scale applications: A survey. Kris Boudt, Alexios Galanos, Scott Payseur et al. (2019), *Handbook of Statistics*. <https://doi.org/10.1016/bs.host.2019.01.001>
 
 ## See also
-- [`years/2019.md`](../years/2019.md)
-- [`speakers/kris_boudt.md`](../speakers/kris_boudt.md)
+- [`years/2019.md`](../wiki/years/2019.md)
+- [`speakers/kris_boudt.md`](../wiki/speakers/kris_boudt.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=75% (3/4), source=ocr(paddle)*

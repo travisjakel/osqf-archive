@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2010 — [Mean-variance Portfolio Optimization: Do Historical Correlations Help or Hinder Risk Control in a Crisis](../notes/2010__plate.md)
+- 2010 — [Mean-variance Portfolio Optimization: Do Historical Correlations Help or Hinder Risk Control in a Crisis](../../notes/2010__plate.md)
 

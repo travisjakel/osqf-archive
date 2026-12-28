@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2012 — [Evaluating Strategic Portfolios of Hedge Funds](../notes/2012__carl_and_peterson.md)
+- 2012 — [Evaluating Strategic Portfolios of Hedge Funds](../../notes/2012__carl_and_peterson.md)
 

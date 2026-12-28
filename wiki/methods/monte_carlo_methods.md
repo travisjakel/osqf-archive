@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this method.
 
 ## Talks
-- 2015 — Marius Hofert — [Parallel and other simulations in R made easy: An end-to-end study](../notes/2015__marius_hofert.md)
-- 2023 — Jay Panchal — [TBA: Quantum Computing Update](../notes/2023__jay_panchal.md)
+- 2015 — Marius Hofert — [Parallel and other simulations in R made easy: An end-to-end study](../../notes/2015__marius_hofert.md)
+- 2023 — Jay Panchal — [TBA: Quantum Computing Update](../../notes/2023__jay_panchal.md)
 

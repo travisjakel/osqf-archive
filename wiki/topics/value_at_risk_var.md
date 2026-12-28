@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this topic.
 
 ## Talks
-- 2010 — Koning — [Thick Tails, Thin Tails, or Dependence](../notes/2010__koning.md)
-- 2016 — Matthew Dixon — [Seasonally-Adjusted Value-at-Risk](../notes/2016__matthew_dixon.md)
+- 2010 — Koning — [Thick Tails, Thin Tails, or Dependence](../../notes/2010__koning.md)
+- 2016 — Matthew Dixon — [Seasonally-Adjusted Value-at-Risk](../../notes/2016__matthew_dixon.md)
 

@@ -80,8 +80,8 @@ _2014 · Michael Kapler (Systematic Investor Blog)_
 - Honey, I Shrunk the Sample Covariance Matrix. Olivier Ledoit, Michael Wolf (2003). <https://doi.org/10.2139/ssrn.433840> (free copy: <https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=433840>)
 
 ## See also
-- [`years/2014.md`](../years/2014.md)
-- [`speakers/michael_kapler.md`](../speakers/michael_kapler.md)
+- [`years/2014.md`](../wiki/years/2014.md)
+- [`speakers/michael_kapler.md`](../wiki/speakers/michael_kapler.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*

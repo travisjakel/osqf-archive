@@ -81,8 +81,8 @@ _2022 · Kyle Balkissoon (Stance Capital)_
 *(none extracted)*
 
 ## See also
-- [`years/2022.md`](../years/2022.md)
-- [`speakers/kyle_balkissoon.md`](../speakers/kyle_balkissoon.md)
+- [`years/2022.md`](../wiki/years/2022.md)
+- [`speakers/kyle_balkissoon.md`](../wiki/speakers/kyle_balkissoon.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=50% (2/4), source=ocr(paddle)*

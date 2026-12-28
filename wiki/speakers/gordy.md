@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2012 — [Network Analysis in R of Derivatives Trade Repository Data](../notes/2012__gordy.md)
+- 2012 — [Network Analysis in R of Derivatives Trade Repository Data](../../notes/2012__gordy.md)
 

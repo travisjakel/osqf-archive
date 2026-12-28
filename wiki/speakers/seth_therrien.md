@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2022 — [Code Architecture of a Mid-Term Trading Strategy](../notes/2022__seth_therrien.md)
+- 2022 — [Code Architecture of a Mid-Term Trading Strategy](../../notes/2022__seth_therrien.md)
 

@@ -105,9 +105,9 @@ _2019 · M. Weylandt, L. Damiano (Iowa State University (Luis Damiano), Rice Uni
 - Validating Bayesian Inference Algorithms with Simulation-Based Calibration. Sean Talts, Michael Betancourt, Daniel Simpson et al. (2018), *arXiv*. <https://arxiv.org/abs/1804.06788> (free copy: <https://arxiv.org/abs/1804.06788>)
 
 ## See also
-- [`years/2019.md`](../years/2019.md)
-- [`speakers/m_weylandt_and_l_damiano.md`](../speakers/m_weylandt_and_l_damiano.md)
-- [`topics/bayesian_inference.md`](../topics/bayesian_inference.md)
+- [`years/2019.md`](../wiki/years/2019.md)
+- [`speakers/m_weylandt_and_l_damiano.md`](../wiki/speakers/m_weylandt_and_l_damiano.md)
+- [`topics/bayesian_inference.md`](../wiki/topics/bayesian_inference.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=25% (1/4), source=ocr(paddle)*

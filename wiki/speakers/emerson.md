@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2012 — [Towards Terrabytes of TAQ](../notes/2012__emerson.md)
+- 2012 — [Towards Terrabytes of TAQ](../../notes/2012__emerson.md)
 

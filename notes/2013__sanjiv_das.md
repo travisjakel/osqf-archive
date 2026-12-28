@@ -82,8 +82,8 @@ _2013 · Sanjiv Das (Santa Clara University)_
 - Journal of Financial and Quantitative Analysis (2012)
 
 ## See also
-- [`years/2013.md`](../years/2013.md)
-- [`speakers/sanjiv_das.md`](../speakers/sanjiv_das.md)
+- [`years/2013.md`](../wiki/years/2013.md)
+- [`speakers/sanjiv_das.md`](../wiki/speakers/sanjiv_das.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3), source=ocr(paddle)*

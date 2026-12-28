@@ -19,6 +19,6 @@ verified:
 2 talk(s) at OSQF.
 
 ## Talks
-- 2011 — [Beyond Vignettes: Dexy for Documenting R and More](../notes/2011__nelson.md)
-- 2012 — [Financial Reporting and Documentation using R and Dexy](../notes/2012__nelson.md)
+- 2011 — [Beyond Vignettes: Dexy for Documenting R and More](../../notes/2011__nelson.md)
+- 2012 — [Financial Reporting and Documentation using R and Dexy](../../notes/2012__nelson.md)
 

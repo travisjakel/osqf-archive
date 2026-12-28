@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this method.
 
 ## Talks
-- 2018 — Phillip Guerra — [A Practitioner's Defense of the Use of Auto-Trading Algorithms](../notes/2018__phillip_guerra.md)
-- 2025 — Helena Ristov — [AI Pattern Recognition and Deep Learning for Trading](../notes/2025__helena_ristov.md)
+- 2018 — Phillip Guerra — [A Practitioner's Defense of the Use of Auto-Trading Algorithms](../../notes/2018__phillip_guerra.md)
+- 2025 — Helena Ristov — [AI Pattern Recognition and Deep Learning for Trading](../../notes/2025__helena_ristov.md)
 

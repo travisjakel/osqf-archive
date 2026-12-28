@@ -19,8 +19,8 @@ verified:
 4 talk(s) at OSQF.
 
 ## Talks
-- 2014 — [](../notes/2014__prizes_and_feedback.md)
-- 2015 — [](../notes/2015__prizes_and_feedback.md)
-- 2016 — [](../notes/2016__prizes_and_feedback.md)
-- 2017 — [](../notes/2017__prizes_and_feedback.md)
+- 2014 — [](../../notes/2014__prizes_and_feedback.md)
+- 2015 — [](../../notes/2015__prizes_and_feedback.md)
+- 2016 — [](../../notes/2016__prizes_and_feedback.md)
+- 2017 — [](../../notes/2017__prizes_and_feedback.md)
 

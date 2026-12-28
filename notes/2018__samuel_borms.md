@@ -74,8 +74,8 @@ _2018 · Samuel Borms (Université de Neuchâtel/Vrije Universiteit Brussel)_
 *(none extracted)*
 
 ## See also
-- [`years/2018.md`](../years/2018.md)
-- [`speakers/samuel_borms.md`](../speakers/samuel_borms.md)
+- [`years/2018.md`](../wiki/years/2018.md)
+- [`speakers/samuel_borms.md`](../wiki/speakers/samuel_borms.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=75% (3/4), source=ocr(paddle)*

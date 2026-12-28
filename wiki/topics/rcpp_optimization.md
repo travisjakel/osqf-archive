@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this topic.
 
 ## Talks
-- 2016 — Matt Dziubinski — [Getting the most out of Rcpp: High-Performance C++ in Practice](../notes/2016__matt_dziubinski.md)
-- 2018 — XIn Chen — [Generalized Linear Model Fitting with Elastic Net Regularization for Gamma Distributed Data using Rcpp](../notes/2018__xin_chen.md)
+- 2016 — Matt Dziubinski — [Getting the most out of Rcpp: High-Performance C++ in Practice](../../notes/2016__matt_dziubinski.md)
+- 2018 — XIn Chen — [Generalized Linear Model Fitting with Elastic Net Regularization for Gamma Distributed Data using Rcpp](../../notes/2018__xin_chen.md)
 

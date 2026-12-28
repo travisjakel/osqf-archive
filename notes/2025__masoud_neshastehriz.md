@@ -73,8 +73,8 @@ _2025 · Masoud Neshastehriz (Institute for Financial Services Analytics Alfred 
 - Thies and Molnár (2018)
 
 ## See also
-- [`years/2025.md`](../years/2025.md)
-- [`speakers/masoud_neshastehriz.md`](../speakers/masoud_neshastehriz.md)
+- [`years/2025.md`](../wiki/years/2025.md)
+- [`speakers/masoud_neshastehriz.md`](../wiki/speakers/masoud_neshastehriz.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=33% (1/3), source=ocr(paddle)*

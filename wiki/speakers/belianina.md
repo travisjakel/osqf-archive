@@ -19,7 +19,7 @@ verified:
 3 talk(s) at OSQF.
 
 ## Talks
-- 2010 — [Data Management Challenges for Quantitative Research](../notes/2010__belianina.md)
-- 2011 — [Solutions from OneTick and R](../notes/2011__belianina.md)
-- 2012 — [OneTick and R for Market Data Time Series Analysis](../notes/2012__belianina.md)
+- 2010 — [Data Management Challenges for Quantitative Research](../../notes/2010__belianina.md)
+- 2011 — [Solutions from OneTick and R](../../notes/2011__belianina.md)
+- 2012 — [OneTick and R for Market Data Time Series Analysis](../../notes/2012__belianina.md)
 

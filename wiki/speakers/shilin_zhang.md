@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2022 — [Bankruptcy court competition: Pro-debtor bias and Forum Shopping](../notes/2022__shilin_zhang.md)
+- 2022 — [Bankruptcy court competition: Pro-debtor bias and Forum Shopping](../../notes/2022__shilin_zhang.md)
 

@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2025 — [Matrix Profile Enhanced Bayesian Online Change Point Detection for Bitcoin ETF Trading](../notes/2025__masoud_neshastehriz.md)
+- 2025 — [Matrix Profile Enhanced Bayesian Online Change Point Detection for Bitcoin ETF Trading](../../notes/2025__masoud_neshastehriz.md)
 

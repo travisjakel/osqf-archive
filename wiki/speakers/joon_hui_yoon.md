@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2009 — [Event Study: Change-Point Model](../notes/2009__joon_hui_yoon.md)
+- 2009 — [Event Study: Change-Point Model](../../notes/2009__joon_hui_yoon.md)
 

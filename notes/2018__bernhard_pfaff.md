@@ -72,8 +72,8 @@ _2018 · Bernhard Pfaff (Invesco Asset Management GmbH Frankfurt am Main)_
 - Couture-Beil (2014)
 
 ## See also
-- [`years/2018.md`](../years/2018.md)
-- [`speakers/bernhard_pfaff.md`](../speakers/bernhard_pfaff.md)
+- [`years/2018.md`](../wiki/years/2018.md)
+- [`speakers/bernhard_pfaff.md`](../wiki/speakers/bernhard_pfaff.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=50% (1/2), source=ocr(paddle)*

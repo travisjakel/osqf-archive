@@ -73,8 +73,8 @@ _2025 · Thomas Harte_
 - quickfix/spec/FIX50SP2.xml
 
 ## See also
-- [`years/2025.md`](../years/2025.md)
-- [`speakers/thomas_harte.md`](../speakers/thomas_harte.md)
+- [`years/2025.md`](../wiki/years/2025.md)
+- [`speakers/thomas_harte.md`](../wiki/speakers/thomas_harte.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3)*

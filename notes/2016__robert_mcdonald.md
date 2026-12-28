@@ -76,9 +76,9 @@ _2016 · Robert McDonald (Kellogg School of Management, Northwestern University)
 *(none extracted)*
 
 ## See also
-- [`years/2016.md`](../years/2016.md)
-- [`speakers/robert_mcdonald.md`](../speakers/robert_mcdonald.md)
-- [`topics/option_pricing.md`](../topics/option_pricing.md)
+- [`years/2016.md`](../wiki/years/2016.md)
+- [`speakers/robert_mcdonald.md`](../wiki/speakers/robert_mcdonald.md)
+- [`topics/option_pricing.md`](../wiki/topics/option_pricing.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=75% (3/4)*

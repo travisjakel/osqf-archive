@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2024 — [The Impact of R and R Shiny in Finance](../notes/2024__loan_robinson.md)
+- 2024 — [The Impact of R and R Shiny in Finance](../../notes/2024__loan_robinson.md)
 

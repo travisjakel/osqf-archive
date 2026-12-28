@@ -76,9 +76,9 @@ _2016 · Xiao Qiao (University of Chicago Booth School of Business)_
 - Cochrane (2008)
 
 ## See also
-- [`years/2016.md`](../years/2016.md)
-- [`speakers/xiao_qiao.md`](../speakers/xiao_qiao.md)
-- [`topics/return_predictability.md`](../topics/return_predictability.md)
+- [`years/2016.md`](../wiki/years/2016.md)
+- [`speakers/xiao_qiao.md`](../wiki/speakers/xiao_qiao.md)
+- [`topics/return_predictability.md`](../wiki/topics/return_predictability.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*

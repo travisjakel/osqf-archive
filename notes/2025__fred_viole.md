@@ -90,8 +90,8 @@ gain-seeking: q
 - OVVO Financial GitHub repo
 
 ## See also
-- [`years/2025.md`](../years/2025.md)
-- [`speakers/fred_viole.md`](../speakers/fred_viole.md)
+- [`years/2025.md`](../wiki/years/2025.md)
+- [`speakers/fred_viole.md`](../wiki/speakers/fred_viole.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=80% (4/5), source=ocr(paddle)*

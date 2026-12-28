@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2018 — [Conditional Autoregressive Value-at-Risk: all flavors of CAViaR](../notes/2018__pedro_albuquergue.md)
+- 2018 — [Conditional Autoregressive Value-at-Risk: all flavors of CAViaR](../../notes/2018__pedro_albuquergue.md)
 

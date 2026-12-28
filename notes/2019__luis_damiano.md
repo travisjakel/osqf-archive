@@ -84,8 +84,8 @@ _2019 · Luis Damiano (Iowa State University)_
 - Validating Bayesian Inference Algorithms with Simulation-Based Calibration. Sean Talts, Michael Betancourt, Daniel Simpson et al. (2018), *arXiv*. <https://arxiv.org/abs/1804.06788> (free copy: <https://arxiv.org/abs/1804.06788>)
 
 ## See also
-- [`years/2019.md`](../years/2019.md)
-- [`speakers/luis_damiano.md`](../speakers/luis_damiano.md)
+- [`years/2019.md`](../wiki/years/2019.md)
+- [`speakers/luis_damiano.md`](../wiki/speakers/luis_damiano.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=50% (2/4), source=ocr(paddle)*

@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2010 — [The esperr package and the Esper API](../notes/2010__kane_and_lewis.md)
+- 2010 — [The esperr package and the Esper API](../../notes/2010__kane_and_lewis.md)
 

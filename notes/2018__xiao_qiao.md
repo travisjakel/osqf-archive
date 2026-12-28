@@ -78,9 +78,9 @@ _2018 · Xiao Qiao (SummerHaven Investment Management, LLC)_
 - Fama and French (1992, 2015)
 
 ## See also
-- [`years/2018.md`](../years/2018.md)
-- [`speakers/xiao_qiao.md`](../speakers/xiao_qiao.md)
-- [`topics/volatility_modeling.md`](../topics/volatility_modeling.md)
+- [`years/2018.md`](../wiki/years/2018.md)
+- [`speakers/xiao_qiao.md`](../wiki/speakers/xiao_qiao.md)
+- [`topics/volatility_modeling.md`](../wiki/topics/volatility_modeling.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3), source=ocr(paddle)*

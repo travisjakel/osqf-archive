@@ -71,9 +71,9 @@ _2024 · Marc Wildi (Institute of data analysis and process design (ZHAW))_
 - Trilemma, MDFA: new book by McElroy and Wildi near completion
 
 ## See also
-- [`years/2024.md`](../years/2024.md)
-- [`speakers/marc_wildi.md`](../speakers/marc_wildi.md)
-- [`topics/forecasting.md`](../topics/forecasting.md)
+- [`years/2024.md`](../wiki/years/2024.md)
+- [`speakers/marc_wildi.md`](../wiki/speakers/marc_wildi.md)
+- [`topics/forecasting.md`](../wiki/topics/forecasting.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=33% (1/3), source=ocr(paddle)*

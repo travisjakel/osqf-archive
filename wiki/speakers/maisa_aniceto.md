@@ -19,6 +19,6 @@ verified:
 2 talk(s) at OSQF.
 
 ## Talks
-- 2017 — [Machine Learning and the Analysis of Consumer Lending](../notes/2017__maisa_aniceto.md)
-- 2019 — [Stroll Through the Forest: Applying Random Forest to Predict Credit Risk](../notes/2019__maisa_aniceto.md)
+- 2017 — [Machine Learning and the Analysis of Consumer Lending](../../notes/2017__maisa_aniceto.md)
+- 2019 — [Stroll Through the Forest: Applying Random Forest to Predict Credit Risk](../../notes/2019__maisa_aniceto.md)
 

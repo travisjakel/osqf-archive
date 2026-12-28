@@ -74,9 +74,9 @@ China Hard-Landing Scenario
 - Engle-Granger approach
 
 ## See also
-- [`years/2017.md`](../years/2017.md)
-- [`speakers/matteo_crimella.md`](../speakers/matteo_crimella.md)
-- [`topics/operational_risk.md`](../topics/operational_risk.md)
+- [`years/2017.md`](../wiki/years/2017.md)
+- [`speakers/matteo_crimella.md`](../wiki/speakers/matteo_crimella.md)
+- [`topics/operational_risk.md`](../wiki/topics/operational_risk.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3)*

@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2012 — [On the Maximization of Sharpe Ratio](../notes/2012__pav.md)
+- 2012 — [On the Maximization of Sharpe Ratio](../../notes/2012__pav.md)
 

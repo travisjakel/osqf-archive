@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this topic.
 
 ## Talks
-- 2016 — Doug Martin — [Information Ratio Maximizing Fundamental Factor Models](../notes/2016__doug_martin.md)
-- 2018 — Guanhao Feng — [Deep Learning Alpha](../notes/2018__guanhao_feng.md)
+- 2016 — Doug Martin — [Information Ratio Maximizing Fundamental Factor Models](../../notes/2016__doug_martin.md)
+- 2018 — Guanhao Feng — [Deep Learning Alpha](../../notes/2018__guanhao_feng.md)
 

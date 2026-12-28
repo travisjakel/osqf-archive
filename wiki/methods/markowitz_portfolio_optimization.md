@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this method.
 
 ## Talks
-- 2014 — Mark Bennett — [Data Mining with Markowitz Portfolio Optimization in Higher Dimensions](../notes/2014__mark_bennett.md)
-- 2022 — Steven Pav — [Performance Estimation with the Sharpe Ratio](../notes/2022__steven_pav.md)
+- 2014 — Mark Bennett — [Data Mining with Markowitz Portfolio Optimization in Higher Dimensions](../../notes/2014__mark_bennett.md)
+- 2022 — Steven Pav — [Performance Estimation with the Sharpe Ratio](../../notes/2022__steven_pav.md)
 

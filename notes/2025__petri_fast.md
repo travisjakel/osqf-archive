@@ -15,7 +15,7 @@ file_local: "./_cache/files/2025/2025__petri_fast.pptx"
 slug: 2025__petri_fast
 status: archived
 tags: [osqf, 2025, petri_fast]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T23:02:31Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -75,12 +75,12 @@ _2025 · Petri Fast (Hull Tactical Funds)_
 *Each reference on the slides was looked up in Crossref and arXiv and matched by a fixed rule. On a checked sample about 9 in 10 matches were the paper the slide names; the check was a language model's reading, not a person's.*
 
 - Algorithms for Fitting the Constrained Lasso. Brian R. Gaines, Juhyun Kim, Hua Zhou (2018), *Journal of Computational and Graphical Statistics*. <https://doi.org/10.1080/10618600.2018.1473777> (free copy: <https://pmc.ncbi.nlm.nih.gov/articles/PMC6320228/pdf/nihms-1504786.pdf>)
-- PACLasso: Penalized and Constrained Lasso Optimization. Courtney Paulson (2019), *CRAN: Contributed Packages*. <https://doi.org/10.32614/cran.package.paclasso>
 - Regularization and Variable Selection Via the Elastic Net. Hui Zou, Trevor Hastie (2005), *Journal of the Royal Statistical Society Series B: Statistical Methodology*. <https://doi.org/10.1111/j.1467-9868.2005.00503.x> (free copy: <https://academic.oup.com/jrsssb/article-pdf/67/2/301/49795094/jrsssb_67_2_301.pdf>)
+- Penalized and Constrained Optimization: An Application to High-Dimensional Website Advertising. Gareth M. James, Courtney Paulson, Paat Rusmevichientong (2019), *Journal of the American Statistical Association*. <https://doi.org/10.1080/01621459.2019.1609970>
 
 ## See also
-- [`years/2025.md`](../years/2025.md)
-- [`speakers/petri_fast.md`](../speakers/petri_fast.md)
+- [`years/2025.md`](../wiki/years/2025.md)
+- [`speakers/petri_fast.md`](../wiki/speakers/petri_fast.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=75% (3/4), source=ocr(paddle)*

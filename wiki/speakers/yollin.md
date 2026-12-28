@@ -19,6 +19,6 @@ verified:
 2 talk(s) at OSQF.
 
 ## Talks
-- 2011 — [Can you do better than cap-weighted equity benchmarks](../notes/2011__yollin.md)
-- 2011 — [High-Frequency Financial Data Analysis with R](../notes/2011__yollin_2.md)
+- 2011 — [Can you do better than cap-weighted equity benchmarks](../../notes/2011__yollin.md)
+- 2011 — [High-Frequency Financial Data Analysis with R](../../notes/2011__yollin_2.md)
 

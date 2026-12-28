@@ -81,8 +81,8 @@ _2023 · Troy Hernandez (Senior Technical Specialist Cloud Platform, Midwest)_
 - IBM Cloud Code Engine documentation
 
 ## See also
-- [`years/2023.md`](../years/2023.md)
-- [`speakers/troy_hernandez.md`](../speakers/troy_hernandez.md)
+- [`years/2023.md`](../wiki/years/2023.md)
+- [`speakers/troy_hernandez.md`](../wiki/speakers/troy_hernandez.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3), source=ocr(paddle)*

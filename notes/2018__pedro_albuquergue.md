@@ -67,8 +67,8 @@ _2018 · Pedro Albuquergue (University of Brasília)_
 - Politis and Romano, 1994
 
 ## See also
-- [`years/2018.md`](../years/2018.md)
-- [`speakers/pedro_albuquergue.md`](../speakers/pedro_albuquergue.md)
+- [`years/2018.md`](../wiki/years/2018.md)
+- [`speakers/pedro_albuquergue.md`](../wiki/speakers/pedro_albuquergue.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3)*

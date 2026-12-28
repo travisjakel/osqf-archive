@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2010 — [Strategic Asset Allocation using Markov Switching](../notes/2010__wang.md)
+- 2010 — [Strategic Asset Allocation using Markov Switching](../../notes/2010__wang.md)
 

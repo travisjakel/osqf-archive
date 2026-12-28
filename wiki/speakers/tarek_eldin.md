@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2016 — [Random Pricing Errors and Systematic Returns: The Flaw in Fundamental Prices](../notes/2016__tarek_eldin.md)
+- 2016 — [Random Pricing Errors and Systematic Returns: The Flaw in Fundamental Prices](../../notes/2016__tarek_eldin.md)
 

@@ -70,9 +70,9 @@ _2015 · Vincenzo Giordano_
 *(none extracted)*
 
 ## See also
-- [`years/2015.md`](../years/2015.md)
-- [`speakers/vincenzo_giordano.md`](../speakers/vincenzo_giordano.md)
-- [`methods/event_study_analysis.md`](../methods/event_study_analysis.md)
+- [`years/2015.md`](../wiki/years/2015.md)
+- [`speakers/vincenzo_giordano.md`](../wiki/speakers/vincenzo_giordano.md)
+- [`methods/event_study_analysis.md`](../wiki/methods/event_study_analysis.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3)*

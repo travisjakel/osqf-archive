@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2012 — [Relative Return Momentum in Asset Allocation](../notes/2012__rush.md)
+- 2012 — [Relative Return Momentum in Asset Allocation](../../notes/2012__rush.md)
 

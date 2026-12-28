@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2023 — [Technology Option Forecasting Ensemble Strategy](../notes/2023__cyril_de_lavergne.md)
+- 2023 — [Technology Option Forecasting Ensemble Strategy](../../notes/2023__cyril_de_lavergne.md)
 

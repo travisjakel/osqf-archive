@@ -96,7 +96,7 @@ normalize_topic <- function(x) {
 # idempotent GETs on HTML pages — file downloads stream straight to disk).
 polite_client <- function(url) {
   req <- httr2::request(url) |>
-    httr2::req_user_agent("osqf-wiki/0.2 (research; +https://github.com/travisjakel/osqf-archive)") |>
+    httr2::req_user_agent(Sys.getenv("OSQF_USER_AGENT", "osqf-wiki/0.2 (research; +https://github.com/travisjakel/osqf-archive)")) |>
     httr2::req_throttle(rate = 1 / 1.2, realm = "osqf.org") |>
     httr2::req_retry(max_tries = 4,
                      backoff = function(i) min(2 ^ i, 30),
@@ -120,29 +120,38 @@ fetch_html <- function(url) {
   tryCatch(xml2::read_html(txt), error = function(e) NULL)
 }
 
-# Stream a file URL to disk via polite_client(). Returns
-# list(ok, status, message, sha256). Skips when file already exists.
+# Spellings of an address worth trying, the given one first. Amazon's storage reads a plain "+" in
+# a path as a space, so a file with a plus in its name answers only when it is written "%2B".
+address_variants <- function(url) {
+  u <- gsub(" ", "%20", url, fixed = TRUE)
+  bare <- sub("(%20)+$", "", sub("#.*$", "", u))
+  bare <- sub("/$", "/index.html", bare)
+  v <- c(u, bare, gsub("+", "%2B", bare, fixed = TRUE))
+  unique(c(v, sub("^http://", "https://", v)))
+}
+
+# Stream a file URL to disk via polite_client(), in the spellings of address_variants() until one
+# works. Returns list(ok, status, message, sha256, url), url being the one that worked. Skips when
+# file already exists. The server's answer to a failed request lands in the same place as a file
+# would, so it is removed: the next run would take it for the slides.
 download_file <- function(url, dest_path) {
   if (file.exists(dest_path) && file.size(dest_path) > 0) {
-    return(list(ok = TRUE, status = "exists", message = "",
+    return(list(ok = TRUE, status = "exists", message = "", url = url,
                 sha256 = digest::digest(file = dest_path, algo = "sha256")))
   }
   dir.create(dirname(dest_path), recursive = TRUE, showWarnings = FALSE)
-  req <- polite_client(url)
-  resp <- tryCatch(httr2::req_perform(req, path = dest_path),
-                   error = function(e) e)
-  if (inherits(resp, "error")) {
-    return(list(ok = FALSE, status = "error",
-                message = conditionMessage(resp), sha256 = NA_character_))
+  why <- character()
+  for (u in address_variants(url)) {
+    resp <- tryCatch(httr2::req_perform(polite_client(u), path = dest_path),
+                     error = function(e) e)
+    if (!inherits(resp, "error")) {
+      return(list(ok = TRUE, status = "ok", message = "", url = u,
+                  sha256 = digest::digest(file = dest_path, algo = "sha256")))
+    }
+    unlink(dest_path)
+    why <- c(why, conditionMessage(resp))
   }
-  s <- httr2::resp_status(resp)
-  if (s >= 400) {
-    if (file.exists(dest_path)) try(file.remove(dest_path), silent = TRUE)
-    return(list(ok = FALSE, status = sprintf("http_%d", s),
-                message = "", sha256 = NA_character_))
-  }
-  list(ok = TRUE, status = "ok", message = "",
-       sha256 = digest::digest(file = dest_path, algo = "sha256"))
+  list(ok = FALSE, status = "error", message = why[1], url = url, sha256 = NA_character_)
 }
 
 # ---- File-format text extraction ---------------------------------------------
@@ -202,10 +211,10 @@ abs_url <- function(rel, base = OSQF_BASE) {
   }, character(1), USE.NAMES = FALSE)
 }
 
-# File-extension extractor that strips query strings.
+# File-extension extractor that strips query strings and stray spaces.
 clean_ext <- function(url) {
   if (is.na(url) || !nzchar(url)) return(NA_character_)
-  u <- sub("[?#].*$", "", url)
+  u <- sub("(%20| )+$", "", sub("[?#].*$", "", url))
   e <- tolower(tools::file_ext(u))
   if (!nzchar(e)) NA_character_ else e
 }

@@ -123,8 +123,8 @@ _2024 · Jawahar Panchal_
 - Prospects and challenges of quantum finance. Adam Bouland, Wim van Dam, Hamed Joorati et al. (2020), *arXiv*. <https://arxiv.org/abs/2011.06492> (free copy: <https://arxiv.org/abs/2011.06492>)
 
 ## See also
-- [`years/2024.md`](../years/2024.md)
-- [`speakers/jawahar_panchal.md`](../speakers/jawahar_panchal.md)
+- [`years/2024.md`](../wiki/years/2024.md)
+- [`speakers/jawahar_panchal.md`](../wiki/speakers/jawahar_panchal.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3), source=ocr(paddle)*

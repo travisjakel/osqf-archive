@@ -78,9 +78,9 @@ _2018 · Michael Gordy (Federal Reserve Board)_
 - Diebold, Gunther, and Tay (1998)
 
 ## See also
-- [`years/2018.md`](../years/2018.md)
-- [`speakers/michael_gordy.md`](../speakers/michael_gordy.md)
-- [`topics/risk_management.md`](../topics/risk_management.md)
+- [`years/2018.md`](../wiki/years/2018.md)
+- [`speakers/michael_gordy.md`](../wiki/speakers/michael_gordy.md)
+- [`topics/risk_management.md`](../wiki/topics/risk_management.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (4/4), source=ocr(paddle)*

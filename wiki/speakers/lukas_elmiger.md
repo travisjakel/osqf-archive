@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2017 — [Risk Parity Under Parameter Uncertainty](../notes/2017__lukas_elmiger.md)
+- 2017 — [Risk Parity Under Parameter Uncertainty](../../notes/2017__lukas_elmiger.md)
 

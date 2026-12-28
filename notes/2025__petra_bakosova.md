@@ -75,9 +75,9 @@ _2025 · Petra Bakosova_
 - Burton Malkiel
 
 ## See also
-- [`years/2025.md`](../years/2025.md)
-- [`speakers/petra_bakosova.md`](../speakers/petra_bakosova.md)
-- [`methods/elastic_net_regularization.md`](../methods/elastic_net_regularization.md)
+- [`years/2025.md`](../wiki/years/2025.md)
+- [`speakers/petra_bakosova.md`](../wiki/speakers/petra_bakosova.md)
+- [`methods/elastic_net_regularization.md`](../wiki/methods/elastic_net_regularization.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=50% (2/4), source=ocr(paddle)*

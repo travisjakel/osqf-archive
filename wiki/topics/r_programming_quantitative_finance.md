@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this topic.
 
 ## Talks
-- 2018 — JJ Lay — [Implementation of the stochastic volatility and interest rate model with multiple GPUs in R](../notes/2018__jj_lay.md)
-- 2019 — Kris Boudt — [Multivariate GARCH models in R](../notes/2019__kris_boudt.md)
+- 2018 — JJ Lay — [Implementation of the stochastic volatility and interest rate model with multiple GPUs in R](../../notes/2018__jj_lay.md)
+- 2019 — Kris Boudt — [Multivariate GARCH models in R](../../notes/2019__kris_boudt.md)
 

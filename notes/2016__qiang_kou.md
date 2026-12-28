@@ -72,9 +72,9 @@ _2016 · Qiang Kou (Indiana University)_
 *(none extracted)*
 
 ## See also
-- [`years/2016.md`](../years/2016.md)
-- [`speakers/qiang_kou.md`](../speakers/qiang_kou.md)
-- [`topics/deep_learning.md`](../topics/deep_learning.md)
+- [`years/2016.md`](../wiki/years/2016.md)
+- [`speakers/qiang_kou.md`](../wiki/speakers/qiang_kou.md)
+- [`topics/deep_learning.md`](../wiki/topics/deep_learning.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3)*

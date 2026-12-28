@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2015 — [Inefficiency of Modified VaR and ES](../notes/2015__rohit_arora.md)
+- 2015 — [Inefficiency of Modified VaR and ES](../../notes/2015__rohit_arora.md)
 

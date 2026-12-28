@@ -80,8 +80,8 @@ _2025 · Oleg Bondarenko (University of Illinois at Chicago)_
 - Carr and Jarrow (1990)
 
 ## See also
-- [`years/2025.md`](../years/2025.md)
-- [`speakers/oleg_bondarenko.md`](../speakers/oleg_bondarenko.md)
+- [`years/2025.md`](../wiki/years/2025.md)
+- [`speakers/oleg_bondarenko.md`](../wiki/speakers/oleg_bondarenko.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3)*

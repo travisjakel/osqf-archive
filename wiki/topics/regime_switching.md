@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this topic.
 
 ## Talks
-- 2009 — Yohan Chalabi — [Econometrics and Practice: Mind the Gap](../notes/2009__yohan_chalabi.md)
-- 2009 — Joon-Hui Yoon — [Event Study: Change-Point Model](../notes/2009__joon_hui_yoon.md)
+- 2009 — Yohan Chalabi — [Econometrics and Practice: Mind the Gap](../../notes/2009__yohan_chalabi.md)
+- 2009 — Joon-Hui Yoon — [Event Study: Change-Point Model](../../notes/2009__joon_hui_yoon.md)
 

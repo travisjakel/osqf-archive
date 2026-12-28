@@ -80,8 +80,8 @@ _2013 · Kam Hamidieh (Cal State Univ Fullerton & Zoolytics LLC)_
 - Recovering an Asset's Implied PDF from Option Prices: An Application to Crude Oil during the Gulf Crisis. William R. Melick, Charles P. Thomas (1997), *The Journal of Financial and Quantitative Analysis*. <https://doi.org/10.2307/2331318> (free copy: <https://papers.ssrn.com/sol3/papers.cfm?abstract_id=8311>)
 
 ## See also
-- [`years/2013.md`](../years/2013.md)
-- [`speakers/kam_hamidieh.md`](../speakers/kam_hamidieh.md)
+- [`years/2013.md`](../wiki/years/2013.md)
+- [`speakers/kam_hamidieh.md`](../wiki/speakers/kam_hamidieh.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3)*

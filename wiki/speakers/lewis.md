@@ -19,6 +19,6 @@ verified:
 2 talk(s) at OSQF.
 
 ## Talks
-- 2011 — [The betfair Package](../notes/2011__lewis.md)
-- 2012 — [A Cointegration-Inspired Method for Large Scale Data](../notes/2012__lewis.md)
+- 2011 — [The betfair Package](../../notes/2011__lewis.md)
+- 2012 — [A Cointegration-Inspired Method for Large Scale Data](../../notes/2012__lewis.md)
 

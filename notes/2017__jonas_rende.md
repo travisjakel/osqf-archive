@@ -76,8 +76,8 @@ _2017 · Jonas Rende (University of Erlangen-Nürnberg, Germany)_
 - Clegg (2015)
 
 ## See also
-- [`years/2017.md`](../years/2017.md)
-- [`speakers/jonas_rende.md`](../speakers/jonas_rende.md)
+- [`years/2017.md`](../wiki/years/2017.md)
+- [`speakers/jonas_rende.md`](../wiki/speakers/jonas_rende.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=33% (1/3), source=ocr(paddle)*

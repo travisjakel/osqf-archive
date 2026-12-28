@@ -71,8 +71,8 @@ _2024 · Oleg Bondarenko (CFTC (Office of Chief Economist))_
 - ABKO (2018), Clark (1973), Kyle & Obizhaeva (2016), Mandelbroit & Taylor (1967), Jones, Kaul & Lipson (1994), Ané & Geman (2000)
 
 ## See also
-- [`years/2024.md`](../years/2024.md)
-- [`speakers/oleg_bondarenko.md`](../speakers/oleg_bondarenko.md)
+- [`years/2024.md`](../wiki/years/2024.md)
+- [`speakers/oleg_bondarenko.md`](../wiki/speakers/oleg_bondarenko.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*

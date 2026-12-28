@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2023 — [fPortfolio 4.0 or the Rmetrics Reloaded](../notes/2023__stefan_theussl.md)
+- 2023 — [fPortfolio 4.0 or the Rmetrics Reloaded](../../notes/2023__stefan_theussl.md)
 

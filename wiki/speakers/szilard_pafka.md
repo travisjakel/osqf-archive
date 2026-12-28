@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2017 — [No-Bullshit Data Science](../notes/2017__szilard_pafka.md)
+- 2017 — [No-Bullshit Data Science](../../notes/2017__szilard_pafka.md)
 

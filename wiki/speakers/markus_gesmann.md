@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2015 — [Communicating risk - a perspective from an insurer](../notes/2015__markus_gesmann.md)
+- 2015 — [Communicating risk - a perspective from an insurer](../../notes/2015__markus_gesmann.md)
 

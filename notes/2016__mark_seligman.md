@@ -69,9 +69,9 @@ _2016 · Mark Seligman_
 - Harrison and Rubinfeld [1978]
 
 ## See also
-- [`years/2016.md`](../years/2016.md)
-- [`speakers/mark_seligman.md`](../speakers/mark_seligman.md)
-- [`topics/random_forests.md`](../topics/random_forests.md)
+- [`years/2016.md`](../wiki/years/2016.md)
+- [`speakers/mark_seligman.md`](../wiki/speakers/mark_seligman.md)
+- [`topics/random_forests.md`](../wiki/topics/random_forests.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=0% (0/2), source=ocr(paddle)*

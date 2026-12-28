@@ -70,9 +70,9 @@ _2009 · Patrick Burns_
 - David Kane's presentation
 
 ## See also
-- [`years/2009.md`](../years/2009.md)
-- [`speakers/patrick_burns.md`](../speakers/patrick_burns.md)
-- [`topics/performance_measurement.md`](../topics/performance_measurement.md)
+- [`years/2009.md`](../wiki/years/2009.md)
+- [`speakers/patrick_burns.md`](../wiki/speakers/patrick_burns.md)
+- [`topics/performance_measurement.md`](../wiki/topics/performance_measurement.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3)*

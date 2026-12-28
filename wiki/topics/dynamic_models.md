@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this topic.
 
 ## Talks
-- 2009 — David Ruppert — [Statistics for Financial Engineering: Some Examples](../notes/2009__david_ruppert.md)
-- 2018 — Neil Hwang — [Dynamic k-Partite Stochastic Block Model](../notes/2018__neil_hwang.md)
+- 2009 — David Ruppert — [Statistics for Financial Engineering: Some Examples](../../notes/2009__david_ruppert.md)
+- 2018 — Neil Hwang — [Dynamic k-Partite Stochastic Block Model](../../notes/2018__neil_hwang.md)
 

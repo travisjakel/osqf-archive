@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2012 — [Monetary Policy Analysis Based On Lasso-Assisted Vector Autoregression (LAVAR](../notes/2012__li.md)
+- 2012 — [Monetary Policy Analysis Based On Lasso-Assisted Vector Autoregression (LAVAR](../../notes/2012__li.md)
 

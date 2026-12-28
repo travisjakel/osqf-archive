@@ -70,8 +70,8 @@ _2018 · Li Deng (Chief AI Officer)_
 - MIT Tech Review 2013: DeepLearning as Breakthrough Technology
 
 ## See also
-- [`years/2018.md`](../years/2018.md)
-- [`speakers/li_deng.md`](../speakers/li_deng.md)
+- [`years/2018.md`](../wiki/years/2018.md)
+- [`speakers/li_deng.md`](../wiki/speakers/li_deng.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3), source=ocr(paddle)*

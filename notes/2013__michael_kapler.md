@@ -71,8 +71,8 @@ _2013 · Michael Kapler_
 *(none extracted)*
 
 ## See also
-- [`years/2013.md`](../years/2013.md)
-- [`speakers/michael_kapler.md`](../speakers/michael_kapler.md)
+- [`years/2013.md`](../wiki/years/2013.md)
+- [`speakers/michael_kapler.md`](../wiki/speakers/michael_kapler.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*

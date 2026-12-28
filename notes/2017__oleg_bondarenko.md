@@ -79,8 +79,8 @@ _2017 · Oleg Bondarenko (University of Illinois at Chicago)_
 - Shannon (1948)
 
 ## See also
-- [`years/2017.md`](../years/2017.md)
-- [`speakers/oleg_bondarenko.md`](../speakers/oleg_bondarenko.md)
+- [`years/2017.md`](../wiki/years/2017.md)
+- [`speakers/oleg_bondarenko.md`](../wiki/speakers/oleg_bondarenko.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=75% (3/4)*

@@ -1,6 +1,6 @@
 # osqf-archive MCP — client setup
 
-Chat with 18 years of osQF / R-in-finance conference talks.
+Chat with the talks of fifteen osQF / R-in-finance conferences (2009–2025).
 
 **Fastest: the browser demo** — no install at all:
 `https://osqf.assetflow.ai/chat?t=<TOKEN>` (token from the talk's closing
@@ -67,7 +67,7 @@ You need Python 3.10 or newer.
 
 2. Download
    [**`notes.duckdb`**](https://github.com/travisjakel/osqf-archive/releases/latest/download/notes.duckdb)
-   from the repo's Release assets (about 30 MB).
+   from the repo's Release assets (about 35 MB).
 3. Check that it answers. In the folder that holds `notes.duckdb`:
 
    ```bash
@@ -116,7 +116,7 @@ if not on localhost:11434).
 | `get_talk(slug)` | full derived note + metadata + related talks |
 | `browse(year, speaker, file_format)` | list the manifest (800+ entries) |
 | `related_talks(slug)` | precomputed PageRank neighbours |
-| `find_experts(topic)` | who presents most centrally on a topic, 2009–2026 |
+| `find_experts(topic)` | who presents most centrally on a topic, 2009–2025 |
 | `run_select(sql)` | read-only SQL over all tables (500-row cap) |
 
 Try: *"Who are the recurring experts on portfolio optimization, and what did

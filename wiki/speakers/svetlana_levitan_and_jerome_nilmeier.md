@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2019 — [Open Standards for Time Series Model Deployment](../notes/2019__svetlana_levitan_and_jerome_nilmeier.md)
+- 2019 — [Open Standards for Time Series Model Deployment](../../notes/2019__svetlana_levitan_and_jerome_nilmeier.md)
 

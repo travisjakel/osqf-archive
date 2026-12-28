@@ -84,9 +84,9 @@ M[t] = 0.6396 M[t-1] + eps_M,t...
 - Does the Stock Market Rationally Reflect Fundamental Values? Lawrence H. Summers (1986), *The Journal of Finance*. <https://doi.org/10.1111/j.1540-6261.1986.tb04519.x>
 
 ## See also
-- [`years/2015.md`](../years/2015.md)
-- [`speakers/matthew_clegg.md`](../speakers/matthew_clegg.md)
-- [`topics/time_series_modeling.md`](../topics/time_series_modeling.md)
+- [`years/2015.md`](../wiki/years/2015.md)
+- [`speakers/matthew_clegg.md`](../wiki/speakers/matthew_clegg.md)
+- [`topics/time_series_modeling.md`](../wiki/topics/time_series_modeling.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3), source=ocr(paddle)*

@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2014 — [Some Performance Improvements for the R Engine](../notes/2014__luke_tierney.md)
+- 2014 — [Some Performance Improvements for the R Engine](../../notes/2014__luke_tierney.md)
 

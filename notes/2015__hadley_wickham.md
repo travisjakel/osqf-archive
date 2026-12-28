@@ -76,8 +76,8 @@ _2015 · Hadley Wickham (RStudio)_
 - http://xkcd.com/327/
 
 ## See also
-- [`years/2015.md`](../years/2015.md)
-- [`speakers/hadley_wickham.md`](../speakers/hadley_wickham.md)
+- [`years/2015.md`](../wiki/years/2015.md)
+- [`speakers/hadley_wickham.md`](../wiki/speakers/hadley_wickham.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3), source=ocr(paddle)*

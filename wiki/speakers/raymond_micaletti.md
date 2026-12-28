@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2023 — [The Complementarity of Trend Following and Relative Sentiment](../notes/2023__raymond_micaletti.md)
+- 2023 — [The Complementarity of Trend Following and Relative Sentiment](../../notes/2023__raymond_micaletti.md)
 

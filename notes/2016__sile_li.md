@@ -97,10 +97,10 @@ _2016 · Sile Li (Eagle Alpha)_
 - Handbook on Constructing Composite Indicators: Methodology and User Guide. Oecd, European Union, Joint Research Centre - European Commission (2008). <https://doi.org/10.1787/9789264043466-en>
 
 ## See also
-- [`years/2016.md`](../years/2016.md)
-- [`speakers/sile_li.md`](../speakers/sile_li.md)
-- [`topics/principal_component_analysis.md`](../topics/principal_component_analysis.md)
-- [`methods/principal_component_analysis_pca.md`](../methods/principal_component_analysis_pca.md)
+- [`years/2016.md`](../wiki/years/2016.md)
+- [`speakers/sile_li.md`](../wiki/speakers/sile_li.md)
+- [`topics/principal_component_analysis.md`](../wiki/topics/principal_component_analysis.md)
+- [`methods/principal_component_analysis_pca.md`](../wiki/methods/principal_component_analysis_pca.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*

@@ -67,8 +67,8 @@ _2013 · Stephen Rush (University of Connecticut School of Business)_
 - Bao, Pan, and Wang (2011)
 
 ## See also
-- [`years/2013.md`](../years/2013.md)
-- [`speakers/stephen_rush.md`](../speakers/stephen_rush.md)
+- [`years/2013.md`](../wiki/years/2013.md)
+- [`speakers/stephen_rush.md`](../wiki/speakers/stephen_rush.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*

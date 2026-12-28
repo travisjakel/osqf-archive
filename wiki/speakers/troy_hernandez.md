@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2023 — [Embracing Serverless for Efficient Data Science and MLOps with IBM Code Engine](../notes/2023__troy_hernandez.md)
+- 2023 — [Embracing Serverless for Efficient Data Science and MLOps with IBM Code Engine](../../notes/2023__troy_hernandez.md)
 

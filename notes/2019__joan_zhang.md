@@ -69,8 +69,8 @@ _2019 · Joan Zhang (WBA)_
 *(none extracted)*
 
 ## See also
-- [`years/2019.md`](../years/2019.md)
-- [`speakers/joan_zhang.md`](../speakers/joan_zhang.md)
+- [`years/2019.md`](../wiki/years/2019.md)
+- [`speakers/joan_zhang.md`](../wiki/speakers/joan_zhang.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*

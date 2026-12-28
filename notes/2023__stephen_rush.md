@@ -80,8 +80,8 @@ _2023 · Stephen Rush_
 - forthcoming Journal of Finance
 
 ## See also
-- [`years/2023.md`](../years/2023.md)
-- [`speakers/stephen_rush.md`](../speakers/stephen_rush.md)
+- [`years/2023.md`](../wiki/years/2023.md)
+- [`speakers/stephen_rush.md`](../wiki/speakers/stephen_rush.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (5/5), source=ocr(paddle)*

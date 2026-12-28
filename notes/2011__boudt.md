@@ -71,8 +71,8 @@ _2011 · Boudt (Lessius - K.U.Leuven)_
 - Lee and Mykland (2008)
 
 ## See also
-- [`years/2011.md`](../years/2011.md)
-- [`speakers/boudt.md`](../speakers/boudt.md)
+- [`years/2011.md`](../wiki/years/2011.md)
+- [`speakers/boudt.md`](../wiki/speakers/boudt.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=75% (3/4)*

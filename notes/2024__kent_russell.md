@@ -82,8 +82,8 @@ _2024 · Kent Russell_
 - Is There a Replication Crisis in Finance? Theis Ingerslev Jensen, Bryan Kelly, Lasse Heje Pedersen (2023), *The Journal of Finance*. <https://doi.org/10.1111/jofi.13249> (free copy: <https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/jofi.13249>)
 
 ## See also
-- [`years/2024.md`](../years/2024.md)
-- [`speakers/kent_russell.md`](../speakers/kent_russell.md)
+- [`years/2024.md`](../wiki/years/2024.md)
+- [`speakers/kent_russell.md`](../wiki/speakers/kent_russell.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3), source=ocr(paddle)*

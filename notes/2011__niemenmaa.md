@@ -80,9 +80,9 @@ _2011 · Niemenmaa (Aalto University School of Economics (Formerly known as Hels
 - What is the Shape of the Risk-Return Relation? Alberto G. P. Rossi, Allan Timmermann (2009). <https://doi.org/10.2139/ssrn.1364750>
 
 ## See also
-- [`years/2011.md`](../years/2011.md)
-- [`speakers/niemenmaa.md`](../speakers/niemenmaa.md)
-- [`topics/parallel_computing_r.md`](../topics/parallel_computing_r.md)
+- [`years/2011.md`](../wiki/years/2011.md)
+- [`speakers/niemenmaa.md`](../wiki/speakers/niemenmaa.md)
+- [`topics/parallel_computing_r.md`](../wiki/topics/parallel_computing_r.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=75% (3/4), source=ocr(paddle)*

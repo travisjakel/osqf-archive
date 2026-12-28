@@ -78,9 +78,9 @@ _2015 · Marius Hofert (University of Waterloo)_
 *(none extracted)*
 
 ## See also
-- [`years/2015.md`](../years/2015.md)
-- [`speakers/marius_hofert.md`](../speakers/marius_hofert.md)
-- [`topics/parallel_computing_r.md`](../topics/parallel_computing_r.md)
+- [`years/2015.md`](../wiki/years/2015.md)
+- [`speakers/marius_hofert.md`](../wiki/speakers/marius_hofert.md)
+- [`topics/parallel_computing_r.md`](../wiki/topics/parallel_computing_r.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=50% (2/4)*

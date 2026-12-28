@@ -19,6 +19,6 @@ verified:
 2 talk(s) at OSQF.
 
 ## Talks
-- 2013 — [Advanced Tutorial on data.table](../notes/2013__matthew_dowle.md)
-- 2013 — [Introduction to data.table](../notes/2013__matthew_dowle_2.md)
+- 2013 — [Advanced Tutorial on data.table](../../notes/2013__matthew_dowle.md)
+- 2013 — [Introduction to data.table](../../notes/2013__matthew_dowle_2.md)
 

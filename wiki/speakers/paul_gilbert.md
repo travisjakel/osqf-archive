@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2012 — [Lock-In Avoidance and Quality Assurance](../notes/2012__paul_gilbert.md)
+- 2012 — [Lock-In Avoidance and Quality Assurance](../../notes/2012__paul_gilbert.md)
 

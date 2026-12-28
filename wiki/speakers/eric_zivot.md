@@ -19,7 +19,7 @@ verified:
 3 talk(s) at OSQF.
 
 ## Talks
-- 2009 — [Making the Transition from S-PLUS and S+Finmetrics and Using R in a Hedge Fund of Funds Environment](../notes/2009__eric_zivot.md)
-- 2014 — [Modeling Financial Time Series with R](../notes/2014__eric_zivot.md)
-- 2015 — [Price Discovery Share-An Order Invariant Measure of Price Discovery with Application to Exchange-Traded Funds](../notes/2015__eric_zivot.md)
+- 2009 — [Making the Transition from S-PLUS and S+Finmetrics and Using R in a Hedge Fund of Funds Environment](../../notes/2009__eric_zivot.md)
+- 2014 — [Modeling Financial Time Series with R](../../notes/2014__eric_zivot.md)
+- 2015 — [Price Discovery Share-An Order Invariant Measure of Price Discovery with Application to Exchange-Traded Funds](../../notes/2015__eric_zivot.md)
 

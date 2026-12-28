@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2022 — [Bayesian Sparsity](../notes/2022__veronika_rockova.md)
+- 2022 — [Bayesian Sparsity](../../notes/2022__veronika_rockova.md)
 

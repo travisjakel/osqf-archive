@@ -19,6 +19,6 @@ verified:
 2 talk(s) at OSQF.
 
 ## Talks
-- 2024 — [Thanks + Feedback URL + Tell Friends and Coworkers](../notes/2024__thanks_feedback_url_tell_friends_and_coworkers.md)
-- 2025 — [Thanks + Feedback URL + Tell Friends and Coworkers](../notes/2025__thanks_feedback_url_tell_friends_and_coworkers.md)
+- 2024 — [Thanks + Feedback URL + Tell Friends and Coworkers](../../notes/2024__thanks_feedback_url_tell_friends_and_coworkers.md)
+- 2025 — [Thanks + Feedback URL + Tell Friends and Coworkers](../../notes/2025__thanks_feedback_url_tell_friends_and_coworkers.md)
 

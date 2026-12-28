@@ -74,10 +74,10 @@ _2025 · Ryan Brown (OSQF / R-in-Finance)_
 *(none extracted)*
 
 ## See also
-- [`years/2025.md`](../years/2025.md)
-- [`speakers/ryan_brown.md`](../speakers/ryan_brown.md)
-- [`topics/thematic_investing.md`](../topics/thematic_investing.md)
-- [`methods/regression_analysis.md`](../methods/regression_analysis.md)
+- [`years/2025.md`](../wiki/years/2025.md)
+- [`speakers/ryan_brown.md`](../wiki/speakers/ryan_brown.md)
+- [`topics/thematic_investing.md`](../wiki/topics/thematic_investing.md)
+- [`methods/regression_analysis.md`](../wiki/methods/regression_analysis.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3), source=ocr(paddle)*

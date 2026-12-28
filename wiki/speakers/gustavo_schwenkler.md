@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2025 — [The Networks Of Firms Implied By The News](../notes/2025__gustavo_schwenkler.md)
+- 2025 — [The Networks Of Firms Implied By The News](../../notes/2025__gustavo_schwenkler.md)
 

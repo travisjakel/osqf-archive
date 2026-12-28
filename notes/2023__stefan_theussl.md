@@ -86,10 +86,10 @@ _2023 · Stefan Theußl (Raiffeisen Bank International AG)_
 - ROI: An Extensible R Optimization Infrastructure. Stefan Theußl, Florian Schwendinger, Kurt Hornik (2020), *Journal of Statistical Software*. <https://doi.org/10.18637/jss.v094.i15> (free copy: <https://www.jstatsoft.org/index.php/jss/article/download/v094i15/v94i15.pdf>)
 
 ## See also
-- [`years/2023.md`](../years/2023.md)
-- [`speakers/stefan_theussl.md`](../speakers/stefan_theussl.md)
-- [`topics/portfolio_optimization.md`](../topics/portfolio_optimization.md)
-- [`methods/mean_variance_portfolio_optimization.md`](../methods/mean_variance_portfolio_optimization.md)
+- [`years/2023.md`](../wiki/years/2023.md)
+- [`speakers/stefan_theussl.md`](../wiki/speakers/stefan_theussl.md)
+- [`topics/portfolio_optimization.md`](../wiki/topics/portfolio_optimization.md)
+- [`methods/mean_variance_portfolio_optimization.md`](../wiki/methods/mean_variance_portfolio_optimization.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*

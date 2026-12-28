@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this method.
 
 ## Talks
-- 2013 — Michael Kapler — [Portfolio Allocation with Cluster Risk Parity](../notes/2013__michael_kapler.md)
-- 2025 — Paul Teetor — [Building Portfolios of Spreads](../notes/2025__paul_teetor.md)
+- 2013 — Michael Kapler — [Portfolio Allocation with Cluster Risk Parity](../../notes/2013__michael_kapler.md)
+- 2025 — Paul Teetor — [Building Portfolios of Spreads](../../notes/2025__paul_teetor.md)
 

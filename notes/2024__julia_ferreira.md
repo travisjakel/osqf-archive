@@ -101,8 +101,8 @@ _2024 · Julia Ferreira_
 - Forecasting Output and Inflation: The Role of Asset Prices. James H Stock, Mark W Watson (2003), *Journal of Economic Literature*. <https://doi.org/10.1257/jel.41.3.788> (free copy: <https://www.aeaweb.org/articles/pdf/doi/10.1257/002205103322436197>)
 
 ## See also
-- [`years/2024.md`](../years/2024.md)
-- [`speakers/julia_ferreira.md`](../speakers/julia_ferreira.md)
+- [`years/2024.md`](../wiki/years/2024.md)
+- [`speakers/julia_ferreira.md`](../wiki/speakers/julia_ferreira.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*

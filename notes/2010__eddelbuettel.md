@@ -82,8 +82,8 @@ _2010 · Eddelbuettel (Debian & R)_
 - Software for Data Analysis. John Chambers (2008), *Statistics and Computing*. <https://doi.org/10.1007/978-0-387-75936-4>
 
 ## See also
-- [`years/2010.md`](../years/2010.md)
-- [`speakers/eddelbuettel.md`](../speakers/eddelbuettel.md)
+- [`years/2010.md`](../wiki/years/2010.md)
+- [`speakers/eddelbuettel.md`](../wiki/speakers/eddelbuettel.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=33% (1/3), source=ocr(paddle)*

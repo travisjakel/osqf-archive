@@ -79,8 +79,8 @@ _2015 · Rob Krzyzanowski (Avant)_
 - Google Research Paper (2015)
 
 ## See also
-- [`years/2015.md`](../years/2015.md)
-- [`speakers/rob_krzyzanowski.md`](../speakers/rob_krzyzanowski.md)
+- [`years/2015.md`](../wiki/years/2015.md)
+- [`speakers/rob_krzyzanowski.md`](../wiki/speakers/rob_krzyzanowski.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (4/4), source=ocr(paddle)*

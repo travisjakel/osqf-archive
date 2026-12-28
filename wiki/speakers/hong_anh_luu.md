@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2019 — [Food price inflation at risk](../notes/2019__hong_anh_luu.md)
+- 2019 — [Food price inflation at risk](../../notes/2019__hong_anh_luu.md)
 

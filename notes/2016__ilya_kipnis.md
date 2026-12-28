@@ -74,8 +74,8 @@ _2016 · Ilya Kipnis_
 - Marcos Lopez de Prado's Sharpe Deflation
 
 ## See also
-- [`years/2016.md`](../years/2016.md)
-- [`speakers/ilya_kipnis.md`](../speakers/ilya_kipnis.md)
+- [`years/2016.md`](../wiki/years/2016.md)
+- [`speakers/ilya_kipnis.md`](../wiki/speakers/ilya_kipnis.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3), source=ocr(paddle)*

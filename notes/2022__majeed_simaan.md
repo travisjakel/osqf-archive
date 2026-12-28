@@ -67,8 +67,8 @@ _2022 · Majeed Simaan (Stevens Institute of Technology)_
 - Clark et al (2022)
 
 ## See also
-- [`years/2022.md`](../years/2022.md)
-- [`speakers/majeed_simaan.md`](../speakers/majeed_simaan.md)
+- [`years/2022.md`](../wiki/years/2022.md)
+- [`speakers/majeed_simaan.md`](../wiki/speakers/majeed_simaan.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3)*

@@ -71,9 +71,9 @@ _2016 · Frank Diebold (University of Pennsylvania)_
 *(none extracted)*
 
 ## See also
-- [`years/2016.md`](../years/2016.md)
-- [`speakers/frank_diebold.md`](../speakers/frank_diebold.md)
-- [`methods/variance_decomposition.md`](../methods/variance_decomposition.md)
+- [`years/2016.md`](../wiki/years/2016.md)
+- [`speakers/frank_diebold.md`](../wiki/speakers/frank_diebold.md)
+- [`methods/variance_decomposition.md`](../wiki/methods/variance_decomposition.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=33% (1/3), source=ocr(paddle)*

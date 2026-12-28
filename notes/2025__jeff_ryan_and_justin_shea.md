@@ -93,8 +93,8 @@ _2025 · Jeff Ryan and Justin Shea_
 *(none extracted)*
 
 ## See also
-- [`years/2025.md`](../years/2025.md)
-- [`speakers/jeff_ryan_and_justin_shea.md`](../speakers/jeff_ryan_and_justin_shea.md)
+- [`years/2025.md`](../wiki/years/2025.md)
+- [`speakers/jeff_ryan_and_justin_shea.md`](../wiki/speakers/jeff_ryan_and_justin_shea.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=0% (0/7), source=ocr(paddle)*

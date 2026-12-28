@@ -94,9 +94,9 @@ _2017 · Michael Weylandt (Rice University)_
 - Within Group Variable Selection through the Exclusive Lasso. Frederick Campbell, Genevera I. Allen (2015), *arXiv*. <https://arxiv.org/abs/1505.07517> (free copy: <https://arxiv.org/abs/1505.07517>)
 
 ## See also
-- [`years/2017.md`](../years/2017.md)
-- [`speakers/michael_weylandt.md`](../speakers/michael_weylandt.md)
-- [`topics/portfolio_optimization.md`](../topics/portfolio_optimization.md)
+- [`years/2017.md`](../wiki/years/2017.md)
+- [`speakers/michael_weylandt.md`](../wiki/speakers/michael_weylandt.md)
+- [`topics/portfolio_optimization.md`](../wiki/topics/portfolio_optimization.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=33% (1/3), source=ocr(paddle)*

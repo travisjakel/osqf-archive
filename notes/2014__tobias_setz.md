@@ -92,8 +92,8 @@ _2014 · Tobias Setz (Swiss Federal Institute of Technology (ETH) and Record Cur
 - Portfolio Selection. Harry Markowitz (1952), *The Journal of Finance*. <https://doi.org/10.2307/2975974>
 
 ## See also
-- [`years/2014.md`](../years/2014.md)
-- [`speakers/tobias_setz.md`](../speakers/tobias_setz.md)
+- [`years/2014.md`](../wiki/years/2014.md)
+- [`speakers/tobias_setz.md`](../wiki/speakers/tobias_setz.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=33% (1/3), source=ocr(paddle)*

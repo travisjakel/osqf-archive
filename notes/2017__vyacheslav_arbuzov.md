@@ -1,6 +1,6 @@
 ---
 type: Talk
-title: Dividend strategytowards the efficient market
+title: "Dividend strategy: towards the efficient market"
 description: Analysis of dividend strategies and their relation to market efficiency using statistical models and ex-dividend day anomalies
 timestamp: "2026-12-28T00:00:00Z"
 year: 2017
@@ -15,14 +15,14 @@ file_local: "./_cache/files/2017/2017__vyacheslav_arbuzov.pdf"
 slug: 2017__vyacheslav_arbuzov
 status: archived
 tags: [osqf, 2017, vyacheslav_arbuzov]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T21:34:42Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
     checked: [links]
 ---
 
-# Dividend strategytowards the efficient market
+# Dividend strategy: towards the efficient market
 
 _2017 · Vyacheslav Arbuzov (Olympia Capital, Perm State University, Criptoeconomics & Blockchain Systems Lab)_
 
@@ -69,8 +69,8 @@ _2017 · Vyacheslav Arbuzov (Olympia Capital, Perm State University, Criptoecono
 - Frank, Jagannathan (1998)
 
 ## See also
-- [`years/2017.md`](../years/2017.md)
-- [`speakers/vyacheslav_arbuzov.md`](../speakers/vyacheslav_arbuzov.md)
+- [`years/2017.md`](../wiki/years/2017.md)
+- [`speakers/vyacheslav_arbuzov.md`](../wiki/speakers/vyacheslav_arbuzov.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*

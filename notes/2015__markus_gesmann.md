@@ -75,8 +75,8 @@ _2015 · Markus Gesmann (Lloyd’s of London)_
 - Statistics relating to Lloyd's 2001
 
 ## See also
-- [`years/2015.md`](../years/2015.md)
-- [`speakers/markus_gesmann.md`](../speakers/markus_gesmann.md)
+- [`years/2015.md`](../wiki/years/2015.md)
+- [`speakers/markus_gesmann.md`](../wiki/speakers/markus_gesmann.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=0% (0/3)*

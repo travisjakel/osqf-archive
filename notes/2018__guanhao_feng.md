@@ -73,9 +73,9 @@ _2018 · Guanhao Feng (City University of Hong Kong / Chicago Booth)_
 - Kelly, Pruitt, and Su (2018)
 
 ## See also
-- [`years/2018.md`](../years/2018.md)
-- [`speakers/guanhao_feng.md`](../speakers/guanhao_feng.md)
-- [`topics/factor_investing.md`](../topics/factor_investing.md)
+- [`years/2018.md`](../wiki/years/2018.md)
+- [`speakers/guanhao_feng.md`](../wiki/speakers/guanhao_feng.md)
+- [`topics/factor_investing.md`](../wiki/topics/factor_investing.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*

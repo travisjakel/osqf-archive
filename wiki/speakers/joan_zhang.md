@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2019 — [An Application in Machine Learning - This Time Will Never Be Different](../notes/2019__joan_zhang.md)
+- 2019 — [An Application in Machine Learning - This Time Will Never Be Different](../../notes/2019__joan_zhang.md)
 

@@ -76,8 +76,8 @@ _2023 · Ryan Brown (Allspring Global Investors)_
 - 'Risk Management Challenges in Sustainability Themed Portfolios: An Application to GHG-constrained Portfolios' Climate Investing: New Strategies and Implementation Challenges; Chapter 10; 2022
 
 ## See also
-- [`years/2023.md`](../years/2023.md)
-- [`speakers/ryan_brown.md`](../speakers/ryan_brown.md)
+- [`years/2023.md`](../wiki/years/2023.md)
+- [`speakers/ryan_brown.md`](../wiki/speakers/ryan_brown.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (4/4), source=ocr(paddle)*

@@ -67,8 +67,8 @@ _2011 · Matteson (Cornell University)_
 - Measuring and testing dependence by correlation of distances. Gábor J. Székely, Maria L. Rizzo, Nail K. Bakirov (2007), *The Annals of Statistics*. <https://doi.org/10.1214/009053607000000505> (free copy: <https://arxiv.org/pdf/0803.4101>)
 
 ## See also
-- [`years/2011.md`](../years/2011.md)
-- [`speakers/matteson.md`](../speakers/matteson.md)
+- [`years/2011.md`](../wiki/years/2011.md)
+- [`speakers/matteson.md`](../wiki/speakers/matteson.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=NA% (0/0)*

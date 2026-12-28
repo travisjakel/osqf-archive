@@ -19,6 +19,6 @@ verified:
 2 talk(s) at OSQF.
 
 ## Talks
-- 2017 — [Interactive visualization for multiple time series](../notes/2017__carson_sievert.md)
-- 2018 — [Building reactive web applications for finance with dash for R](../notes/2018__carson_sievert.md)
+- 2017 — [Interactive visualization for multiple time series](../../notes/2017__carson_sievert.md)
+- 2018 — [Building reactive web applications for finance with dash for R](../../notes/2018__carson_sievert.md)
 

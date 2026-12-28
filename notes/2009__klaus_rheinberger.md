@@ -74,8 +74,8 @@ _2009 · Klaus Rheinberger (Oesterreichische Nationalbank, Austria / PPE Researc
 - Does adding up of economic capital for market- and credit risk amount to conservative risk assessment? Thomas Breuer, Martin Jandačka, Klaus Rheinberger et al. (2010), *Journal of Banking & Finance*. <https://doi.org/10.1016/j.jbankfin.2009.03.013>
 
 ## See also
-- [`years/2009.md`](../years/2009.md)
-- [`speakers/klaus_rheinberger.md`](../speakers/klaus_rheinberger.md)
+- [`years/2009.md`](../wiki/years/2009.md)
+- [`speakers/klaus_rheinberger.md`](../wiki/speakers/klaus_rheinberger.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3), source=ocr(paddle)*

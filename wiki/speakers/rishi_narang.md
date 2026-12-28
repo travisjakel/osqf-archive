@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2016 — [Rage Against the Machine Learning](../notes/2016__rishi_narang.md)
+- 2016 — [Rage Against the Machine Learning](../../notes/2016__rishi_narang.md)
 

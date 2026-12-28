@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this topic.
 
 ## Talks
-- 2016 — Kjell Konis — [Comparing Fitted Factor Models with the fit.models Package](../notes/2016__kjell_konis.md)
-- 2022 — Eden Luvishis and Leonid Maksymenko — [Financial Applications of Linear Risk Management via Non-linear Machine Learning](../notes/2022__eden_luvishis_and_leonid_maksymenko.md)
+- 2016 — Kjell Konis — [Comparing Fitted Factor Models with the fit.models Package](../../notes/2016__kjell_konis.md)
+- 2022 — Eden Luvishis and Leonid Maksymenko — [Financial Applications of Linear Risk Management via Non-linear Machine Learning](../../notes/2022__eden_luvishis_and_leonid_maksymenko.md)
 

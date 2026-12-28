@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2012 — [Liquid Gold, Illiquid Assets: Hedging Event Risk in Fixed Income Securities — British Petroleum Bonds in the Spring/Summer of 2010](../notes/2012__king.md)
+- 2012 — [Liquid Gold, Illiquid Assets: Hedging Event Risk in Fixed Income Securities — British Petroleum Bonds in the Spring/Summer of 2010](../../notes/2012__king.md)
 

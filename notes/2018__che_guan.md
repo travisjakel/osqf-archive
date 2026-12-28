@@ -76,10 +76,10 @@ _2018 · Che Guan (Noble Markets, LLC)_
 - The Elements of Statistical Learning. Trevor Hastie, Robert Tibshirani, Jerome Friedman (2009), *Springer Series in Statistics*. <https://doi.org/10.1007/978-0-387-84858-7>
 
 ## See also
-- [`years/2018.md`](../years/2018.md)
-- [`speakers/che_guan.md`](../speakers/che_guan.md)
-- [`topics/machine_learning_finance.md`](../topics/machine_learning_finance.md)
-- [`methods/random_forests.md`](../methods/random_forests.md)
+- [`years/2018.md`](../wiki/years/2018.md)
+- [`speakers/che_guan.md`](../wiki/speakers/che_guan.md)
+- [`topics/machine_learning_finance.md`](../wiki/topics/machine_learning_finance.md)
+- [`methods/random_forests.md`](../wiki/methods/random_forests.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=75% (3/4), source=ocr(paddle)*

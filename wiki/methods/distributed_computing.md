@@ -19,7 +19,7 @@ verified:
 3 talk(s) discuss this method.
 
 ## Talks
-- 2010 — Smith — [Analysing Large-Scale Financial Data Sets in R](../notes/2010__smith.md)
-- 2011 — Long — [The Segue Package for R](../notes/2011__long.md)
-- 2018 — Norm Matloff — [Statistical Cinderella: Parallel Computation for the Rest of Us](../notes/2018__norm_matloff.md)
+- 2010 — Smith — [Analysing Large-Scale Financial Data Sets in R](../../notes/2010__smith.md)
+- 2011 — Long — [The Segue Package for R](../../notes/2011__long.md)
+- 2018 — Norm Matloff — [Statistical Cinderella: Parallel Computation for the Rest of Us](../../notes/2018__norm_matloff.md)
 

@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2017 — [The Alpha and Beta of Equity Hedge UCITS Funds - Implications for Momentum Investing](../notes/2017__nabil_bouamara.md)
+- 2017 — [The Alpha and Beta of Equity Hedge UCITS Funds - Implications for Momentum Investing](../../notes/2017__nabil_bouamara.md)
 

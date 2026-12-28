@@ -19,7 +19,7 @@ verified:
 3 talk(s) discuss this method.
 
 ## Talks
-- 2013 — Jeffrey Ryan — [Options Trading with R: An Introduction to the greeks Package](../notes/2013__jeffrey_ryan.md)
-- 2014 — Rohini Grover — [The Imprecision of Volatility Indexes](../notes/2014__rohini_grover.md)
-- 2023 — Cyril De Lavergne — [Technology Option Forecasting Ensemble Strategy](../notes/2023__cyril_de_lavergne.md)
+- 2013 — Jeffrey Ryan — [Options Trading with R: An Introduction to the greeks Package](../../notes/2013__jeffrey_ryan.md)
+- 2014 — Rohini Grover — [The Imprecision of Volatility Indexes](../../notes/2014__rohini_grover.md)
+- 2023 — Cyril De Lavergne — [Technology Option Forecasting Ensemble Strategy](../../notes/2023__cyril_de_lavergne.md)
 

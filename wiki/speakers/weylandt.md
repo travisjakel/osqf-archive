@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2012 — [A Short Introduction to Real-Time Portfolio/Market Monitoring with R](../notes/2012__weylandt.md)
+- 2012 — [A Short Introduction to Real-Time Portfolio/Market Monitoring with R](../../notes/2012__weylandt.md)
 

@@ -71,8 +71,8 @@ _2018 · Paul Laux (University of Delaware)_
 *(none extracted)*
 
 ## See also
-- [`years/2018.md`](../years/2018.md)
-- [`speakers/paul_laux.md`](../speakers/paul_laux.md)
+- [`years/2018.md`](../wiki/years/2018.md)
+- [`speakers/paul_laux.md`](../wiki/speakers/paul_laux.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=75% (3/4), source=ocr(paddle)*

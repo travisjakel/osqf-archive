@@ -68,8 +68,8 @@ _2016 · Michael Kapler (Systematic Investor Blog)_
 *(none extracted)*
 
 ## See also
-- [`years/2016.md`](../years/2016.md)
-- [`speakers/michael_kapler.md`](../speakers/michael_kapler.md)
+- [`years/2016.md`](../wiki/years/2016.md)
+- [`speakers/michael_kapler.md`](../wiki/speakers/michael_kapler.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=75% (3/4), source=ocr(paddle)*

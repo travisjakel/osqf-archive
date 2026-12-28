@@ -81,9 +81,9 @@ _2024 · Cam Raughtigan (Parametric Portfolio Associates)_
 - The Impact of Volatility Targeting. Campbell R. Harvey, Edward Hoyle, Russell Korgaonkar et al. (2018), *The Journal of Portfolio Management*. <https://doi.org/10.3905/jpm.2018.45.1.014> (free copy: <https://doi.org/10.2139/ssrn.3175538>)
 
 ## See also
-- [`years/2024.md`](../years/2024.md)
-- [`speakers/cam_raughtigan.md`](../speakers/cam_raughtigan.md)
-- [`methods/regression_analysis.md`](../methods/regression_analysis.md)
+- [`years/2024.md`](../wiki/years/2024.md)
+- [`speakers/cam_raughtigan.md`](../wiki/speakers/cam_raughtigan.md)
+- [`methods/regression_analysis.md`](../wiki/methods/regression_analysis.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=33% (1/3), source=ocr(paddle)*

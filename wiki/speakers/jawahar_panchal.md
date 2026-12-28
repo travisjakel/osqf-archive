@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2024 — [Placeholder: Quantum Computing + R](../notes/2024__jawahar_panchal.md)
+- 2024 — [Placeholder: Quantum Computing + R](../../notes/2024__jawahar_panchal.md)
 

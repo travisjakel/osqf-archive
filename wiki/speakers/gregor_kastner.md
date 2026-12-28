@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2014 — [stochvol: Dealing with Stochastic Volatility in Time Series](../notes/2014__gregor_kastner.md)
+- 2014 — [stochvol: Dealing with Stochastic Volatility in Time Series](../../notes/2014__gregor_kastner.md)
 

@@ -81,8 +81,8 @@ _2024 · Mark Bennet (NVIDIA Financial Services)_
 - FinML (github.com/AI4Finance-Foundation/FinML)
 
 ## See also
-- [`years/2024.md`](../years/2024.md)
-- [`speakers/mark_bennet.md`](../speakers/mark_bennet.md)
+- [`years/2024.md`](../wiki/years/2024.md)
+- [`speakers/mark_bennet.md`](../wiki/speakers/mark_bennet.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=33% (1/3), source=ocr(paddle)*

@@ -19,6 +19,6 @@ verified:
 2 talk(s) at OSQF.
 
 ## Talks
-- 2012 — [CppBugs: Native MCMC for R](../notes/2012__armstrong_2.md)
-- 2012 — [Deathstar: Seamless Distributed Computing for R](../notes/2012__armstrong.md)
+- 2012 — [CppBugs: Native MCMC for R](../../notes/2012__armstrong_2.md)
+- 2012 — [Deathstar: Seamless Distributed Computing for R](../../notes/2012__armstrong.md)
 

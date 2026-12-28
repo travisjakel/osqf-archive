@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this topic.
 
 ## Talks
-- 2013 — Matthew Dowle — [Advanced Tutorial on data.table](../notes/2013__matthew_dowle.md)
-- 2024 — Tyson Barrett — [Using and Contributing to the data.table Package for Efficient Big Data Analysis](../notes/2024__tyson_barrett.md)
+- 2013 — Matthew Dowle — [Advanced Tutorial on data.table](../../notes/2013__matthew_dowle.md)
+- 2024 — Tyson Barrett — [Using and Contributing to the data.table Package for Efficient Big Data Analysis](../../notes/2024__tyson_barrett.md)
 

@@ -80,8 +80,8 @@ _2022 · Paul Laux (University of Delaware)_
 - The Strength of Weak Ties. Mark S. Granovetter (1973), *American Journal of Sociology*. <https://doi.org/10.1086/225469>
 
 ## See also
-- [`years/2022.md`](../years/2022.md)
-- [`speakers/paul_laux.md`](../speakers/paul_laux.md)
+- [`years/2022.md`](../wiki/years/2022.md)
+- [`speakers/paul_laux.md`](../wiki/speakers/paul_laux.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3), source=ocr(paddle)*

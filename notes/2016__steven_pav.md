@@ -70,8 +70,8 @@ _2016 · Steven Pav (Gilgamath Consulting)_
 *(none extracted)*
 
 ## See also
-- [`years/2016.md`](../years/2016.md)
-- [`speakers/steven_pav.md`](../speakers/steven_pav.md)
+- [`years/2016.md`](../wiki/years/2016.md)
+- [`speakers/steven_pav.md`](../wiki/speakers/steven_pav.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*

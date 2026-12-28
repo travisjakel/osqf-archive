@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this method.
 
 ## Talks
-- 2015 — William Nicholson — [Structured Regularization for Large Vector Autoregression](../notes/2015__william_nicholson.md)
-- 2017 — Michael Weylandt — [Convex Optimization for High-Dimensional Portfolio Construction](../notes/2017__michael_weylandt.md)
+- 2015 — William Nicholson — [Structured Regularization for Large Vector Autoregression](../../notes/2015__william_nicholson.md)
+- 2017 — Michael Weylandt — [Convex Optimization for High-Dimensional Portfolio Construction](../../notes/2017__michael_weylandt.md)
 

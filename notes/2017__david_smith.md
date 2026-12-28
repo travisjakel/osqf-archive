@@ -73,8 +73,8 @@ _2017 · David Smith (Microsoft)_
 - blog.revolutionanalytics.com/2016/09/fraud-detection.html
 
 ## See also
-- [`years/2017.md`](../years/2017.md)
-- [`speakers/david_smith.md`](../speakers/david_smith.md)
+- [`years/2017.md`](../wiki/years/2017.md)
+- [`speakers/david_smith.md`](../wiki/speakers/david_smith.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*

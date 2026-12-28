@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2018 — [Round Turn Trade Simulation](../notes/2018__jasen_mackie.md)
+- 2018 — [Round Turn Trade Simulation](../../notes/2018__jasen_mackie.md)
 

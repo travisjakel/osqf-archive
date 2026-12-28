@@ -19,6 +19,6 @@ verified:
 2 talk(s) at OSQF.
 
 ## Talks
-- 2013 — [Time Varying Higher Moments and the Cost of GARCH](../notes/2013__alexios_ghalanos.md)
-- 2014 — [Twinkle, twinkle little STAR: Smooth Transition AR Models in R](../notes/2014__alexios_ghalanos.md)
+- 2013 — [Time Varying Higher Moments and the Cost of GARCH](../../notes/2013__alexios_ghalanos.md)
+- 2014 — [Twinkle, twinkle little STAR: Smooth Transition AR Models in R](../../notes/2014__alexios_ghalanos.md)
 

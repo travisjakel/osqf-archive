@@ -67,8 +67,8 @@ _2018 · Dries Cornilly (KU Leuven)_
 *(none extracted)*
 
 ## See also
-- [`years/2018.md`](../years/2018.md)
-- [`speakers/dries_cornilly.md`](../speakers/dries_cornilly.md)
+- [`years/2018.md`](../wiki/years/2018.md)
+- [`speakers/dries_cornilly.md`](../wiki/speakers/dries_cornilly.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (2/2), source=ocr(paddle)*

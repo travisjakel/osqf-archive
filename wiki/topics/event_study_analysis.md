@@ -19,7 +19,7 @@ verified:
 3 talk(s) discuss this topic.
 
 ## Talks
-- 2014 — Chirag Anand — [eventstudies: An R Package for Conducting Event Studies](../notes/2014__chirag_anand.md)
-- 2018 — Keven Bluteau — [Abnormal Tone and Abnormal Returns: An Event Study Analysis](../notes/2018__keven_bluteau.md)
-- 2019 — Sandra Rolnicki — [Banking on Sentiment: How Natural Language Processing Selected a Portfolio of Bank Stocks that Outperformed a Bank Stock Index by 15%](../notes/2019__sandra_rolnicki.md)
+- 2014 — Chirag Anand — [eventstudies: An R Package for Conducting Event Studies](../../notes/2014__chirag_anand.md)
+- 2018 — Keven Bluteau — [Abnormal Tone and Abnormal Returns: An Event Study Analysis](../../notes/2018__keven_bluteau.md)
+- 2019 — Sandra Rolnicki — [Banking on Sentiment: How Natural Language Processing Selected a Portfolio of Bank Stocks that Outperformed a Bank Stock Index by 15%](../../notes/2019__sandra_rolnicki.md)
 

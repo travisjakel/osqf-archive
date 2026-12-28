@@ -19,7 +19,7 @@ verified:
 3 talk(s) discuss this topic.
 
 ## Talks
-- 2012 — Pfaff — [Diversification Reconsidered: Minimum Tail Dependence](../notes/2012__pfaff.md)
-- 2013 — Michael Kapler — [Portfolio Allocation with Cluster Risk Parity](../notes/2013__michael_kapler.md)
-- 2015 — Steven Pav — [Portfolio Cramer-Rao Bounds (why bad things happen to good quants)](../notes/2015__steven_pav.md)
+- 2012 — Pfaff — [Diversification Reconsidered: Minimum Tail Dependence](../../notes/2012__pfaff.md)
+- 2013 — Michael Kapler — [Portfolio Allocation with Cluster Risk Parity](../../notes/2013__michael_kapler.md)
+- 2015 — Steven Pav — [Portfolio Cramer-Rao Bounds (why bad things happen to good quants)](../../notes/2015__steven_pav.md)
 

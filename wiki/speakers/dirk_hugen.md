@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2018 — [Investment Analytics with R and PostgreSQL via the PL/R extension](../notes/2018__dirk_hugen.md)
+- 2018 — [Investment Analytics with R and PostgreSQL via the PL/R extension](../../notes/2018__dirk_hugen.md)
 

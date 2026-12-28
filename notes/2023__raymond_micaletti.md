@@ -87,9 +87,9 @@ _2023 · Raymond Micaletti (Relative Sentiment Technologies, LLC)_
 - Want Smart Beta? Follow the Smart Money: Market and Factor Timing Using Relative Sentiment. Raymond Micaletti (2018). <https://doi.org/10.2139/ssrn.3164081>
 
 ## See also
-- [`years/2023.md`](../years/2023.md)
-- [`speakers/raymond_micaletti.md`](../speakers/raymond_micaletti.md)
-- [`topics/trend_following.md`](../topics/trend_following.md)
+- [`years/2023.md`](../wiki/years/2023.md)
+- [`speakers/raymond_micaletti.md`](../wiki/speakers/raymond_micaletti.md)
+- [`topics/trend_following.md`](../wiki/topics/trend_following.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3), source=ocr(paddle)*

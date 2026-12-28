@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this method.
 
 ## Talks
-- 2022 — Jay Panchal — [qicR: Quantum Information & Computation in R - Bringing quantum computing to the R ecosystem](../notes/2022__jay_panchal.md)
-- 2023 — Jay Panchal — [TBA: Quantum Computing Update](../notes/2023__jay_panchal.md)
+- 2022 — Jay Panchal — [qicR: Quantum Information & Computation in R - Bringing quantum computing to the R ecosystem](../../notes/2022__jay_panchal.md)
+- 2023 — Jay Panchal — [TBA: Quantum Computing Update](../../notes/2023__jay_panchal.md)
 

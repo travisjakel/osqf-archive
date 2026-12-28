@@ -19,8 +19,8 @@ verified:
 4 talk(s) at OSQF.
 
 ## Talks
-- 2017 — [New Tools for Performing Financial Analysis Within the 'Tidy' Ecosystem](../notes/2017__matt_dancho.md)
-- 2018 — [A Time Series Platform For The Tidyverse](../notes/2018__matt_dancho.md)
-- 2019 — [Portfolio Analysis With tidyquant](../notes/2019__matt_dancho.md)
-- 2022 — [M6 Financial Forecasting Competition: What we've learned](../notes/2022__matt_dancho.md)
+- 2017 — [New Tools for Performing Financial Analysis Within the 'Tidy' Ecosystem](../../notes/2017__matt_dancho.md)
+- 2018 — [A Time Series Platform For The Tidyverse](../../notes/2018__matt_dancho.md)
+- 2019 — [Portfolio Analysis With tidyquant](../../notes/2019__matt_dancho.md)
+- 2022 — [M6 Financial Forecasting Competition: What we've learned](../../notes/2022__matt_dancho.md)
 

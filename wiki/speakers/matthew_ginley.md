@@ -19,6 +19,6 @@ verified:
 2 talk(s) at OSQF.
 
 ## Talks
-- 2016 — [Simulation of Leveraged ETF Volatility Using Nonparametric Density Estimation](../notes/2016__matthew_ginley.md)
-- 2018 — [Approximations for Rare Events Forecasting Under Monotonic Constraints](../notes/2018__matthew_ginley.md)
+- 2016 — [Simulation of Leveraged ETF Volatility Using Nonparametric Density Estimation](../../notes/2016__matthew_ginley.md)
+- 2018 — [Approximations for Rare Events Forecasting Under Monotonic Constraints](../../notes/2018__matthew_ginley.md)
 

@@ -73,9 +73,9 @@ _2017 · Jason Foster (CRAN - Package 'roll')_
 - Sharpe, William F. 1988. 'Determining a Fund's Effective Asset Mix.' Investment Management Review.
 
 ## See also
-- [`years/2017.md`](../years/2017.md)
-- [`speakers/jason_foster.md`](../speakers/jason_foster.md)
-- [`topics/risk_parity.md`](../topics/risk_parity.md)
+- [`years/2017.md`](../wiki/years/2017.md)
+- [`speakers/jason_foster.md`](../wiki/speakers/jason_foster.md)
+- [`topics/risk_parity.md`](../wiki/topics/risk_parity.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3), source=ocr(paddle)*

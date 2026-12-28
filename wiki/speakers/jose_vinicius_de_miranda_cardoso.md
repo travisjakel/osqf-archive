@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2023 — [Graphs Meet Stock Market Sectors: Theory and Practice in R](../notes/2023__jose_vinicius_de_miranda_cardoso.md)
+- 2023 — [Graphs Meet Stock Market Sectors: Theory and Practice in R](../../notes/2023__jose_vinicius_de_miranda_cardoso.md)
 

@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2022 — [US Financial Markets States Identification Using Computational Geometry](../notes/2022__zubin_dowlaty.md)
+- 2022 — [US Financial Markets States Identification Using Computational Geometry](../../notes/2022__zubin_dowlaty.md)
 

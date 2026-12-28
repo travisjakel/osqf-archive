@@ -73,8 +73,8 @@ _2022 · David Ardia (GERAD & HEC Montréal)_
 - Barras, Gagliardini, Scaillet (22)
 
 ## See also
-- [`years/2022.md`](../years/2022.md)
-- [`speakers/david_ardia.md`](../speakers/david_ardia.md)
+- [`years/2022.md`](../wiki/years/2022.md)
+- [`speakers/david_ardia.md`](../wiki/speakers/david_ardia.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*

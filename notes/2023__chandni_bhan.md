@@ -79,8 +79,8 @@ _2023 · Chandni Bhan (Morgan Stanley)_
 *(none extracted)*
 
 ## See also
-- [`years/2023.md`](../years/2023.md)
-- [`speakers/chandni_bhan.md`](../speakers/chandni_bhan.md)
+- [`years/2023.md`](../wiki/years/2023.md)
+- [`speakers/chandni_bhan.md`](../wiki/speakers/chandni_bhan.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*

@@ -83,8 +83,8 @@ _2018 · Hernando Cortina (JUST Capital)_
 - The Benefits of Socially Responsible Investing: An Active Manager’s Perspective. Indrani De, Michelle R. Clayman (2015), *The Journal of Investing*. <https://doi.org/10.3905/joi.2015.2015.1.048>
 
 ## See also
-- [`years/2018.md`](../years/2018.md)
-- [`speakers/hernando_cortina.md`](../speakers/hernando_cortina.md)
+- [`years/2018.md`](../wiki/years/2018.md)
+- [`speakers/hernando_cortina.md`](../wiki/speakers/hernando_cortina.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*

@@ -75,8 +75,8 @@ _2015 · Michael Kapler_
 - Tool support for detection and analysis of following and leadership behavior of pedestrians from mobile sensing data. Mikkel Baun Kjærgaard, Henrik Blunck (2014), *Pervasive and Mobile Computing*. <https://doi.org/10.1016/j.pmcj.2013.10.007> (free copy: <https://pure.au.dk/ws/files/83885421/Tool_support_for_detection_and_analysis_of_following_and_leadership_behavior_of_pedestrians_from_mobile_sensing_data.pdf>)
 
 ## See also
-- [`years/2015.md`](../years/2015.md)
-- [`speakers/michael_kapler.md`](../speakers/michael_kapler.md)
+- [`years/2015.md`](../wiki/years/2015.md)
+- [`speakers/michael_kapler.md`](../wiki/speakers/michael_kapler.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=33% (1/3), source=ocr(paddle)*

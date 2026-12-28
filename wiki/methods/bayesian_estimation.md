@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this method.
 
 ## Talks
-- 2013 — Bernhard Pfaff — [Portfolio Selection with Probabilistic Utility: Revisited](../notes/2013__bernhard_pfaff.md)
-- 2017 — Keven Bluteau — [Forecasting Performance of Markov-Switching GARCH Models: A Large-Scale Empirical Study](../notes/2017__keven_bluteau.md)
+- 2013 — Bernhard Pfaff — [Portfolio Selection with Probabilistic Utility: Revisited](../../notes/2013__bernhard_pfaff.md)
+- 2017 — Keven Bluteau — [Forecasting Performance of Markov-Switching GARCH Models: A Large-Scale Empirical Study](../../notes/2017__keven_bluteau.md)
 

@@ -15,7 +15,7 @@ file_local: "./_cache/files/2016/2016__bernhard_pfaff.pdf"
 slug: 2016__bernhard_pfaff
 status: archived
 tags: [osqf, 2016, bernhard_pfaff, portfolio_selection]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T23:02:31Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -89,16 +89,16 @@ _2016 · Bernhard Pfaff (Invesco Asset Management GmbH)_
 - An Introduction to Genetic Algorithms. Melanie Mitchell (1996). <https://doi.org/10.7551/mitpress/3927.001.0001>
 - fields: Tools for Spatial Data. Douglas Nychka, Reinhard Furrer, John Paige et al. (2001), *CRAN: Contributed Packages*. <https://doi.org/10.32614/cran.package.fields> (free copy: <https://cran.r-project.org/web/packages/fields/fields.pdf>)
 - PerformanceAnalytics: Econometric Tools for Performance and Risk Analysis. Brian G. Peterson, Peter Carl (2007), *CRAN: Contributed Packages*. <https://doi.org/10.32614/cran.package.performanceanalytics> (free copy: <https://cran.r-project.org/web/packages/PerformanceAnalytics/PerformanceAnalytics.pdf>)
-- FRAPO: Financial Risk Modelling and Portfolio Optimisation with R. Bernhard Pfaff (2012), *CRAN: Contributed Packages*. <https://doi.org/10.32614/cran.package.frapo> (free copy: <https://cran.r-project.org/web/packages/FRAPO/FRAPO.pdf>)
 - Overviewing the transition of Markowitz bi-criterion portfolio selection to tri-criterion portfolio selection. Ralph E. Steuer, Maximilian Wimmer, Markus Hirschberger (2013), *Journal of Business Economics*. <https://doi.org/10.1007/s11573-012-0642-4> (free copy: <https://doi.org/10.5283/epub.27159>)
 - fPortfolio: Rmetrics - Portfolio Selection and Optimization. Diethelm Wuertz, Tobias Setz, Yohan Chalabi et al. (2005), *CRAN: Contributed Packages*. <https://doi.org/10.32614/cran.package.fportfolio> (free copy: <https://cran.r-project.org/web/packages/fPortfolio/fPortfolio.pdf>)
 - Tri-criterion modeling for constructing more-sustainable mutual funds. Sebastian Utz, Maximilian Wimmer, Ralph E. Steuer (2015), *European Journal of Operational Research*. <https://doi.org/10.1016/j.ejor.2015.04.035> (free copy: <https://opus.bibliothek.uni-augsburg.de/opus4/frontdoor/index/index/docId/94245>)
 - Practical Goal Programming. Dylan Jones, Mehrdad Tamiz (2010), *International Series in Operations Research & Management Science*. <https://doi.org/10.1007/978-1-4419-5771-9>
+- Financial Risk Modelling and Portfolio Optimization with R. Bernhard Pfaff (2012). <https://doi.org/10.1002/9781118477144>
 
 ## See also
-- [`years/2016.md`](../years/2016.md)
-- [`speakers/bernhard_pfaff.md`](../speakers/bernhard_pfaff.md)
-- [`topics/portfolio_selection.md`](../topics/portfolio_selection.md)
+- [`years/2016.md`](../wiki/years/2016.md)
+- [`speakers/bernhard_pfaff.md`](../wiki/speakers/bernhard_pfaff.md)
+- [`topics/portfolio_selection.md`](../wiki/topics/portfolio_selection.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3)*

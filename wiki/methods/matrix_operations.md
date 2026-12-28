@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this method.
 
 ## Talks
-- 2011 — Haynold — [RserveCLI: An Rserve Client Implementation for CLI/.NET](../notes/2011__haynold.md)
-- 2016 — Steven Pav — [Madnessa package for Multivariate Automatic Differentiation](../notes/2016__steven_pav.md)
+- 2011 — Haynold — [RserveCLI: An Rserve Client Implementation for CLI/.NET](../../notes/2011__haynold.md)
+- 2016 — Steven Pav — [Madnessa package for Multivariate Automatic Differentiation](../../notes/2016__steven_pav.md)
 

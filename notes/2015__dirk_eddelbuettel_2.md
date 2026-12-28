@@ -74,10 +74,10 @@ _2015 · Dirk Eddelbuettel_
 *(none extracted)*
 
 ## See also
-- [`years/2015.md`](../years/2015.md)
-- [`speakers/dirk_eddelbuettel.md`](../speakers/dirk_eddelbuettel.md)
-- [`topics/r_package_development.md`](../topics/r_package_development.md)
-- [`methods/rcpp.md`](../methods/rcpp.md)
+- [`years/2015.md`](../wiki/years/2015.md)
+- [`speakers/dirk_eddelbuettel.md`](../wiki/speakers/dirk_eddelbuettel.md)
+- [`topics/r_package_development.md`](../wiki/topics/r_package_development.md)
+- [`methods/rcpp.md`](../wiki/methods/rcpp.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (4/4), source=ocr(paddle)*

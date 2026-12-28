@@ -72,9 +72,9 @@ _2019 · Ilya Kipnis_
 - Defensive Asset Allocation
 
 ## See also
-- [`years/2019.md`](../years/2019.md)
-- [`speakers/ilya_kipnis.md`](../speakers/ilya_kipnis.md)
-- [`topics/tactical_asset_allocation.md`](../topics/tactical_asset_allocation.md)
+- [`years/2019.md`](../wiki/years/2019.md)
+- [`speakers/ilya_kipnis.md`](../wiki/speakers/ilya_kipnis.md)
+- [`topics/tactical_asset_allocation.md`](../wiki/topics/tactical_asset_allocation.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=33% (1/3), source=ocr(paddle)*

@@ -75,9 +75,9 @@ _2015 · Rohit Arora_
 - Estimation and decomposition of downside risk for portfolios with non-normal returns. Kris Boudt, Brian Peterson, Christophe Croux (2008), *The Journal of Risk*. <https://doi.org/10.21314/jor.2008.188> (free copy: <https://lirias.kuleuven.be/retrieve/059ab980-ab17-449a-aaa0-5a4edfd6cb9a>)
 
 ## See also
-- [`years/2015.md`](../years/2015.md)
-- [`speakers/rohit_arora.md`](../speakers/rohit_arora.md)
-- [`topics/risk_management.md`](../topics/risk_management.md)
+- [`years/2015.md`](../wiki/years/2015.md)
+- [`speakers/rohit_arora.md`](../wiki/speakers/rohit_arora.md)
+- [`topics/risk_management.md`](../wiki/topics/risk_management.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=33% (1/3), source=ocr(paddle)*

@@ -78,9 +78,9 @@ _2017 · Szilard Pafka (Epoch)_
 - http://blog.kaggle.com/2015/06/22/profiling-top-kagglers-owen-zhang-currently-1-in-the-world/
 
 ## See also
-- [`years/2017.md`](../years/2017.md)
-- [`speakers/szilard_pafka.md`](../speakers/szilard_pafka.md)
-- [`topics/big_data_analysis.md`](../topics/big_data_analysis.md)
+- [`years/2017.md`](../wiki/years/2017.md)
+- [`speakers/szilard_pafka.md`](../wiki/speakers/szilard_pafka.md)
+- [`topics/big_data_analysis.md`](../wiki/topics/big_data_analysis.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=33% (1/3), source=ocr(paddle)*

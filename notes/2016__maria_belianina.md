@@ -71,8 +71,8 @@ _2016 · Maria Belianina (Global Pre-Sales Engineering & Professional Services)_
 *(none extracted)*
 
 ## See also
-- [`years/2016.md`](../years/2016.md)
-- [`speakers/maria_belianina.md`](../speakers/maria_belianina.md)
+- [`years/2016.md`](../wiki/years/2016.md)
+- [`speakers/maria_belianina.md`](../wiki/speakers/maria_belianina.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3), source=ocr(paddle)*

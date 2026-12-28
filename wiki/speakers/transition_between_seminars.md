@@ -19,9 +19,9 @@ verified:
 5 talk(s) at OSQF.
 
 ## Talks
-- 2014 — [](../notes/2014__transition_between_seminars.md)
-- 2015 — [](../notes/2015__transition_between_seminars.md)
-- 2016 — [](../notes/2016__transition_between_seminars.md)
-- 2017 — [](../notes/2017__transition_between_seminars.md)
-- 2018 — [](../notes/2018__transition_between_seminars.md)
+- 2014 — [](../../notes/2014__transition_between_seminars.md)
+- 2015 — [](../../notes/2015__transition_between_seminars.md)
+- 2016 — [](../../notes/2016__transition_between_seminars.md)
+- 2017 — [](../../notes/2017__transition_between_seminars.md)
+- 2018 — [](../../notes/2018__transition_between_seminars.md)
 

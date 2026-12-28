@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2013 — [Efficient 'Kitchen-Sink' Forecasts for Exchange Rates](../notes/2013__jiahan_li.md)
+- 2013 — [Efficient 'Kitchen-Sink' Forecasts for Exchange Rates](../../notes/2013__jiahan_li.md)
 

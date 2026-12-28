@@ -14,8 +14,8 @@ file_url: "https://rinfinance.s3.amazonaws.com/past.rinfinance.com/agenda/2010/M
 file_local: "./_cache/files/2010/2010__belianina.pdf"
 slug: 2010__belianina
 status: archived
-tags: [osqf, 2010, belianina]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
+tags: [osqf, 2010, belianina, data_management]
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T23:02:31Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -80,8 +80,9 @@ Integration Method 2: ONETICK QUERY R FUNCTIONS
 *(none extracted)*
 
 ## See also
-- [`years/2010.md`](../years/2010.md)
-- [`speakers/belianina.md`](../speakers/belianina.md)
+- [`years/2010.md`](../wiki/years/2010.md)
+- [`speakers/belianina.md`](../wiki/speakers/belianina.md)
+- [`topics/data_management.md`](../wiki/topics/data_management.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=75% (3/4), source=ocr(paddle)*

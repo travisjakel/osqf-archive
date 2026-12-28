@@ -76,8 +76,8 @@ _2023 · Francois Cocquemas_
 - Gouk et al. (2021)
 
 ## See also
-- [`years/2023.md`](../years/2023.md)
-- [`speakers/francois_cocquemas.md`](../speakers/francois_cocquemas.md)
+- [`years/2023.md`](../wiki/years/2023.md)
+- [`speakers/francois_cocquemas.md`](../wiki/speakers/francois_cocquemas.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3), source=ocr(paddle)*

@@ -19,6 +19,6 @@ verified:
 2 talk(s) at OSQF.
 
 ## Talks
-- 2014 — [Exploring Trading System Expectation](../notes/2014__kent_hoxsey.md)
-- 2024 — [Simple R for Trading Systems](../notes/2024__kent_hoxsey.md)
+- 2014 — [Exploring Trading System Expectation](../../notes/2014__kent_hoxsey.md)
+- 2024 — [Simple R for Trading Systems](../../notes/2024__kent_hoxsey.md)
 

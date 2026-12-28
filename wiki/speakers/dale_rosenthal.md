@@ -19,9 +19,9 @@ verified:
 5 talk(s) at OSQF.
 
 ## Talks
-- 2009 — [Market Microstructure](../notes/2009__dale_rosenthal.md)
-- 2018 — [A Tour of Financial Modeling](../notes/2018__dale_rosenthal.md)
-- 2019 — [The Dark Arts of Selecting and Diagnosing Models](../notes/2019__dale_rosenthal.md)
-- 2024 — [Liquid Foreign Exchange Factors](../notes/2024__dale_rosenthal.md)
-- 2025 — [Analyzing Illiquid and Opaque Returns](../notes/2025__dale_rosenthal.md)
+- 2009 — [Market Microstructure](../../notes/2009__dale_rosenthal.md)
+- 2018 — [A Tour of Financial Modeling](../../notes/2018__dale_rosenthal.md)
+- 2019 — [The Dark Arts of Selecting and Diagnosing Models](../../notes/2019__dale_rosenthal.md)
+- 2024 — [Liquid Foreign Exchange Factors](../../notes/2024__dale_rosenthal.md)
+- 2025 — [Analyzing Illiquid and Opaque Returns](../../notes/2025__dale_rosenthal.md)
 

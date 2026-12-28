@@ -73,8 +73,8 @@ _2012 · Weylandt (Princeton University, GSOC 2012)_
 - Roger D. Peng, Douglas Bates, and Brian D. Ripley (2004)
 
 ## See also
-- [`years/2012.md`](../years/2012.md)
-- [`speakers/weylandt.md`](../speakers/weylandt.md)
+- [`years/2012.md`](../wiki/years/2012.md)
+- [`speakers/weylandt.md`](../wiki/speakers/weylandt.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*

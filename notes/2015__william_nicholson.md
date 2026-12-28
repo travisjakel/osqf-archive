@@ -77,9 +77,9 @@ _2015 · William Nicholson (Cornell University)_
 - High Dimensional Forecasting via Interpretable Vector Autoregression. William B. Nicholson, Ines Wilms, Jacob Bien et al. (2014), *arXiv*. <https://arxiv.org/abs/1412.5250> (free copy: <https://arxiv.org/abs/1412.5250>)
 
 ## See also
-- [`years/2015.md`](../years/2015.md)
-- [`speakers/william_nicholson.md`](../speakers/william_nicholson.md)
-- [`methods/group_lasso.md`](../methods/group_lasso.md)
+- [`years/2015.md`](../wiki/years/2015.md)
+- [`speakers/william_nicholson.md`](../wiki/speakers/william_nicholson.md)
+- [`methods/group_lasso.md`](../wiki/methods/group_lasso.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3)*

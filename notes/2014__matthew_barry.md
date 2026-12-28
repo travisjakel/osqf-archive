@@ -14,8 +14,8 @@ file_url: "https://rinfinance.s3.amazonaws.com/past.rinfinance.com/agenda/2014/t
 file_local: "./_cache/files/2014/2014__matthew_barry.pdf"
 slug: 2014__matthew_barry
 status: archived
-tags: [osqf, 2014, matthew_barry]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
+tags: [osqf, 2014, matthew_barry, backtest_overfitting]
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T23:02:31Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -87,8 +87,9 @@ _2014 · Matthew Barry (Slipstream Advisors LLC)_
 - The Probability of Backtest Overfitting. David H. Bailey, Jonathan Borwein, Marcos López de Prado et al. (2013). <https://doi.org/10.2139/ssrn.2326253>
 
 ## See also
-- [`years/2014.md`](../years/2014.md)
-- [`speakers/matthew_barry.md`](../speakers/matthew_barry.md)
+- [`years/2014.md`](../wiki/years/2014.md)
+- [`speakers/matthew_barry.md`](../wiki/speakers/matthew_barry.md)
+- [`topics/backtest_overfitting.md`](../wiki/topics/backtest_overfitting.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=33% (1/3), source=ocr(paddle)*

@@ -90,8 +90,8 @@ _2023 · Cyril De Lavergne (The Hong Kong University of Science and Technology)_
 - Lima et al. (2020)
 
 ## See also
-- [`years/2023.md`](../years/2023.md)
-- [`speakers/cyril_de_lavergne.md`](../speakers/cyril_de_lavergne.md)
+- [`years/2023.md`](../wiki/years/2023.md)
+- [`speakers/cyril_de_lavergne.md`](../wiki/speakers/cyril_de_lavergne.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=25% (1/4)*

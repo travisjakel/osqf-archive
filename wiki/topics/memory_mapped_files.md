@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this topic.
 
 ## Talks
-- 2010 — Ryan — [Databasing without the Database: The indexing package](../notes/2010__ryan_2.md)
-- 2012 — Ryan — [Market Scale Data: An Author-led Tour of xts, xtime, mmap, indexing, and More](../notes/2012__ryan.md)
+- 2010 — Ryan — [Databasing without the Database: The indexing package](../../notes/2010__ryan_2.md)
+- 2012 — Ryan — [Market Scale Data: An Author-led Tour of xts, xtime, mmap, indexing, and More](../../notes/2012__ryan.md)
 

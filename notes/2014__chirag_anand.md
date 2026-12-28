@@ -70,9 +70,9 @@ _2014 · Chirag Anand (Finance Research Group, Indira Gandhi Institute of Develo
 - Patnaik, Singh and Shah (2013)
 
 ## See also
-- [`years/2014.md`](../years/2014.md)
-- [`speakers/chirag_anand.md`](../speakers/chirag_anand.md)
-- [`topics/event_study_analysis.md`](../topics/event_study_analysis.md)
+- [`years/2014.md`](../wiki/years/2014.md)
+- [`speakers/chirag_anand.md`](../wiki/speakers/chirag_anand.md)
+- [`topics/event_study_analysis.md`](../wiki/topics/event_study_analysis.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*

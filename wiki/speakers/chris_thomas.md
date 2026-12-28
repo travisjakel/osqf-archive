@@ -19,6 +19,6 @@ verified:
 2 talk(s) at OSQF.
 
 ## Talks
-- 2022 — [Pricing Copper Better Than Bloomberg: Better than KOSPI Levels?](../notes/2022__chris_thomas.md)
-- 2024 — [Commodities and Rowdy Chatter](../notes/2024__chris_thomas.md)
+- 2022 — [Pricing Copper Better Than Bloomberg: Better than KOSPI Levels?](../../notes/2022__chris_thomas.md)
+- 2024 — [Commodities and Rowdy Chatter](../../notes/2024__chris_thomas.md)
 

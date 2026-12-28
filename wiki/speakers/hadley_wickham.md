@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2015 — [Data ingest in R](../notes/2015__hadley_wickham.md)
+- 2015 — [Data ingest in R](../../notes/2015__hadley_wickham.md)
 

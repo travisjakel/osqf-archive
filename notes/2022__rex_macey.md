@@ -67,9 +67,9 @@ _2022 · Rex Macey_
 - Harry Markowitz quote
 
 ## See also
-- [`years/2022.md`](../years/2022.md)
-- [`speakers/rex_macey.md`](../speakers/rex_macey.md)
-- [`methods/linear_programming_lp.md`](../methods/linear_programming_lp.md)
+- [`years/2022.md`](../wiki/years/2022.md)
+- [`speakers/rex_macey.md`](../wiki/speakers/rex_macey.md)
+- [`methods/linear_programming_lp.md`](../wiki/methods/linear_programming_lp.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*

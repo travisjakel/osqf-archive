@@ -19,7 +19,7 @@ verified:
 3 talk(s) at OSQF.
 
 ## Talks
-- 2009 — [R tools for Portfolio Optimization](../notes/2009__guy_yollin.md)
-- 2015 — [Fundamental Factor Model DataBrowser using Tableau and R](../notes/2015__guy_yollin.md)
-- 2015 — [Getting Started with Quantstrat](../notes/2015__guy_yollin_2.md)
+- 2009 — [R tools for Portfolio Optimization](../../notes/2009__guy_yollin.md)
+- 2015 — [Fundamental Factor Model DataBrowser using Tableau and R](../../notes/2015__guy_yollin.md)
+- 2015 — [Getting Started with Quantstrat](../../notes/2015__guy_yollin_2.md)
 

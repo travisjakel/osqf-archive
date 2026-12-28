@@ -93,9 +93,9 @@ _2023 · Jay Panchal_
 - Portfolio Optimization of 40 Stocks Using the DWave Quantum Annealer. Jeffrey Cohen, Alex Khan, Clark Alexander (2020), *arXiv*. <https://arxiv.org/abs/2007.01430> (free copy: <https://arxiv.org/abs/2007.01430>)
 
 ## See also
-- [`years/2023.md`](../years/2023.md)
-- [`speakers/jay_panchal.md`](../speakers/jay_panchal.md)
-- [`methods/variational_quantum_eigensolver_vqe.md`](../methods/variational_quantum_eigensolver_vqe.md)
+- [`years/2023.md`](../wiki/years/2023.md)
+- [`speakers/jay_panchal.md`](../wiki/speakers/jay_panchal.md)
+- [`methods/variational_quantum_eigensolver_vqe.md`](../wiki/methods/variational_quantum_eigensolver_vqe.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (4/4), source=ocr(paddle)*

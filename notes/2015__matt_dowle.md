@@ -78,9 +78,9 @@ _2015 · Matt Dowle (H2O.ai Machine Intelligence)_
 - Arun Srinivasan implemented forder() in data.table entirely in C
 
 ## See also
-- [`years/2015.md`](../years/2015.md)
-- [`speakers/matt_dowle.md`](../speakers/matt_dowle.md)
-- [`methods/fast_aggregation.md`](../methods/fast_aggregation.md)
+- [`years/2015.md`](../wiki/years/2015.md)
+- [`speakers/matt_dowle.md`](../wiki/speakers/matt_dowle.md)
+- [`methods/fast_aggregation.md`](../wiki/methods/fast_aggregation.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*

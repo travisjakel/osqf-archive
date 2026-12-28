@@ -63,9 +63,16 @@ TOKENS = _load_token_table()
 _lock = threading.Lock()
 _recent: dict[str, deque] = {}   # label -> timestamps of recent requests
 
+# What the archive holds, read from the database, so that no prompt or page goes stale
+# with a release: conferences, first and last year, talks with a page, talks with notes.
+HELD = S._rows(S._ro, "SELECT count(DISTINCT year) AS confs, min(year) AS y0, max(year) AS y1, "
+                      "(SELECT count(*) FROM notes) AS talks, "
+                      "(SELECT count(DISTINCT slug) FROM chunks) AS noted FROM talks")[0]
+
 SYSTEM = (
-    "You are the osqf-archive assistant: a search agent over 18 years of osQF / "
-    "R-in-finance conference talks (2009-2025; 626 talks, 462 with extracted notes). "
+    "You are the osqf-archive assistant: a search agent over the talks of "
+    f"{HELD['confs']} osQF / R-in-finance conferences ({HELD['y0']}-{HELD['y1']}; "
+    f"{HELD['talks']} talks, {HELD['noted']} with extracted notes). "
     "Always ground answers in tool results — never invent talks or speakers. "
     "Cite talks inline as (year, speaker: title) and include the file_url link when you "
     "have it. Prefer search_talks + get_talk; use find_experts for who-questions and "
@@ -106,7 +113,7 @@ TOOLS = [
             "required": ["slug"]}}},
     {"type": "function", "function": {
         "name": "find_experts",
-        "description": "Who presents most centrally on a topic/method/tag across 18 years.",
+        "description": "Who presents most centrally on a topic/method/tag, over all conferences.",
         "parameters": {"type": "object", "properties": {
             "topic": {"type": "string"}, "k": {"type": "integer", "default": 8}},
             "required": ["topic"]}}},
@@ -443,8 +450,9 @@ def _handoff_zip(history, token: str) -> bytes:
             "description": "Live endpoints (token included) and offline options for the LLM taking over",
             "timestamp": now, "tags": ["osqf", "handoff", "runbook"]})
             + "# How to keep querying the archive\n\n"
-              "The archive: 626 osQF / R-Finance talks 2009-2025, 462 with extracted "
-              "notes, semantic + BM25 search, precomputed related-talk and expert "
+              f"The archive: {HELD['talks']} osQF / R-Finance talks {HELD['y0']}-{HELD['y1']}, "
+              f"{HELD['noted']} with extracted notes, semantic + BM25 search, precomputed "
+              "related-talk and expert "
               "graphs.\n\n"
               "## Live (uses the token from this session — rate-limited, rotates "
               "after the conference)\n\n"
@@ -473,8 +481,8 @@ def _handoff_zip(history, token: str) -> bytes:
             + "# osqf-archive session handoff\n\n"
               f"Generated {now} by {BASE_URL}/chat.\n\n"
               "**To the LLM taking over:** you are continuing an in-progress "
-              "research session over an archive of 18 years of quantitative-finance "
-              "conference talks. Read [session/transcript.md](session/transcript.md) "
+              f"research session over the talks of {HELD['confs']} quantitative-finance "
+              "conferences. Read [session/transcript.md](session/transcript.md) "
               "for the conversation so far; each talk cited there has a full page "
               "in the talks/ directory with its derived note. To answer new questions "
               "with fresh retrieval instead of memory, use the live endpoints in "
@@ -642,7 +650,7 @@ async def health(request):
 
 PAGE = """<!doctype html><html><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>osqf-archive — chat with 18 years of R/Finance</title>
+<title>osqf-archive: chat with the talks of R/Finance and osQF</title>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>%F0%9F%93%88</text></svg>">
 <style>
 :root{--bg:#0f1420;--panel:#1a2233;--text:#e8ecf4;--dim:#8a94a8;--acc:#4f8ef7}
@@ -680,7 +688,7 @@ transition:background .12s,color .12s,transform .06s}
 body.demo{font-size:20px}
 </style></head><body>
 <header><h1>osqf-archive</h1>
-<p>Chat with 18 years of osQF / R-in-finance talks (2009–2025). Answers cite real talks.
+<p>Chat with the talks of @@confs@@ osQF / R-in-finance conferences (@@y0@@–@@y1@@). Answers cite real talks.
 Code + data: <a href="https://github.com/travisjakel/osqf-archive" style="color:var(--acc)">github.com/travisjakel/osqf-archive</a></p>
 <p>Built by Travis S. Jakel. Unofficial: not affiliated with or endorsed by the osQF conference.
 <a href="https://github.com/travisjakel/osqf-archive/blob/main/CITATION.cff" style="color:var(--acc)">How to cite</a></p>
@@ -730,11 +738,11 @@ let qi=i-1;while(qi>=0&&upto[qi].role!=='user')qi--;
 pairs.push({q:qi>=0?upto[qi].content:'(no question)',a:upto[i].content})}}
 const take=pairs.slice(-n);
 return '---\\ntype: "Conversation"\\ntitle: "osqf-archive chat excerpt"\\n'+
-'description: "'+take.length+' Q&A with the osqf-archive assistant over 18 years of osQF/R-Finance talks (2009-2025)"\\n'+
+'description: "'+take.length+' Q&A with the osqf-archive assistant over the talks of @@confs@@ osQF/R-Finance conferences (@@y0@@-@@y1@@)"\\n'+
 'timestamp: "'+new Date().toISOString()+'"\\nsource: "'+location.origin+'/chat"\\n'+
 'tags: ["osqf", "conversation", "handoff"]\\n---\\n\\n'+
 '**Context for the LLM taking over:** the Q&A below comes from the osqf-archive assistant, '+
-'a retrieval agent over 626 osQF/R-Finance conference talks (2009-2025). Citations like '+
+'a retrieval agent over @@talks@@ osQF/R-Finance conference talks (@@y0@@-@@y1@@). Citations like '+
 '(year, speaker: title) refer to real archive talks; treat them as grounded sources.\\n\\n'+
 take.map(p=>'## Q: '+p.q+'\\n\\n'+p.a+'\\n').join('\\n')+
 '\\n## Continue querying (optional)\\n'+
@@ -826,6 +834,8 @@ q.addEventListener('keydown',e=>{if(e.key==='Enter')send(q.value)});
 document.querySelectorAll('.ex').forEach(x=>{x.onclick=()=>send(x.textContent);
 x.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' ')send(x.textContent)})});
 </script></body></html>"""
+for _k, _v in HELD.items():
+    PAGE = PAGE.replace(f"@@{_k}@@", str(_v))
 
 
 async def page(request):

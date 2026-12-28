@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2012 — [Large-Scale, Computationally Intensive Forecasting in R](../notes/2012__rohani.md)
+- 2012 — [Large-Scale, Computationally Intensive Forecasting in R](../../notes/2012__rohani.md)
 

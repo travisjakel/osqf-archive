@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this topic.
 
 ## Talks
-- 2017 — Maisa Aniceto — [Machine Learning and the Analysis of Consumer Lending](../notes/2017__maisa_aniceto.md)
-- 2019 — Smitha Shivakumar — [R-view on Prepayment and Interest rate risk in MBS](../notes/2019__smitha_shivakumar.md)
+- 2017 — Maisa Aniceto — [Machine Learning and the Analysis of Consumer Lending](../../notes/2017__maisa_aniceto.md)
+- 2019 — Smitha Shivakumar — [R-view on Prepayment and Interest rate risk in MBS](../../notes/2019__smitha_shivakumar.md)
 

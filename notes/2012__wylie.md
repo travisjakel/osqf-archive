@@ -71,10 +71,10 @@ _2012 · Wylie (OpenGamma)_
 *(none extracted)*
 
 ## See also
-- [`years/2012.md`](../years/2012.md)
-- [`speakers/wylie.md`](../speakers/wylie.md)
-- [`topics/risk_management.md`](../topics/risk_management.md)
-- [`methods/scenario_analysis.md`](../methods/scenario_analysis.md)
+- [`years/2012.md`](../wiki/years/2012.md)
+- [`speakers/wylie.md`](../wiki/speakers/wylie.md)
+- [`topics/risk_management.md`](../wiki/topics/risk_management.md)
+- [`methods/scenario_analysis.md`](../wiki/methods/scenario_analysis.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3), source=ocr(paddle)*

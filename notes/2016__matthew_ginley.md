@@ -79,8 +79,8 @@ _2016 · Matthew Ginley_
 - Implied Volatility of Leveraged ETF Options. Tim Leung, Ronnie Sircar (2014), *Applied Mathematical Finance*. <https://doi.org/10.1080/1350486x.2014.975825> (free copy: <https://doi.org/10.2139/ssrn.2164518>)
 
 ## See also
-- [`years/2016.md`](../years/2016.md)
-- [`speakers/matthew_ginley.md`](../speakers/matthew_ginley.md)
+- [`years/2016.md`](../wiki/years/2016.md)
+- [`speakers/matthew_ginley.md`](../wiki/speakers/matthew_ginley.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=33% (1/3), source=ocr(paddle)*

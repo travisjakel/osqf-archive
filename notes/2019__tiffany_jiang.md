@@ -79,9 +79,9 @@ _2019 · Tiffany Jiang (University of California, Davis)_
 - Routledge, Sacchetto, and Smith (2017)
 
 ## See also
-- [`years/2019.md`](../years/2019.md)
-- [`speakers/tiffany_jiang.md`](../speakers/tiffany_jiang.md)
-- [`methods/lasso.md`](../methods/lasso.md)
+- [`years/2019.md`](../wiki/years/2019.md)
+- [`speakers/tiffany_jiang.md`](../wiki/speakers/tiffany_jiang.md)
+- [`methods/lasso.md`](../wiki/methods/lasso.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3)*

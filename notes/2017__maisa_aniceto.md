@@ -72,9 +72,9 @@ _2017 · Maisa Aniceto (University of Brasilia, Brazil)_
 - Lin, 2012
 
 ## See also
-- [`years/2017.md`](../years/2017.md)
-- [`speakers/maisa_aniceto.md`](../speakers/maisa_aniceto.md)
-- [`topics/credit_risk_analysis.md`](../topics/credit_risk_analysis.md)
+- [`years/2017.md`](../wiki/years/2017.md)
+- [`speakers/maisa_aniceto.md`](../wiki/speakers/maisa_aniceto.md)
+- [`topics/credit_risk_analysis.md`](../wiki/topics/credit_risk_analysis.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3)*

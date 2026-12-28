@@ -80,8 +80,8 @@ _2016 · Doug Martin (University of Washington)_
 - The Fundamental Law of Active Management: Redux. Zhuanxin Ding, Doug Martin (2015), *SSRN Electronic Journal*. <https://doi.org/10.2139/ssrn.2730434> (free copy: <https://www.sciencedirect.com/science/article/pii/S0927539817300543/pdf>)
 
 ## See also
-- [`years/2016.md`](../years/2016.md)
-- [`speakers/doug_martin.md`](../speakers/doug_martin.md)
+- [`years/2016.md`](../wiki/years/2016.md)
+- [`speakers/doug_martin.md`](../wiki/speakers/doug_martin.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=33% (1/3), source=ocr(paddle)*

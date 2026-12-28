@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this topic.
 
 ## Talks
-- 2018 — Luis Damiano — [Hierarchical Hidden Markov Models in High-Frequency Stock Markets](../notes/2018__luis_damiano.md)
-- 2018 — Che Guan — [Machine Learning Application in Digital Currency Price Prediction](../notes/2018__che_guan.md)
+- 2018 — Luis Damiano — [Hierarchical Hidden Markov Models in High-Frequency Stock Markets](../../notes/2018__luis_damiano.md)
+- 2018 — Che Guan — [Machine Learning Application in Digital Currency Price Prediction](../../notes/2018__che_guan.md)
 

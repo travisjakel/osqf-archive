@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2011 — [Evaluating the Effect of FINRA's New Circuit Breaker Regulation](../notes/2011__kane.md)
+- 2011 — [Evaluating the Effect of FINRA's New Circuit Breaker Regulation](../../notes/2011__kane.md)
 

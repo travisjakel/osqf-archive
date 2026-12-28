@@ -74,8 +74,8 @@ _2013 · Matthew Dowle_
 - http://datatable.r-forge.r-project.org/
 
 ## See also
-- [`years/2013.md`](../years/2013.md)
-- [`speakers/matthew_dowle.md`](../speakers/matthew_dowle.md)
+- [`years/2013.md`](../wiki/years/2013.md)
+- [`speakers/matthew_dowle.md`](../wiki/speakers/matthew_dowle.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3), source=ocr(paddle)*

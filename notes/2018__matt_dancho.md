@@ -95,9 +95,9 @@ Parallel Iteration
 - http://www.business-science.io/business-science-labs/2018/05/31/backtesting- quantopian-zipline-tibbletime-furrr-flyingfox.html
 
 ## See also
-- [`years/2018.md`](../years/2018.md)
-- [`speakers/matt_dancho.md`](../speakers/matt_dancho.md)
-- [`topics/time_series_analysis.md`](../topics/time_series_analysis.md)
+- [`years/2018.md`](../wiki/years/2018.md)
+- [`speakers/matt_dancho.md`](../wiki/speakers/matt_dancho.md)
+- [`topics/time_series_analysis.md`](../wiki/topics/time_series_analysis.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3), source=ocr(paddle)*

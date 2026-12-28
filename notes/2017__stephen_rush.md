@@ -77,10 +77,10 @@ _2017 · Stephen Rush (Bowling Green State University)_
 *(none extracted)*
 
 ## See also
-- [`years/2017.md`](../years/2017.md)
-- [`speakers/stephen_rush.md`](../speakers/stephen_rush.md)
-- [`topics/adverse_selection.md`](../topics/adverse_selection.md)
-- [`methods/regression_analysis.md`](../methods/regression_analysis.md)
+- [`years/2017.md`](../wiki/years/2017.md)
+- [`speakers/stephen_rush.md`](../wiki/speakers/stephen_rush.md)
+- [`topics/adverse_selection.md`](../wiki/topics/adverse_selection.md)
+- [`methods/regression_analysis.md`](../wiki/methods/regression_analysis.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=60% (3/5)*

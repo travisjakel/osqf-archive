@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this topic.
 
 ## Talks
-- 2012 — Blair Hull — [Examining the Revolution: How Technology is Changing the Trading Landscape](../notes/2012__blair_hull.md)
-- 2014 — Vyacheslav Arbuzov — [Microstructure of Fin. Markets. HFT, Regulation and Structural Changes](../notes/2014__vyacheslav_arbuzov.md)
+- 2012 — Blair Hull — [Examining the Revolution: How Technology is Changing the Trading Landscape](../../notes/2012__blair_hull.md)
+- 2014 — Vyacheslav Arbuzov — [Microstructure of Fin. Markets. HFT, Regulation and Structural Changes](../../notes/2014__vyacheslav_arbuzov.md)
 

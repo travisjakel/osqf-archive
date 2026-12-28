@@ -77,9 +77,9 @@ _2023 · Paul Laux (University of Delaware, Department of Finance and Institute 
 - Ilmanen Israel Lee Moskowitz Thapor (J of Investment Management, 2021)
 
 ## See also
-- [`years/2023.md`](../years/2023.md)
-- [`speakers/paul_laux.md`](../speakers/paul_laux.md)
-- [`methods/random_forest.md`](../methods/random_forest.md)
+- [`years/2023.md`](../wiki/years/2023.md)
+- [`speakers/paul_laux.md`](../wiki/speakers/paul_laux.md)
+- [`methods/random_forest.md`](../wiki/methods/random_forest.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=75% (3/4), source=ocr(paddle)*

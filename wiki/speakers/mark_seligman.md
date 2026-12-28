@@ -19,6 +19,6 @@ verified:
 2 talk(s) at OSQF.
 
 ## Talks
-- 2015 — [The Arborist a High-Performance Random Forest Implementation](../notes/2015__mark_seligman.md)
-- 2016 — [Controlling for Monotonicity in Random Forest Regressors](../notes/2016__mark_seligman.md)
+- 2015 — [The Arborist a High-Performance Random Forest Implementation](../../notes/2015__mark_seligman.md)
+- 2016 — [Controlling for Monotonicity in Random Forest Regressors](../../notes/2016__mark_seligman.md)
 

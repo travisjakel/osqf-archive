@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2017 — [Zero-Revelation RegTech: Detecting Risk through Linguistic Analysis of Corporate Emails and News](../notes/2017__seoyoung_kim.md)
+- 2017 — [Zero-Revelation RegTech: Detecting Risk through Linguistic Analysis of Corporate Emails and News](../../notes/2017__seoyoung_kim.md)
 

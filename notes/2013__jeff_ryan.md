@@ -72,8 +72,8 @@ _2013 · Jeff Ryan (Lemnica)_
 *(none extracted)*
 
 ## See also
-- [`years/2013.md`](../years/2013.md)
-- [`speakers/jeff_ryan.md`](../speakers/jeff_ryan.md)
+- [`years/2013.md`](../wiki/years/2013.md)
+- [`speakers/jeff_ryan.md`](../wiki/speakers/jeff_ryan.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=33% (1/3)*

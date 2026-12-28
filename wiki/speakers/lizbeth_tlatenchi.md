@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2023 — [Emerging Markets: The Relationship Between Corruption and Governance Practices](../notes/2023__lizbeth_tlatenchi.md)
+- 2023 — [Emerging Markets: The Relationship Between Corruption and Governance Practices](../../notes/2023__lizbeth_tlatenchi.md)
 

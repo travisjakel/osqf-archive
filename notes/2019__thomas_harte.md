@@ -73,9 +73,9 @@ _2019 · Thomas Harte (pe-analytics.io, University of Passau, Germany)_
 - Andrieu et al., 2010
 
 ## See also
-- [`years/2019.md`](../years/2019.md)
-- [`speakers/thomas_harte.md`](../speakers/thomas_harte.md)
-- [`methods/stochastic_differential_equations_sdes.md`](../methods/stochastic_differential_equations_sdes.md)
+- [`years/2019.md`](../wiki/years/2019.md)
+- [`speakers/thomas_harte.md`](../wiki/speakers/thomas_harte.md)
+- [`methods/stochastic_differential_equations_sdes.md`](../wiki/methods/stochastic_differential_equations_sdes.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*

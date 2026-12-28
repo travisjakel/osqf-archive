@@ -80,8 +80,8 @@ _2016 · Piotr Orłowski (University of Lugano and Swiss Finance Institute)_
 - Time-varying jump tails. Tim Bollerslev, Viktor Todorov (2014), *Journal of Econometrics*. <https://doi.org/10.1016/j.jeconom.2014.05.007>
 
 ## See also
-- [`years/2016.md`](../years/2016.md)
-- [`speakers/piotr_orlowski.md`](../speakers/piotr_orlowski.md)
+- [`years/2016.md`](../wiki/years/2016.md)
+- [`speakers/piotr_orlowski.md`](../wiki/speakers/piotr_orlowski.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*

@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2012 — [News Sentiment Analysis Using R to Predict Stock Market Data](../notes/2012__nagar.md)
+- 2012 — [News Sentiment Analysis Using R to Predict Stock Market Data](../../notes/2012__nagar.md)
 

@@ -76,8 +76,8 @@ _2011 · Belianina (Pre-Sales Engineering Support, OneTick)_
 *(none extracted)*
 
 ## See also
-- [`years/2011.md`](../years/2011.md)
-- [`speakers/belianina.md`](../speakers/belianina.md)
+- [`years/2011.md`](../wiki/years/2011.md)
+- [`speakers/belianina.md`](../wiki/speakers/belianina.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*

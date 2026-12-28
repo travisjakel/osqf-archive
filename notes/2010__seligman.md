@@ -14,8 +14,8 @@ file_url: "https://rinfinance.s3.amazonaws.com/past.rinfinance.com/agenda/2010/M
 file_local: "./_cache/files/2010/2010__seligman.pdf"
 slug: 2010__seligman
 status: archived
-tags: [osqf, 2010, seligman]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
+tags: [osqf, 2010, seligman, cuda]
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T23:02:31Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -80,8 +80,9 @@ _2010 · Seligman (Rapid Biologics)_
 - Bioinformatics, 2010 26(1):134–135
 
 ## See also
-- [`years/2010.md`](../years/2010.md)
-- [`speakers/seligman.md`](../speakers/seligman.md)
+- [`years/2010.md`](../wiki/years/2010.md)
+- [`speakers/seligman.md`](../wiki/speakers/seligman.md)
+- [`methods/cuda.md`](../wiki/methods/cuda.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (4/4)*

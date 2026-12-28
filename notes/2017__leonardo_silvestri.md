@@ -73,8 +73,8 @@ _2017 · Leonardo Silvestri_
 *(none extracted)*
 
 ## See also
-- [`years/2017.md`](../years/2017.md)
-- [`speakers/leonardo_silvestri.md`](../speakers/leonardo_silvestri.md)
+- [`years/2017.md`](../wiki/years/2017.md)
+- [`speakers/leonardo_silvestri.md`](../wiki/speakers/leonardo_silvestri.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (4/4), source=ocr(paddle)*

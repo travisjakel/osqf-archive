@@ -76,9 +76,9 @@ _2015 · Steven Pav (Cerebellum Capital)_
 - Bounds on Portfolio Quality. Steven E. Pav (2014), *arXiv*. <https://arxiv.org/abs/1409.5936> (free copy: <https://arxiv.org/abs/1409.5936>)
 
 ## See also
-- [`years/2015.md`](../years/2015.md)
-- [`speakers/steven_pav.md`](../speakers/steven_pav.md)
-- [`topics/portfolio_optimization.md`](../topics/portfolio_optimization.md)
+- [`years/2015.md`](../wiki/years/2015.md)
+- [`speakers/steven_pav.md`](../wiki/speakers/steven_pav.md)
+- [`topics/portfolio_optimization.md`](../wiki/topics/portfolio_optimization.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=33% (1/3)*

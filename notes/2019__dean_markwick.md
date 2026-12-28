@@ -76,9 +76,9 @@ _2019 · Dean Markwick_
 - Rambaldi et al (2015)
 
 ## See also
-- [`years/2019.md`](../years/2019.md)
-- [`speakers/dean_markwick.md`](../speakers/dean_markwick.md)
-- [`topics/hawkes_processes.md`](../topics/hawkes_processes.md)
+- [`years/2019.md`](../wiki/years/2019.md)
+- [`speakers/dean_markwick.md`](../wiki/speakers/dean_markwick.md)
+- [`topics/hawkes_processes.md`](../wiki/topics/hawkes_processes.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=0% (0/3), source=ocr(paddle)*

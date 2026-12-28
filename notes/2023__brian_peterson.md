@@ -93,8 +93,8 @@ _2023 · Brian Peterson_
 - acebayes: An R Package for Bayesian Optimal Design of Experiments via Approximate Coordinate Exchange. Antony M. Overstall, David C. Woods, Maria Adamou (2020), *Journal of Statistical Software*. <https://doi.org/10.18637/jss.v095.i13>
 
 ## See also
-- [`years/2023.md`](../years/2023.md)
-- [`speakers/brian_peterson.md`](../speakers/brian_peterson.md)
+- [`years/2023.md`](../wiki/years/2023.md)
+- [`speakers/brian_peterson.md`](../wiki/speakers/brian_peterson.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (4/4), source=ocr(paddle)*

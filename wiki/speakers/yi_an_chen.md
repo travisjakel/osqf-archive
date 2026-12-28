@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2014 — [Estimating Factor Models and Managing Risk with FactorAnalytics](../notes/2014__yi_an_chen.md)
+- 2014 — [Estimating Factor Models and Managing Risk with FactorAnalytics](../../notes/2014__yi_an_chen.md)
 

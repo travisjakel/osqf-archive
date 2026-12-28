@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2010 — [Statistical Finance for Investors Unfamiliar with Quantitative Methods](../notes/2010__christou_and_diez.md)
+- 2010 — [Statistical Finance for Investors Unfamiliar with Quantitative Methods](../../notes/2010__christou_and_diez.md)
 

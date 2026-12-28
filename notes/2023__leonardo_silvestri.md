@@ -73,9 +73,9 @@ _2023 · Leonardo Silvestri_
 *(none extracted)*
 
 ## See also
-- [`years/2023.md`](../years/2023.md)
-- [`speakers/leonardo_silvestri.md`](../speakers/leonardo_silvestri.md)
-- [`topics/time_series_data_handling.md`](../topics/time_series_data_handling.md)
+- [`years/2023.md`](../wiki/years/2023.md)
+- [`speakers/leonardo_silvestri.md`](../wiki/speakers/leonardo_silvestri.md)
+- [`topics/time_series_data_handling.md`](../wiki/topics/time_series_data_handling.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*

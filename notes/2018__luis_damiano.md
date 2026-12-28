@@ -83,8 +83,8 @@ _2018 · Luis Damiano_
 - The Volume Clock: Insights into the High-Frequency Paradigm. David Easley, Marcos M. López de Prado, Maureen O’Hara (2012), *The Journal of Portfolio Management*. <https://doi.org/10.3905/jpm.2012.39.1.019> (free copy: <https://doi.org/10.2139/ssrn.2034858>)
 
 ## See also
-- [`years/2018.md`](../years/2018.md)
-- [`speakers/luis_damiano.md`](../speakers/luis_damiano.md)
+- [`years/2018.md`](../wiki/years/2018.md)
+- [`speakers/luis_damiano.md`](../wiki/speakers/luis_damiano.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=50% (2/4)*

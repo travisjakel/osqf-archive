@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2019 — [Sponsor Introduction](../notes/2019__peter_carl.md)
+- 2019 — [Sponsor Introduction](../../notes/2019__peter_carl.md)
 

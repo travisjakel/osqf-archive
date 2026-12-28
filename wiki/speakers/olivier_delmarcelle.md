@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2023 — [News-based Factor Zoo for Portfolio Management](../notes/2023__olivier_delmarcelle.md)
+- 2023 — [News-based Factor Zoo for Portfolio Management](../../notes/2023__olivier_delmarcelle.md)
 

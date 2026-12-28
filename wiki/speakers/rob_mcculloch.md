@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2012 — [Cholesky Stochastic Volatility](../notes/2012__rob_mcculloch.md)
+- 2012 — [Cholesky Stochastic Volatility](../../notes/2012__rob_mcculloch.md)
 

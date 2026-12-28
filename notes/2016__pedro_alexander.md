@@ -87,9 +87,9 @@ _2016 · Pedro Alexander (University of Brasília, Brazil)_
 - Emir, S., Dinçer, H., & Timor, M. (2012)
 
 ## See also
-- [`years/2016.md`](../years/2016.md)
-- [`speakers/pedro_alexander.md`](../speakers/pedro_alexander.md)
-- [`topics/portfolio_optimization.md`](../topics/portfolio_optimization.md)
+- [`years/2016.md`](../wiki/years/2016.md)
+- [`speakers/pedro_alexander.md`](../wiki/speakers/pedro_alexander.md)
+- [`topics/portfolio_optimization.md`](../wiki/topics/portfolio_optimization.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=50% (2/4), source=ocr(paddle)*

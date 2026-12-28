@@ -78,9 +78,9 @@ _2022 · Eden Luvishis and Leonid Maksymenko (Stevens Institute of Technology)_
 - Molnar (2020)
 
 ## See also
-- [`years/2022.md`](../years/2022.md)
-- [`speakers/eden_luvishis_and_leonid_maksymenko.md`](../speakers/eden_luvishis_and_leonid_maksymenko.md)
-- [`topics/financial_risk_management.md`](../topics/financial_risk_management.md)
+- [`years/2022.md`](../wiki/years/2022.md)
+- [`speakers/eden_luvishis_and_leonid_maksymenko.md`](../wiki/speakers/eden_luvishis_and_leonid_maksymenko.md)
+- [`topics/financial_risk_management.md`](../wiki/topics/financial_risk_management.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=25% (1/4)*

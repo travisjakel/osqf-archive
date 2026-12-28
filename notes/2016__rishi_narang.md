@@ -69,9 +69,9 @@ _2016 · Rishi Narang (T2AM)_
 - Balasz Kegl
 
 ## See also
-- [`years/2016.md`](../years/2016.md)
-- [`speakers/rishi_narang.md`](../speakers/rishi_narang.md)
-- [`topics/machine_learning_finance.md`](../topics/machine_learning_finance.md)
+- [`years/2016.md`](../wiki/years/2016.md)
+- [`speakers/rishi_narang.md`](../wiki/speakers/rishi_narang.md)
+- [`topics/machine_learning_finance.md`](../wiki/topics/machine_learning_finance.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=33% (1/3), source=ocr(paddle)*

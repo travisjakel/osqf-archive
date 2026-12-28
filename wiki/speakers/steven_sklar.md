@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2025 — [The Future of Fast Databases: Lessons from a Decade of QuestDB](../notes/2025__steven_sklar.md)
+- 2025 — [The Future of Fast Databases: Lessons from a Decade of QuestDB](../../notes/2025__steven_sklar.md)
 

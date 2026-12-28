@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this topic.
 
 ## Talks
-- 2014 — Stephen Rush — [Twenty Years of VPIN](../notes/2014__stephen_rush.md)
-- 2015 — Rohini Grover — [The informational role of algorithmic traders in the option market](../notes/2015__rohini_grover.md)
+- 2014 — Stephen Rush — [Twenty Years of VPIN](../../notes/2014__stephen_rush.md)
+- 2015 — Rohini Grover — [The informational role of algorithmic traders in the option market](../../notes/2015__rohini_grover.md)
 

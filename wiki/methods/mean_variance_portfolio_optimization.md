@@ -19,7 +19,7 @@ verified:
 3 talk(s) discuss this method.
 
 ## Talks
-- 2011 — Yollin — [Can you do better than cap-weighted equity benchmarks](../notes/2011__yollin.md)
-- 2023 — Majeed Simaan — [Buy the Dip?](../notes/2023__majeed_simaan.md)
-- 2023 — Stefan Theußl — [fPortfolio 4.0 or the Rmetrics Reloaded](../notes/2023__stefan_theussl.md)
+- 2011 — Yollin — [Can you do better than cap-weighted equity benchmarks](../../notes/2011__yollin.md)
+- 2023 — Majeed Simaan — [Buy the Dip?](../../notes/2023__majeed_simaan.md)
+- 2023 — Stefan Theußl — [fPortfolio 4.0 or the Rmetrics Reloaded](../../notes/2023__stefan_theussl.md)
 

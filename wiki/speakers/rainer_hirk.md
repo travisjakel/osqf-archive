@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2018 — [A Credit Risk Application of Multivariate Ordinal Regression Models using the R package mvord](../notes/2018__rainer_hirk.md)
+- 2018 — [A Credit Risk Application of Multivariate Ordinal Regression Models using the R package mvord](../../notes/2018__rainer_hirk.md)
 

@@ -77,8 +77,8 @@ _2025 · Dale Rosenthal (Parametric Portfolio Associates, LLC (affiliated with M
 - Kan and Robotti 2008
 
 ## See also
-- [`years/2025.md`](../years/2025.md)
-- [`speakers/dale_rosenthal.md`](../speakers/dale_rosenthal.md)
+- [`years/2025.md`](../wiki/years/2025.md)
+- [`speakers/dale_rosenthal.md`](../wiki/speakers/dale_rosenthal.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*

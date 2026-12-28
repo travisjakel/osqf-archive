@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this method.
 
 ## Talks
-- 2011 — Zivot — [Factor Risk and Performance Attribution](../notes/2011__zivot.md)
-- 2011 — Martin — [Tail Risk Budgeting versus Modern Portfolio Theory](../notes/2011__martin.md)
+- 2011 — Zivot — [Factor Risk and Performance Attribution](../../notes/2011__zivot.md)
+- 2011 — Martin — [Tail Risk Budgeting versus Modern Portfolio Theory](../../notes/2011__martin.md)
 

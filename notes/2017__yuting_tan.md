@@ -69,8 +69,8 @@ _2017 · Yuting Tan (UIC)_
 - Ait-Sahalia and Yu(2009)
 
 ## See also
-- [`years/2017.md`](../years/2017.md)
-- [`speakers/yuting_tan.md`](../speakers/yuting_tan.md)
+- [`years/2017.md`](../wiki/years/2017.md)
+- [`speakers/yuting_tan.md`](../wiki/speakers/yuting_tan.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3)*

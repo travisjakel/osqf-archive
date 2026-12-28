@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this topic.
 
 ## Talks
-- 2011 — Belianina — [Solutions from OneTick and R](../notes/2011__belianina.md)
-- 2016 — Kris Boudt — [Block rearranging elements within matrix columns to minimize the variability of the row sums](../notes/2016__kris_boudt.md)
+- 2011 — Belianina — [Solutions from OneTick and R](../../notes/2011__belianina.md)
+- 2016 — Kris Boudt — [Block rearranging elements within matrix columns to minimize the variability of the row sums](../../notes/2016__kris_boudt.md)
 

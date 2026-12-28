@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this topic.
 
 ## Talks
-- 2019 — Vyacheslav Arbuzov — [Rusquant: another way of trading with R](../notes/2019__vyacheslav_arbuzov.md)
-- 2025 — Jason Foster — [screen: Yahoo Finance Screener in R and Python](../notes/2025__jason_foster.md)
+- 2019 — Vyacheslav Arbuzov — [Rusquant: another way of trading with R](../../notes/2019__vyacheslav_arbuzov.md)
+- 2025 — Jason Foster — [screen: Yahoo Finance Screener in R and Python](../../notes/2025__jason_foster.md)
 

@@ -132,9 +132,10 @@ talk_slugs <- unique(notes$slug)
 ent <- rbindlist(lapply(note_files, function(f) {
   slug <- sub("\\.md$", "", basename(f))
   tx <- paste(readLines(f, warn = FALSE, encoding = "UTF-8"), collapse = "\n")
-  m <- regmatches(tx, gregexpr("\\.\\./(topics|speakers)/([a-z0-9_]+)\\.md\\)", tx))[[1]]
+  # (the export moves the rollups under wiki/, so the link may start with ../wiki/)
+  m <- regmatches(tx, gregexpr("\\.\\./(wiki/)?(topics|speakers)/([a-z0-9_]+)\\.md\\)", tx))[[1]]
   if (!length(m)) return(NULL)
-  e <- sub("\\.md$", "", sub("\\)$", "", sub("\\.\\./", "", m)))
+  e <- sub("\\.md$", "", sub("\\)$", "", sub("\\.\\./(wiki/)?", "", m)))
   # multibyte chars shift regmatches offsets on some notes -> drop any
   # extraction that isn't a clean entity path
   e <- e[grepl("^(topics|speakers)/[a-z0-9_]+$", e)]
@@ -217,9 +218,10 @@ about <- data.table(
   k = c("product", "version", "built", "coverage", names(counts), "provenance", "license",
         "author"),
   v = c("osqf-archive MCP database",
-            "v0.3",
+            "v0.4",
             format(Sys.Date()),
-            "18 years of osQF / R-in-finance conference talks (2009-2026)",
+            sprintf("the talks of %d osQF / R-in-finance conferences (%d-%d)",
+                    uniqueN(talks$year), min(talks$year), max(talks$year)),
             as.character(unlist(counts)),
             "Derived notes + embeddings from publicly posted conference decks; original PDFs are NOT redistributed - use file_url links. Companion papers are links only (paper_links); no paper text is included.",
             paste("Apache-2.0 (code; v0.1 was MIT); derived notes CC BY 4.0 for the",

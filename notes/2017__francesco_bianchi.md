@@ -84,9 +84,9 @@ _2017 · Francesco Bianchi (Università Cattolica del Sacro Cuore, Milan; MDOTM,
 - A continuous-time GARCH process driven by a Lévy process: stationarity and second-order behaviour. Claudia Klüppelberg, Alexander Lindner, Ross Maller (2004), *Journal of Applied Probability*. <https://doi.org/10.1239/jap/1091543413> (free copy: <https://doi.org/10.5282/ubm/epub.1794>)
 
 ## See also
-- [`years/2017.md`](../years/2017.md)
-- [`speakers/francesco_bianchi.md`](../speakers/francesco_bianchi.md)
-- [`topics/risk_modeling.md`](../topics/risk_modeling.md)
+- [`years/2017.md`](../wiki/years/2017.md)
+- [`speakers/francesco_bianchi.md`](../wiki/speakers/francesco_bianchi.md)
+- [`topics/risk_modeling.md`](../wiki/topics/risk_modeling.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3), source=ocr(paddle)*

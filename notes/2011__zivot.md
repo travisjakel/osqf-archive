@@ -77,9 +77,9 @@ _2011 · Zivot (BlackRock Alternative Advisors)_
 *(none extracted)*
 
 ## See also
-- [`years/2011.md`](../years/2011.md)
-- [`speakers/zivot.md`](../speakers/zivot.md)
-- [`methods/factor_model_monte_carlo_fmmc.md`](../methods/factor_model_monte_carlo_fmmc.md)
+- [`years/2011.md`](../wiki/years/2011.md)
+- [`speakers/zivot.md`](../wiki/speakers/zivot.md)
+- [`methods/factor_model_monte_carlo_fmmc.md`](../wiki/methods/factor_model_monte_carlo_fmmc.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=60% (3/5), source=ocr(paddle)*

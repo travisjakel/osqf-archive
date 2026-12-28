@@ -1,6 +1,6 @@
 ---
 type: Talk
-title: Generalized Autoregressive Score Models in RThe GAS Package
+title: "Generalized Autoregressive Score Models in R: The GAS Package"
 description: Introduces the GAS R package for volatility modeling and Value-at-Risk prediction using Generalized Autoregressive Score models.
 timestamp: "2026-12-28T00:00:00Z"
 year: 2017
@@ -15,14 +15,14 @@ file_local: "./_cache/files/2017/2017__leopoldo_catania.pdf"
 slug: 2017__leopoldo_catania
 status: archived
 tags: [osqf, 2017, leopoldo_catania, volatility_modeling, gas_models]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T21:34:42Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
     checked: [links]
 ---
 
-# Generalized Autoregressive Score Models in RThe GAS Package
+# Generalized Autoregressive Score Models in R: The GAS Package
 
 _2017 · Leopoldo Catania (University of Rome, Tor Vergata)_
 
@@ -83,10 +83,10 @@ _2017 · Leopoldo Catania (University of Rome, Tor Vergata)_
 - GENERALIZED AUTOREGRESSIVE SCORE MODELS WITH APPLICATIONS. Drew Creal, Siem Jan Koopman, André Lucas (2012), *Journal of Applied Econometrics*. <https://doi.org/10.1002/jae.1279> (free copy: <https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/jae.1279>)
 
 ## See also
-- [`years/2017.md`](../years/2017.md)
-- [`speakers/leopoldo_catania.md`](../speakers/leopoldo_catania.md)
-- [`topics/volatility_modeling.md`](../topics/volatility_modeling.md)
-- [`methods/gas_models.md`](../methods/gas_models.md)
+- [`years/2017.md`](../wiki/years/2017.md)
+- [`speakers/leopoldo_catania.md`](../wiki/speakers/leopoldo_catania.md)
+- [`topics/volatility_modeling.md`](../wiki/topics/volatility_modeling.md)
+- [`methods/gas_models.md`](../wiki/methods/gas_models.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3)*

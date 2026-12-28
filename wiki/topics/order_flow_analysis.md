@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this topic.
 
 ## Talks
-- 2009 — Dale Rosenthal — [Market Microstructure](../notes/2009__dale_rosenthal.md)
-- 2013 — Vyacheslav Arbuzov — [Modeling and analysis of financial crashes using empirical market microstructure with parallel computations in R](../notes/2013__vyacheslav_arbuzov.md)
+- 2009 — Dale Rosenthal — [Market Microstructure](../../notes/2009__dale_rosenthal.md)
+- 2013 — Vyacheslav Arbuzov — [Modeling and analysis of financial crashes using empirical market microstructure with parallel computations in R](../../notes/2013__vyacheslav_arbuzov.md)
 

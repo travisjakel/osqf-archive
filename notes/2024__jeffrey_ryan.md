@@ -70,8 +70,8 @@ User Feedback / Editing
 *(none extracted)*
 
 ## See also
-- [`years/2024.md`](../years/2024.md)
-- [`speakers/jeffrey_ryan.md`](../speakers/jeffrey_ryan.md)
+- [`years/2024.md`](../wiki/years/2024.md)
+- [`speakers/jeffrey_ryan.md`](../wiki/speakers/jeffrey_ryan.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3)*

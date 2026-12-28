@@ -79,9 +79,9 @@ _2015 · Matthew Dixon (HedgeFacts)_
 - Non-Linear Value-at-Risk. Mark Britten-Jones, Stephen M. Schaefer (1999). <https://doi.org/10.2139/ssrn.275836>
 
 ## See also
-- [`years/2015.md`](../years/2015.md)
-- [`speakers/matthew_dixon.md`](../speakers/matthew_dixon.md)
-- [`topics/risk_decomposition.md`](../topics/risk_decomposition.md)
+- [`years/2015.md`](../wiki/years/2015.md)
+- [`speakers/matthew_dixon.md`](../wiki/speakers/matthew_dixon.md)
+- [`topics/risk_decomposition.md`](../wiki/topics/risk_decomposition.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (4/4)*

@@ -78,9 +78,9 @@ _2013 · Jiahan Li (University of Notre Dame)_
 - Campbell and Thompson, RFS, 2007
 
 ## See also
-- [`years/2013.md`](../years/2013.md)
-- [`speakers/jiahan_li.md`](../speakers/jiahan_li.md)
-- [`methods/principal_component_analysis_pca.md`](../methods/principal_component_analysis_pca.md)
+- [`years/2013.md`](../wiki/years/2013.md)
+- [`speakers/jiahan_li.md`](../wiki/speakers/jiahan_li.md)
+- [`methods/principal_component_analysis_pca.md`](../wiki/methods/principal_component_analysis_pca.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*

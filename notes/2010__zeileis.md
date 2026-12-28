@@ -81,8 +81,8 @@ _2010 · Zeileis (University of Vienna, Department of Statistics)_
 - Testing, monitoring, and dating structural changes in exchange rate regimes. Achim Zeileis, Ajay Shah, Ila Patnaik (2010), *Computational Statistics & Data Analysis*. <https://doi.org/10.1016/j.csda.2009.12.005>
 
 ## See also
-- [`years/2010.md`](../years/2010.md)
-- [`speakers/zeileis.md`](../speakers/zeileis.md)
+- [`years/2010.md`](../wiki/years/2010.md)
+- [`speakers/zeileis.md`](../wiki/speakers/zeileis.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3)*

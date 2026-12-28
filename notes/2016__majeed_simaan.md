@@ -71,10 +71,10 @@ _2016 · Majeed Simaan (Rensselaer Polytechnic Institute (RPI))_
 - Richard Roll (1992)
 
 ## See also
-- [`years/2016.md`](../years/2016.md)
-- [`speakers/majeed_simaan.md`](../speakers/majeed_simaan.md)
-- [`topics/portfolio_optimization.md`](../topics/portfolio_optimization.md)
-- [`methods/mean_variance_optimization.md`](../methods/mean_variance_optimization.md)
+- [`years/2016.md`](../wiki/years/2016.md)
+- [`speakers/majeed_simaan.md`](../wiki/speakers/majeed_simaan.md)
+- [`topics/portfolio_optimization.md`](../wiki/topics/portfolio_optimization.md)
+- [`methods/mean_variance_optimization.md`](../wiki/methods/mean_variance_optimization.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=75% (3/4)*

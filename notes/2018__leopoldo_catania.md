@@ -101,8 +101,8 @@ _2018 · Leopoldo Catania (Aarhus BSS and CREATES)_
 - Dynamic Model Averaging for Practitioners in Economics and Finance: The eDMA Package. Leopoldo Catania, Nima Nonejad (2018), *Journal of Statistical Software*. <https://doi.org/10.18637/jss.v084.i11>
 
 ## See also
-- [`years/2018.md`](../years/2018.md)
-- [`speakers/leopoldo_catania.md`](../speakers/leopoldo_catania.md)
+- [`years/2018.md`](../wiki/years/2018.md)
+- [`speakers/leopoldo_catania.md`](../wiki/speakers/leopoldo_catania.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3)*

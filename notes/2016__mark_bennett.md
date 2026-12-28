@@ -65,8 +65,8 @@ _2016 · Mark Bennett_
 *(none extracted)*
 
 ## See also
-- [`years/2016.md`](../years/2016.md)
-- [`speakers/mark_bennett.md`](../speakers/mark_bennett.md)
+- [`years/2016.md`](../wiki/years/2016.md)
+- [`speakers/mark_bennett.md`](../wiki/speakers/mark_bennett.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3)*

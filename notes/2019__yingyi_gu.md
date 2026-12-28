@@ -74,8 +74,8 @@ _2019 · Yingyi Gu (Bloomberg L.P.)_
 - MPCA: Multilinear Principal Component Analysis of Tensor Objects. Haiping Lu, K.N. Plataniotis, A.N. Venetsanopoulos (2008), *IEEE Transactions on Neural Networks*. <https://doi.org/10.1109/tnn.2007.901277>
 
 ## See also
-- [`years/2019.md`](../years/2019.md)
-- [`speakers/yingyi_gu.md`](../speakers/yingyi_gu.md)
+- [`years/2019.md`](../wiki/years/2019.md)
+- [`speakers/yingyi_gu.md`](../wiki/speakers/yingyi_gu.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=0% (0/3)*

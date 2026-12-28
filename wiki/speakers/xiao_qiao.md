@@ -19,6 +19,6 @@ verified:
 2 talk(s) at OSQF.
 
 ## Talks
-- 2016 — [A Practitioner's Defense of Return Predictability](../notes/2016__xiao_qiao.md)
-- 2018 — [Correlated Idiosyncratic Volatility Shocks](../notes/2018__xiao_qiao.md)
+- 2016 — [A Practitioner's Defense of Return Predictability](../../notes/2016__xiao_qiao.md)
+- 2018 — [Correlated Idiosyncratic Volatility Shocks](../../notes/2018__xiao_qiao.md)
 

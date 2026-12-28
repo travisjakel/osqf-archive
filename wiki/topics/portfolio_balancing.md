@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this topic.
 
 ## Talks
-- 2011 — Gramacy — [Shrinkage Regression for Multivariate Inference with missing data](../notes/2011__gramacy.md)
-- 2014 — Yang Lu — [Re-Evaluation of the Low-Risk Anomaly in Finance via Matching](../notes/2014__yang_lu.md)
+- 2011 — Gramacy — [Shrinkage Regression for Multivariate Inference with missing data](../../notes/2011__gramacy.md)
+- 2014 — Yang Lu — [Re-Evaluation of the Low-Risk Anomaly in Finance via Matching](../../notes/2014__yang_lu.md)
 

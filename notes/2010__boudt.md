@@ -79,9 +79,9 @@ US Bonds US Equities
 - Boudt, Peterson and Croux (2008)
 
 ## See also
-- [`years/2010.md`](../years/2010.md)
-- [`speakers/boudt.md`](../speakers/boudt.md)
-- [`topics/portfolio_optimization.md`](../topics/portfolio_optimization.md)
+- [`years/2010.md`](../wiki/years/2010.md)
+- [`speakers/boudt.md`](../wiki/speakers/boudt.md)
+- [`topics/portfolio_optimization.md`](../wiki/topics/portfolio_optimization.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*

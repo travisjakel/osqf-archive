@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2012 — [Insanely Cool Stuff from OpenGamma+R](../notes/2012__wylie.md)
+- 2012 — [Insanely Cool Stuff from OpenGamma+R](../../notes/2012__wylie.md)
 

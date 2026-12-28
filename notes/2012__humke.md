@@ -78,10 +78,10 @@ _2012 · Humke (Northern Trust Corporation)_
 - Risk-Based Capital Standards: Advanced Capital Adequacy Framework – Basel II; Final Rule (2007)
 
 ## See also
-- [`years/2012.md`](../years/2012.md)
-- [`speakers/humke.md`](../speakers/humke.md)
-- [`topics/operational_risk.md`](../topics/operational_risk.md)
-- [`methods/monte_carlo_simulation.md`](../methods/monte_carlo_simulation.md)
+- [`years/2012.md`](../wiki/years/2012.md)
+- [`speakers/humke.md`](../wiki/speakers/humke.md)
+- [`topics/operational_risk.md`](../wiki/topics/operational_risk.md)
+- [`methods/monte_carlo_simulation.md`](../wiki/methods/monte_carlo_simulation.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3)*

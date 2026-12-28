@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2011 — [Yesterday, Today and Tomorrow: A Trip Through Computational Finance](../notes/2011__bollinger.md)
+- 2011 — [Yesterday, Today and Tomorrow: A Trip Through Computational Finance](../../notes/2011__bollinger.md)
 

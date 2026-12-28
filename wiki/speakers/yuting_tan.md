@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2017 — [Return Volatility, Market Microstructure Noise, and Institutional Investors: Evidence from High Frequency Market](../notes/2017__yuting_tan.md)
+- 2017 — [Return Volatility, Market Microstructure Noise, and Institutional Investors: Evidence from High Frequency Market](../../notes/2017__yuting_tan.md)
 

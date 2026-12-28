@@ -85,9 +85,9 @@ _2018 · Norm Matloff (University of California at Davis)_
 - F. Belletti, arXiv, 2015
 
 ## See also
-- [`years/2018.md`](../years/2018.md)
-- [`speakers/norm_matloff.md`](../speakers/norm_matloff.md)
-- [`topics/parallel_computing.md`](../topics/parallel_computing.md)
+- [`years/2018.md`](../wiki/years/2018.md)
+- [`speakers/norm_matloff.md`](../wiki/speakers/norm_matloff.md)
+- [`topics/parallel_computing.md`](../wiki/topics/parallel_computing.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=50% (2/4)*

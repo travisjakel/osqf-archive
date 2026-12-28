@@ -69,8 +69,8 @@ _2013 · Christian Silva (Ivory Capital Mgmt.)_
 *(none extracted)*
 
 ## See also
-- [`years/2013.md`](../years/2013.md)
-- [`speakers/christian_silva.md`](../speakers/christian_silva.md)
+- [`years/2013.md`](../wiki/years/2013.md)
+- [`speakers/christian_silva.md`](../wiki/speakers/christian_silva.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3)*

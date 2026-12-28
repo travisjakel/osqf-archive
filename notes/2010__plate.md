@@ -57,8 +57,8 @@ _2010 · Plate_
 *(none extracted)*
 
 ## See also
-- [`years/2010.md`](../years/2010.md)
-- [`speakers/plate.md`](../speakers/plate.md)
+- [`years/2010.md`](../wiki/years/2010.md)
+- [`speakers/plate.md`](../wiki/speakers/plate.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=NA% (0/0), source=ocr(paddle)*

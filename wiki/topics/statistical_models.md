@@ -19,7 +19,7 @@ verified:
 3 talk(s) discuss this topic.
 
 ## Talks
-- 2014 — Marcello Colasante — [Quantitative Portfolios, Trading Strategies via Factor Entropy Pooling](../notes/2014__marcello_colasante.md)
-- 2016 — Majeed Simaan — [The Implicit Value of Tracking the Market](../notes/2016__majeed_simaan.md)
-- 2018 — Xiao Qiao — [Correlated Idiosyncratic Volatility Shocks](../notes/2018__xiao_qiao.md)
+- 2014 — Marcello Colasante — [Quantitative Portfolios, Trading Strategies via Factor Entropy Pooling](../../notes/2014__marcello_colasante.md)
+- 2016 — Majeed Simaan — [The Implicit Value of Tracking the Market](../../notes/2016__majeed_simaan.md)
+- 2018 — Xiao Qiao — [Correlated Idiosyncratic Volatility Shocks](../../notes/2018__xiao_qiao.md)
 

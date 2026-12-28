@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2016 — [Portfolio Optimization Modeling](../notes/2016__laura_vana.md)
+- 2016 — [Portfolio Optimization Modeling](../../notes/2016__laura_vana.md)
 

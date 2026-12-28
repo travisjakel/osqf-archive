@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this topic.
 
 ## Talks
-- 2014 — Kjell Konis — [The FlexBayes Package](../notes/2014__kjell_konis.md)
-- 2014 — Gregor Kastner — [stochvol: Dealing with Stochastic Volatility in Time Series](../notes/2014__gregor_kastner.md)
+- 2014 — Kjell Konis — [The FlexBayes Package](../../notes/2014__kjell_konis.md)
+- 2014 — Gregor Kastner — [stochvol: Dealing with Stochastic Volatility in Time Series](../../notes/2014__gregor_kastner.md)
 

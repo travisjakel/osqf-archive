@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2009 — [VEC and GVAR Models using R](../notes/2009__klaus_rheinberger.md)
+- 2009 — [VEC and GVAR Models using R](../../notes/2009__klaus_rheinberger.md)
 

@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2024 — [R ∪ Finance ∪ Web](../notes/2024__kent_russell.md)
+- 2024 — [R ∪ Finance ∪ Web](../../notes/2024__kent_russell.md)
 

@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this method.
 
 ## Talks
-- 2009 — Christoph Leitner and Paul Hofmarcher — [Latent Variable Approach to Validate Credit Rating](../notes/2009__christoph_leitner_and_paul_hofmarcher.md)
-- 2022 — Chris Thomas — [Pricing Copper Better Than Bloomberg: Better than KOSPI Levels?](../notes/2022__chris_thomas.md)
+- 2009 — Christoph Leitner and Paul Hofmarcher — [Latent Variable Approach to Validate Credit Rating](../../notes/2009__christoph_leitner_and_paul_hofmarcher.md)
+- 2022 — Chris Thomas — [Pricing Copper Better Than Bloomberg: Better than KOSPI Levels?](../../notes/2022__chris_thomas.md)
 

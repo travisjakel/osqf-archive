@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2018 — [Spectral Backtests of Forecast Distributions with Application to Risk Management](../notes/2018__michael_gordy.md)
+- 2018 — [Spectral Backtests of Forecast Distributions with Application to Risk Management](../../notes/2018__michael_gordy.md)
 

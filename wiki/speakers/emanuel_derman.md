@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2015 — [Understanding the World](../notes/2015__emanuel_derman.md)
+- 2015 — [Understanding the World](../../notes/2015__emanuel_derman.md)
 

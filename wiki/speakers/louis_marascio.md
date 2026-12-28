@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2015 — [An Outsider's Education in Quantitative Trading](../notes/2015__louis_marascio.md)
+- 2015 — [An Outsider's Education in Quantitative Trading](../../notes/2015__louis_marascio.md)
 

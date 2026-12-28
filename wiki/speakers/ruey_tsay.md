@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2013 — [Multivariate Processes in R](../notes/2013__ruey_tsay.md)
+- 2013 — [Multivariate Processes in R](../../notes/2013__ruey_tsay.md)
 

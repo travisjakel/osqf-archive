@@ -75,9 +75,9 @@ _2016 · Nidhi Aggarwal (Macro-Finance Group, NIPFP)_
 - Menkveld (2012)
 
 ## See also
-- [`years/2016.md`](../years/2016.md)
-- [`speakers/nidhi_aggarwal.md`](../speakers/nidhi_aggarwal.md)
-- [`topics/algorithmic_trading.md`](../topics/algorithmic_trading.md)
+- [`years/2016.md`](../wiki/years/2016.md)
+- [`speakers/nidhi_aggarwal.md`](../wiki/speakers/nidhi_aggarwal.md)
+- [`topics/algorithmic_trading.md`](../wiki/topics/algorithmic_trading.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*

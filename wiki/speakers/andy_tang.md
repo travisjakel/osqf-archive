@@ -19,6 +19,6 @@ verified:
 2 talk(s) at OSQF.
 
 ## Talks
-- 2017 — [How much structure is best](../notes/2017__andy_tang.md)
-- 2023 — [Equity Duration Based on Bayesian Hierarchical Model](../notes/2023__andy_tang.md)
+- 2017 — [How much structure is best](../../notes/2017__andy_tang.md)
+- 2023 — [Equity Duration Based on Bayesian Hierarchical Model](../../notes/2023__andy_tang.md)
 

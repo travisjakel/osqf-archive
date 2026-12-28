@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this topic.
 
 ## Talks
-- 2022 — Thomas Harte — [Treezer Goode: The Curious Tale of a Wood that Needed the Trees](../notes/2022__thomas_harte.md)
-- 2025 — Oliver Haynold — [Make Literate Slides!](../notes/2025__oliver_haynold.md)
+- 2022 — Thomas Harte — [Treezer Goode: The Curious Tale of a Wood that Needed the Trees](../../notes/2022__thomas_harte.md)
+- 2025 — Oliver Haynold — [Make Literate Slides!](../../notes/2025__oliver_haynold.md)
 

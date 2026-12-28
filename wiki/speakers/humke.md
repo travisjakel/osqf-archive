@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2012 — [Achieving High-Performing, Simulation-Based Operational Risk Measurement with R and RevoScaleR](../notes/2012__humke.md)
+- 2012 — [Achieving High-Performing, Simulation-Based Operational Risk Measurement with R and RevoScaleR](../../notes/2012__humke.md)
 

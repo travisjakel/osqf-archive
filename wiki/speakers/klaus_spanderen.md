@@ -19,6 +19,6 @@ verified:
 2 talk(s) at OSQF.
 
 ## Talks
-- 2013 — [R/QuantLib Integration](../notes/2013__klaus_spanderen.md)
-- 2016 — [Calibration of the Heston Local Stochastic Volatility Model](../notes/2016__klaus_spanderen.md)
+- 2013 — [R/QuantLib Integration](../../notes/2013__klaus_spanderen.md)
+- 2016 — [Calibration of the Heston Local Stochastic Volatility Model](../../notes/2016__klaus_spanderen.md)
 

@@ -19,9 +19,9 @@ verified:
 5 talk(s) at OSQF.
 
 ## Talks
-- 2012 — [](../notes/2012__transition_to_jak_s.md)
-- 2013 — [](../notes/2013__transition_to_jak_s.md)
-- 2015 — [](../notes/2015__transition_to_jak_s.md)
-- 2016 — [](../notes/2016__transition_to_jak_s.md)
-- 2017 — [](../notes/2017__transition_to_jak_s.md)
+- 2012 — [](../../notes/2012__transition_to_jak_s.md)
+- 2013 — [](../../notes/2013__transition_to_jak_s.md)
+- 2015 — [](../../notes/2015__transition_to_jak_s.md)
+- 2016 — [](../../notes/2016__transition_to_jak_s.md)
+- 2017 — [](../../notes/2017__transition_to_jak_s.md)
 

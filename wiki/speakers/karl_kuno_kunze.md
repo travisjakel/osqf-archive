@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2014 — [Package 'Intermediate and Long Memory Time Series' (ILMTS)](../notes/2014__karl_kuno_kunze.md)
+- 2014 — [Package 'Intermediate and Long Memory Time Series' (ILMTS)](../../notes/2014__karl_kuno_kunze.md)
 

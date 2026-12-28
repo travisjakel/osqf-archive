@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2025 — [From Regression to Neural Networks: Evaluating AI Models for Real-World Financial Trading Strategies](../notes/2025__davide_pandini.md)
+- 2025 — [From Regression to Neural Networks: Evaluating AI Models for Real-World Financial Trading Strategies](../../notes/2025__davide_pandini.md)
 

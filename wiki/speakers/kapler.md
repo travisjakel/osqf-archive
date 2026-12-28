@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2012 — [Seasonality Analysis and Pattern Matching in R](../notes/2012__kapler.md)
+- 2012 — [Seasonality Analysis and Pattern Matching in R](../../notes/2012__kapler.md)
 

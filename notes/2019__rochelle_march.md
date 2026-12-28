@@ -70,8 +70,8 @@ _2019 · Rochelle March (S&P Global Market Intelligence)_
 *(none extracted)*
 
 ## See also
-- [`years/2019.md`](../years/2019.md)
-- [`speakers/rochelle_march.md`](../speakers/rochelle_march.md)
+- [`years/2019.md`](../wiki/years/2019.md)
+- [`speakers/rochelle_march.md`](../wiki/speakers/rochelle_march.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*

@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2023 — [Geopolitics and Trade: Analysing Commodity Flows In the Aftermath of Russia's Invasion of Ukraine](../notes/2023__christopher_thomas.md)
+- 2023 — [Geopolitics and Trade: Analysing Commodity Flows In the Aftermath of Russia's Invasion of Ukraine](../../notes/2023__christopher_thomas.md)
 

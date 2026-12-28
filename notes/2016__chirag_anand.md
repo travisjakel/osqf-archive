@@ -68,9 +68,9 @@ _2016 · Chirag Anand (Macro/Finance Group, NIPFP)_
 *(none extracted)*
 
 ## See also
-- [`years/2016.md`](../years/2016.md)
-- [`speakers/chirag_anand.md`](../speakers/chirag_anand.md)
-- [`topics/high_frequency_trading.md`](../topics/high_frequency_trading.md)
+- [`years/2016.md`](../wiki/years/2016.md)
+- [`speakers/chirag_anand.md`](../wiki/speakers/chirag_anand.md)
+- [`topics/high_frequency_trading.md`](../wiki/topics/high_frequency_trading.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3)*

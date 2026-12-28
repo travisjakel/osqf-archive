@@ -80,9 +80,9 @@ _2018 · Wilmer Pineda_
 - Modeling Dependence with C- and D-Vine Copulas: The R Package CDVine. Eike Christian Brechmann, Ulf Schepsmeier (2013), *Journal of Statistical Software*. <https://doi.org/10.18637/jss.v052.i03>
 
 ## See also
-- [`years/2018.md`](../years/2018.md)
-- [`speakers/wilmer_pineda.md`](../speakers/wilmer_pineda.md)
-- [`topics/value_at_risk_var_estimation.md`](../topics/value_at_risk_var_estimation.md)
+- [`years/2018.md`](../wiki/years/2018.md)
+- [`speakers/wilmer_pineda.md`](../wiki/speakers/wilmer_pineda.md)
+- [`topics/value_at_risk_var_estimation.md`](../wiki/topics/value_at_risk_var_estimation.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3), source=ocr(paddle)*

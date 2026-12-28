@@ -94,9 +94,9 @@ getTradelog(Symbols = NULL, from=Sys.Date() -1, to = Sys.Date(), last=200, src="
 *(none extracted)*
 
 ## See also
-- [`years/2019.md`](../years/2019.md)
-- [`speakers/vyacheslav_arbuzov.md`](../speakers/vyacheslav_arbuzov.md)
-- [`topics/financial_data_retrieval.md`](../topics/financial_data_retrieval.md)
+- [`years/2019.md`](../wiki/years/2019.md)
+- [`speakers/vyacheslav_arbuzov.md`](../wiki/speakers/vyacheslav_arbuzov.md)
+- [`topics/financial_data_retrieval.md`](../wiki/topics/financial_data_retrieval.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3), source=ocr(paddle)*

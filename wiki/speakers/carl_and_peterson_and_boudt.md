@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2010 — [Complex Portfolio Optimization with Generalized Business Objectives](../notes/2010__carl_and_peterson_and_boudt.md)
+- 2010 — [Complex Portfolio Optimization with Generalized Business Objectives](../../notes/2010__carl_and_peterson_and_boudt.md)
 

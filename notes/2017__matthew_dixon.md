@@ -1,6 +1,6 @@
 ---
 type: Talk
-title: MLEMVDA R Package for Maximum Likelihood Estimation of Multivariate Diffusion Models
+title: "MLEMVD: A R Package for Maximum Likelihood Estimation of Multivariate Diffusion Models"
 description: "The MLEMVD R package enables maximum likelihood estimation for multivariate diffusion models, with applications in financial modeling."
 timestamp: "2026-12-28T00:00:00Z"
 year: 2017
@@ -15,14 +15,14 @@ file_local: "./_cache/files/2017/2017__matthew_dixon.pdf"
 slug: 2017__matthew_dixon
 status: archived
 tags: [osqf, 2017, matthew_dixon]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T21:34:42Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
     checked: [links]
 ---
 
-# MLEMVDA R Package for Maximum Likelihood Estimation of Multivariate Diffusion Models
+# MLEMVD: A R Package for Maximum Likelihood Estimation of Multivariate Diffusion Models
 
 _2017 · Matthew Dixon (Illinois Institute of Technology)_
 
@@ -77,8 +77,8 @@ _2017 · Matthew Dixon (Illinois Institute of Technology)_
 - SSRN paper by Dixon and Wu (2017)
 
 ## See also
-- [`years/2017.md`](../years/2017.md)
-- [`speakers/matthew_dixon.md`](../speakers/matthew_dixon.md)
+- [`years/2017.md`](../wiki/years/2017.md)
+- [`speakers/matthew_dixon.md`](../wiki/speakers/matthew_dixon.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=0% (0/3)*

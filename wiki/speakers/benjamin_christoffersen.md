@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2019 — [Modeling Frailty Correlated Defaults: An Application of the dynamic hazard Package](../notes/2019__benjamin_christoffersen.md)
+- 2019 — [Modeling Frailty Correlated Defaults: An Application of the dynamic hazard Package](../../notes/2019__benjamin_christoffersen.md)
 

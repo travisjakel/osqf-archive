@@ -19,6 +19,6 @@ verified:
 2 talk(s) at OSQF.
 
 ## Talks
-- 2017 — [Fundamental Factor Models in FactorAnalytics](../notes/2017__r_douglas_martin.md)
-- 2018 — [Tutorial on Robust Statistics in Quantitative Finance](../notes/2018__r_douglas_martin.md)
+- 2017 — [Fundamental Factor Models in FactorAnalytics](../../notes/2017__r_douglas_martin.md)
+- 2018 — [Tutorial on Robust Statistics in Quantitative Finance](../../notes/2018__r_douglas_martin.md)
 

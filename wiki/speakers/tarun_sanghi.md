@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2023 — [Using Credit Risk in Equity Selection](../notes/2023__tarun_sanghi.md)
+- 2023 — [Using Credit Risk in Equity Selection](../../notes/2023__tarun_sanghi.md)
 

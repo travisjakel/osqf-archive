@@ -83,8 +83,8 @@ _2019 · Norm Matloff (University of California, Davis)_
 - Seaman, Stat. Sci., 2013
 
 ## See also
-- [`years/2019.md`](../years/2019.md)
-- [`speakers/norm_matloff.md`](../speakers/norm_matloff.md)
+- [`years/2019.md`](../wiki/years/2019.md)
+- [`speakers/norm_matloff.md`](../wiki/speakers/norm_matloff.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=0% (0/4)*

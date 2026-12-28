@@ -84,9 +84,9 @@ Is current activity significantly different from 'typical'
 - Financial Research Report
 
 ## See also
-- [`years/2017.md`](../years/2017.md)
-- [`speakers/dave_demers.md`](../speakers/dave_demers.md)
-- [`topics/risk_management.md`](../topics/risk_management.md)
+- [`years/2017.md`](../wiki/years/2017.md)
+- [`speakers/dave_demers.md`](../wiki/speakers/dave_demers.md)
+- [`topics/risk_management.md`](../wiki/topics/risk_management.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=33% (1/3), source=ocr(paddle)*

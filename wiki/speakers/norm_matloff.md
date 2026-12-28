@@ -19,6 +19,6 @@ verified:
 2 talk(s) at OSQF.
 
 ## Talks
-- 2018 — [Statistical Cinderella: Parallel Computation for the Rest of Us](../notes/2018__norm_matloff.md)
-- 2019 — [Extension of the Tower Method for Missing Values to Time Series](../notes/2019__norm_matloff.md)
+- 2018 — [Statistical Cinderella: Parallel Computation for the Rest of Us](../../notes/2018__norm_matloff.md)
+- 2019 — [Extension of the Tower Method for Missing Values to Time Series](../../notes/2019__norm_matloff.md)
 

@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2011 — [R and proto](../notes/2011__kates.md)
+- 2011 — [R and proto](../../notes/2011__kates.md)
 

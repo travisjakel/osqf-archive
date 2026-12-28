@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2017 — [Equity Factor Portfolio Case Study](../notes/2017__eric_glass.md)
+- 2017 — [Equity Factor Portfolio Case Study](../../notes/2017__eric_glass.md)
 

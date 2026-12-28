@@ -78,8 +78,8 @@ _2011 · Dunand-Chatellet (Ecole Polytechnique, Palaiseau, France)_
 - model [1]
 
 ## See also
-- [`years/2011.md`](../years/2011.md)
-- [`speakers/dunand_chatellet.md`](../speakers/dunand_chatellet.md)
+- [`years/2011.md`](../wiki/years/2011.md)
+- [`speakers/dunand_chatellet.md`](../wiki/speakers/dunand_chatellet.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=0% (0/4), source=ocr(paddle)*

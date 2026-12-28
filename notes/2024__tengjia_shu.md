@@ -80,8 +80,8 @@ _2024 · Tengjia Shu (University of Illinois Chicago; University of Iowa)_
 - Carhart model
 
 ## See also
-- [`years/2024.md`](../years/2024.md)
-- [`speakers/tengjia_shu.md`](../speakers/tengjia_shu.md)
+- [`years/2024.md`](../wiki/years/2024.md)
+- [`speakers/tengjia_shu.md`](../wiki/speakers/tengjia_shu.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3)*

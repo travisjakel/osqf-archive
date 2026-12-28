@@ -19,6 +19,6 @@ verified:
 2 talk(s) at OSQF.
 
 ## Talks
-- 2013 — [Performance Attribution for Equity Portfolios](../notes/2013__yang_lu.md)
-- 2014 — [Re-Evaluation of the Low-Risk Anomaly in Finance via Matching](../notes/2014__yang_lu.md)
+- 2013 — [Performance Attribution for Equity Portfolios](../../notes/2013__yang_lu.md)
+- 2014 — [Re-Evaluation of the Low-Risk Anomaly in Finance via Matching](../../notes/2014__yang_lu.md)
 

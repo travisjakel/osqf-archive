@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this method.
 
 ## Talks
-- 2013 — Klaus Spanderen — [R/QuantLib Integration](../notes/2013__klaus_spanderen.md)
-- 2016 — Matt Dziubinski — [Getting the most out of Rcpp: High-Performance C++ in Practice](../notes/2016__matt_dziubinski.md)
+- 2013 — Klaus Spanderen — [R/QuantLib Integration](../../notes/2013__klaus_spanderen.md)
+- 2016 — Matt Dziubinski — [Getting the most out of Rcpp: High-Performance C++ in Practice](../../notes/2016__matt_dziubinski.md)
 

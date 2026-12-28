@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2009 — [Matching Portfolios](../notes/2009__david_kane.md)
+- 2009 — [Matching Portfolios](../../notes/2009__david_kane.md)
 

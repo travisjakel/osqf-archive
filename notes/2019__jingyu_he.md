@@ -71,9 +71,9 @@ _2019 · Jingyu He (Chicago Booth)_
 - Gu, Kelly and Xiu (2018)
 
 ## See also
-- [`years/2019.md`](../years/2019.md)
-- [`speakers/jingyu_he.md`](../speakers/jingyu_he.md)
-- [`topics/factor_investing.md`](../topics/factor_investing.md)
+- [`years/2019.md`](../wiki/years/2019.md)
+- [`speakers/jingyu_he.md`](../wiki/speakers/jingyu_he.md)
+- [`topics/factor_investing.md`](../wiki/topics/factor_investing.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=0% (0/3), source=ocr(paddle)*

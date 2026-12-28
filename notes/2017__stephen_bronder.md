@@ -76,9 +76,9 @@ Prediction Vs. Truth
 *(none extracted)*
 
 ## See also
-- [`years/2017.md`](../years/2017.md)
-- [`speakers/stephen_bronder.md`](../speakers/stephen_bronder.md)
-- [`topics/forecasting.md`](../topics/forecasting.md)
+- [`years/2017.md`](../wiki/years/2017.md)
+- [`speakers/stephen_bronder.md`](../wiki/speakers/stephen_bronder.md)
+- [`topics/forecasting.md`](../wiki/topics/forecasting.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3), source=ocr(paddle)*

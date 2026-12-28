@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2019 — [Diversity in Quant Finance](../notes/2019__soumya_kalra_and_brian_peterson.md)
+- 2019 — [Diversity in Quant Finance](../../notes/2019__soumya_kalra_and_brian_peterson.md)
 

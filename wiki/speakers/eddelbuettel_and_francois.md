@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2011 — [R / C++ Integration with Rcpp and RInside](../notes/2011__eddelbuettel_and_francois.md)
+- 2011 — [R / C++ Integration with Rcpp and RInside](../../notes/2011__eddelbuettel_and_francois.md)
 

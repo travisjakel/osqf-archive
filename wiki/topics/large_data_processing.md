@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this topic.
 
 ## Talks
-- 2010 — Guha — [R and Hadoop Integrated Processing Environment](../notes/2010__guha.md)
-- 2015 — Matt Dowle — [Fast automatic indexing with data.table](../notes/2015__matt_dowle.md)
+- 2010 — Guha — [R and Hadoop Integrated Processing Environment](../../notes/2010__guha.md)
+- 2015 — Matt Dowle — [Fast automatic indexing with data.table](../../notes/2015__matt_dowle.md)
 

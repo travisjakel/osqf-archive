@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2018 — [Bayesian Estimation of Stock Market Value at Risk Using Vine-Copula models](../notes/2018__wilmer_pineda.md)
+- 2018 — [Bayesian Estimation of Stock Market Value at Risk Using Vine-Copula models](../../notes/2018__wilmer_pineda.md)
 

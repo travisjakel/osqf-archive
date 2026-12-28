@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2023 — [A media news-based economic clock for state-based nowcasting of GDP growth](../notes/2023__arno_de_block.md)
+- 2023 — [A media news-based economic clock for state-based nowcasting of GDP growth](../../notes/2023__arno_de_block.md)
 

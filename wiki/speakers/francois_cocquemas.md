@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2023 — [Deep Implied Volatility Surfaces](../notes/2023__francois_cocquemas.md)
+- 2023 — [Deep Implied Volatility Surfaces](../../notes/2023__francois_cocquemas.md)
 

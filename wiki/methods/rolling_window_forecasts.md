@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this method.
 
 ## Talks
-- 2016 — Xiao Qiao — [A Practitioner's Defense of Return Predictability](../notes/2016__xiao_qiao.md)
-- 2019 — Hong Anh Luu — [Food price inflation at risk](../notes/2019__hong_anh_luu.md)
+- 2016 — Xiao Qiao — [A Practitioner's Defense of Return Predictability](../../notes/2016__xiao_qiao.md)
+- 2019 — Hong Anh Luu — [Food price inflation at risk](../../notes/2019__hong_anh_luu.md)
 

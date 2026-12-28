@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this topic.
 
 ## Talks
-- 2012 — Kapler — [Seasonality Analysis and Pattern Matching in R](../notes/2012__kapler.md)
-- 2018 — Michael Kapler — [Interactively Exploring Seasonality Patterns in R](../notes/2018__michael_kapler.md)
+- 2012 — Kapler — [Seasonality Analysis and Pattern Matching in R](../../notes/2012__kapler.md)
+- 2018 — Michael Kapler — [Interactively Exploring Seasonality Patterns in R](../../notes/2018__michael_kapler.md)
 

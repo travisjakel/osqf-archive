@@ -80,10 +80,10 @@ _2017 · Ilya Kipnis_
 - Butler, Philbrick, and Gordillo (2016) Adaptive Asset Allocation
 
 ## See also
-- [`years/2017.md`](../years/2017.md)
-- [`speakers/ilya_kipnis.md`](../speakers/ilya_kipnis.md)
-- [`topics/asset_allocation.md`](../topics/asset_allocation.md)
-- [`methods/mean_variance_optimization.md`](../methods/mean_variance_optimization.md)
+- [`years/2017.md`](../wiki/years/2017.md)
+- [`speakers/ilya_kipnis.md`](../wiki/speakers/ilya_kipnis.md)
+- [`topics/asset_allocation.md`](../wiki/topics/asset_allocation.md)
+- [`methods/mean_variance_optimization.md`](../wiki/methods/mean_variance_optimization.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3), source=ocr(paddle)*

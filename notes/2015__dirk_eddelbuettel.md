@@ -79,9 +79,9 @@ _2015 · Dirk Eddelbuettel_
 - Comp Stat & Data Anlys
 
 ## See also
-- [`years/2015.md`](../years/2015.md)
-- [`speakers/dirk_eddelbuettel.md`](../speakers/dirk_eddelbuettel.md)
-- [`topics/rcpp_integration.md`](../topics/rcpp_integration.md)
+- [`years/2015.md`](../wiki/years/2015.md)
+- [`speakers/dirk_eddelbuettel.md`](../wiki/speakers/dirk_eddelbuettel.md)
+- [`topics/rcpp_integration.md`](../wiki/topics/rcpp_integration.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=50% (2/4), source=ocr(paddle)*

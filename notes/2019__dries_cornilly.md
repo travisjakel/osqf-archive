@@ -91,9 +91,9 @@ _2019 · Dries Cornilly_
 - Toward Maximum Diversification. Yves Choueifaty, Yves Coignard (2008), *The Journal of Portfolio Management*. <https://doi.org/10.3905/jpm.2008.35.1.40> (free copy: <https://doi.org/10.2139/ssrn.4063676>)
 
 ## See also
-- [`years/2019.md`](../years/2019.md)
-- [`speakers/dries_cornilly.md`](../speakers/dries_cornilly.md)
-- [`topics/portfolio_optimization.md`](../topics/portfolio_optimization.md)
+- [`years/2019.md`](../wiki/years/2019.md)
+- [`speakers/dries_cornilly.md`](../wiki/speakers/dries_cornilly.md)
+- [`topics/portfolio_optimization.md`](../wiki/topics/portfolio_optimization.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=0% (0/4)*

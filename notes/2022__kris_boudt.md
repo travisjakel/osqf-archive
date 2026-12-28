@@ -81,9 +81,9 @@ _2022 · Kris Boudt (HFA)_
 - Higher-order Multi-cumulant Factor Analysis. Wanbo Lu, Guanglin Huang, Kris Boudt (2021), *SSRN Electronic Journal*. <https://doi.org/10.2139/ssrn.3599632>
 
 ## See also
-- [`years/2022.md`](../years/2022.md)
-- [`speakers/kris_boudt.md`](../speakers/kris_boudt.md)
-- [`topics/factor_analysis.md`](../topics/factor_analysis.md)
+- [`years/2022.md`](../wiki/years/2022.md)
+- [`speakers/kris_boudt.md`](../wiki/speakers/kris_boudt.md)
+- [`topics/factor_analysis.md`](../wiki/topics/factor_analysis.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=75% (3/4), source=ocr(paddle)*

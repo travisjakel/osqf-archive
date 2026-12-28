@@ -275,7 +275,9 @@ render_note <- function(row, j) {
   )
 
   affiliation_line <- ""
-  if (!is.null(j) && nzchar(j$speaker_affiliation %||% "")) {
+  # the model was told to leave it empty when the slides give none, and now and then says so instead
+  if (!is.null(j) && nzchar(j$speaker_affiliation %||% "") &&
+      !grepl("^not (stated|given|specified|mentioned|provided)", j$speaker_affiliation, ignore.case = TRUE)) {
     affiliation_line <- sprintf(" (%s)", j$speaker_affiliation)
   }
   headline <- if (!is.null(j) && nzchar(j$headline %||% "")) j$headline else

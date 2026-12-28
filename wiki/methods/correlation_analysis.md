@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this method.
 
 ## Talks
-- 2023 — Lizbeth Tlatenchi — [Emerging Markets: The Relationship Between Corruption and Governance Practices](../notes/2023__lizbeth_tlatenchi.md)
-- 2024 — Dale Rosenthal — [Liquid Foreign Exchange Factors](../notes/2024__dale_rosenthal.md)
+- 2023 — Lizbeth Tlatenchi — [Emerging Markets: The Relationship Between Corruption and Governance Practices](../../notes/2023__lizbeth_tlatenchi.md)
+- 2024 — Dale Rosenthal — [Liquid Foreign Exchange Factors](../../notes/2024__dale_rosenthal.md)
 

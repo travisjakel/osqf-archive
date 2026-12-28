@@ -75,9 +75,9 @@ _2025 · Richie Ma (University of Illinois at Urbana-Champaign)_
 *(none extracted)*
 
 ## See also
-- [`years/2025.md`](../years/2025.md)
-- [`speakers/richie_ma.md`](../speakers/richie_ma.md)
-- [`topics/r_package_development.md`](../topics/r_package_development.md)
+- [`years/2025.md`](../wiki/years/2025.md)
+- [`speakers/richie_ma.md`](../wiki/speakers/richie_ma.md)
+- [`topics/r_package_development.md`](../wiki/topics/r_package_development.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (4/4), source=ocr(paddle)*

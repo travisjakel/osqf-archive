@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2025 — [Partial Moments in QF](../notes/2025__fred_viole.md)
+- 2025 — [Partial Moments in QF](../../notes/2025__fred_viole.md)
 

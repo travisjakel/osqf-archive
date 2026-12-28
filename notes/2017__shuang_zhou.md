@@ -81,8 +81,8 @@ _2017 · Shuang Zhou (University of Illinois at Chicago)_
 - Moment-Implied Densities: Properties and Applications. Eric Ghysels, Fangfang Wang (2014), *Journal of Business & Economic Statistics*. <https://doi.org/10.1080/07350015.2013.847842>
 
 ## See also
-- [`years/2017.md`](../years/2017.md)
-- [`speakers/shuang_zhou.md`](../speakers/shuang_zhou.md)
+- [`years/2017.md`](../wiki/years/2017.md)
+- [`speakers/shuang_zhou.md`](../wiki/speakers/shuang_zhou.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3), source=ocr(paddle)*

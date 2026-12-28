@@ -77,8 +77,8 @@ _2014 · Karl Polen_
 - Benchmarking Private Equity: The Direct Alpha Method. Oleg Gredil, Barry E Griffiths, Rüdiger Stucke (2014). <https://doi.org/10.2139/ssrn.2403521>
 
 ## See also
-- [`years/2014.md`](../years/2014.md)
-- [`speakers/karl_polen.md`](../speakers/karl_polen.md)
+- [`years/2014.md`](../wiki/years/2014.md)
+- [`speakers/karl_polen.md`](../wiki/speakers/karl_polen.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*

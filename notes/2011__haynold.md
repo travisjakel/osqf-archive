@@ -81,8 +81,8 @@ _2011 · Haynold_
 - http://rservecli.codeplex.com/
 
 ## See also
-- [`years/2011.md`](../years/2011.md)
-- [`speakers/haynold.md`](../speakers/haynold.md)
+- [`years/2011.md`](../wiki/years/2011.md)
+- [`speakers/haynold.md`](../wiki/speakers/haynold.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=40% (2/5)*

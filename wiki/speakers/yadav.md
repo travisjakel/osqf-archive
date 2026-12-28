@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2011 — [Modeling Low Default Credit Portfolios in R](../notes/2011__yadav.md)
+- 2011 — [Modeling Low Default Credit Portfolios in R](../../notes/2011__yadav.md)
 

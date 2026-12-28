@@ -19,7 +19,7 @@ verified:
 3 talk(s) at OSQF.
 
 ## Talks
-- 2017 — [Nearest Comoment Estimation with Unobserved Factors and Linear Shrinkage](../notes/2017__dries_cornilly.md)
-- 2018 — [The rTrawl Package for Modeling High Frequency Financial Time Series](../notes/2018__dries_cornilly.md)
-- 2019 — [mvskPortfolios: portfolio tilting to harvest higher moment gains](../notes/2019__dries_cornilly.md)
+- 2017 — [Nearest Comoment Estimation with Unobserved Factors and Linear Shrinkage](../../notes/2017__dries_cornilly.md)
+- 2018 — [The rTrawl Package for Modeling High Frequency Financial Time Series](../../notes/2018__dries_cornilly.md)
+- 2019 — [mvskPortfolios: portfolio tilting to harvest higher moment gains](../../notes/2019__dries_cornilly.md)
 

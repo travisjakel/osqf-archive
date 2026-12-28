@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2016 — [Connecting QAI to R](../notes/2016__patrick_howerter.md)
+- 2016 — [Connecting QAI to R](../../notes/2016__patrick_howerter.md)
 

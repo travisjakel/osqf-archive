@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this method.
 
 ## Talks
-- 2011 — Pfaff — [Interfacing NEOS from R: The rneos Package](../notes/2011__pfaff.md)
-- 2014 — Bernhard Pfaff — [The R package cccp: Solving Cone Constrained Convex Programs](../notes/2014__bernhard_pfaff.md)
+- 2011 — Pfaff — [Interfacing NEOS from R: The rneos Package](../../notes/2011__pfaff.md)
+- 2014 — Bernhard Pfaff — [The R package cccp: Solving Cone Constrained Convex Programs](../../notes/2014__bernhard_pfaff.md)
 

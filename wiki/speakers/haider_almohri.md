@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2022 — [Expected Return on Investment Time of Interest-Free Loans using Absorbing Markov Chain](../notes/2022__haider_almohri.md)
+- 2022 — [Expected Return on Investment Time of Interest-Free Loans using Absorbing Markov Chain](../../notes/2022__haider_almohri.md)
 

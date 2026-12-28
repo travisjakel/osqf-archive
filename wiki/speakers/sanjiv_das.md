@@ -19,8 +19,8 @@ verified:
 4 talk(s) at OSQF.
 
 ## Talks
-- 2013 — [R in Academic Finance: From Theory to Practice (with Applications)](../notes/2013__sanjiv_das.md)
-- 2015 — [Efficient Rebalancing of Taxable Portfolios](../notes/2015__sanjiv_das.md)
-- 2015 — [Matrix Metrics: Network-Based Systemic Risk Scoring](../notes/2015__sanjiv_das_2.md)
-- 2016 — [An Index-Based Measure of Liquidity](../notes/2016__sanjiv_das.md)
+- 2013 — [R in Academic Finance: From Theory to Practice (with Applications)](../../notes/2013__sanjiv_das.md)
+- 2015 — [Efficient Rebalancing of Taxable Portfolios](../../notes/2015__sanjiv_das.md)
+- 2015 — [Matrix Metrics: Network-Based Systemic Risk Scoring](../../notes/2015__sanjiv_das_2.md)
+- 2016 — [An Index-Based Measure of Liquidity](../../notes/2016__sanjiv_das.md)
 

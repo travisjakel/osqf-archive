@@ -73,9 +73,9 @@ _2019 · Maisa Aniceto (PUC-Rio)_
 - Huang, 2018
 
 ## See also
-- [`years/2019.md`](../years/2019.md)
-- [`speakers/maisa_aniceto.md`](../speakers/maisa_aniceto.md)
-- [`methods/random_forest.md`](../methods/random_forest.md)
+- [`years/2019.md`](../wiki/years/2019.md)
+- [`speakers/maisa_aniceto.md`](../wiki/speakers/maisa_aniceto.md)
+- [`methods/random_forest.md`](../wiki/methods/random_forest.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=33% (1/3), source=ocr(paddle)*

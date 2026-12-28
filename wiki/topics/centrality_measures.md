@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this topic.
 
 ## Talks
-- 2014 — Bryan Lewis — [New Ideas for Large Network Analysis, Implemented in R](../notes/2014__bryan_lewis.md)
-- 2015 — Stephen Rush — [Information Diffusion in Equity Markets](../notes/2015__stephen_rush.md)
+- 2014 — Bryan Lewis — [New Ideas for Large Network Analysis, Implemented in R](../../notes/2014__bryan_lewis.md)
+- 2015 — Stephen Rush — [Information Diffusion in Equity Markets](../../notes/2015__stephen_rush.md)
 

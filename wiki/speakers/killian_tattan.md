@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2025 — [Signal Quantiling & Signal Combination in the Cross-Section](../notes/2025__killian_tattan.md)
+- 2025 — [Signal Quantiling & Signal Combination in the Cross-Section](../../notes/2025__killian_tattan.md)
 

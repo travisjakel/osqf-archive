@@ -103,9 +103,9 @@ _2012 · Pfaff (Invesco Asset Management Deutschland GmbH, Frankfurt am Main)_
 - Financial Risk Modelling and Portfolio Optimization with R. Bernhard Pfaff (2012). <https://doi.org/10.1002/9781118477144>
 
 ## See also
-- [`years/2012.md`](../years/2012.md)
-- [`speakers/pfaff.md`](../speakers/pfaff.md)
-- [`topics/diversification.md`](../topics/diversification.md)
+- [`years/2012.md`](../wiki/years/2012.md)
+- [`speakers/pfaff.md`](../wiki/speakers/pfaff.md)
+- [`topics/diversification.md`](../wiki/topics/diversification.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3)*

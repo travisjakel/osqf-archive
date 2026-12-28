@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2019 — [Refactoring Factor Analytics](../notes/2019__mido_shammaa.md)
+- 2019 — [Refactoring Factor Analytics](../../notes/2019__mido_shammaa.md)
 

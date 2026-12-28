@@ -94,8 +94,8 @@ _2014 · David Matteson (Cornell University)_
 - Ecological Prediction With Nonlinear Multivariate Time-Frequency Functional Data Models. Wen-Hsi Yang, Christopher K. Wikle, Scott H. Holan et al. (2013), *Journal of Agricultural, Biological, and Environmental Statistics*. <https://doi.org/10.1007/s13253-013-0142-1>
 
 ## See also
-- [`years/2014.md`](../years/2014.md)
-- [`speakers/david_matteson.md`](../speakers/david_matteson.md)
+- [`years/2014.md`](../wiki/years/2014.md)
+- [`speakers/david_matteson.md`](../wiki/speakers/david_matteson.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=50% (2/4), source=ocr(paddle)*

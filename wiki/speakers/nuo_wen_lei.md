@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2024 — [Better Incentives for Participants in Crowd-Sourced Hedge Funds](../notes/2024__nuo_wen_lei.md)
+- 2024 — [Better Incentives for Participants in Crowd-Sourced Hedge Funds](../../notes/2024__nuo_wen_lei.md)
 

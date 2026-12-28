@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this method.
 
 ## Talks
-- 2017 — Andy Tang — [How much structure is best](../notes/2017__andy_tang.md)
-- 2019 — Vincent Fuentes — [Large scale portfolio optimization: which sigma works?](../notes/2019__vincent_fuentes.md)
+- 2017 — Andy Tang — [How much structure is best](../../notes/2017__andy_tang.md)
+- 2019 — Vincent Fuentes — [Large scale portfolio optimization: which sigma works?](../../notes/2019__vincent_fuentes.md)
 

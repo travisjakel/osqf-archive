@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2024 — [Evaluating Hedge Funds with Machine Learning-Based Benchmarks](../notes/2024__tengjia_shu.md)
+- 2024 — [Evaluating Hedge Funds with Machine Learning-Based Benchmarks](../../notes/2024__tengjia_shu.md)
 

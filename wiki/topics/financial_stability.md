@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this topic.
 
 ## Talks
-- 2013 — Kris Boudt — [Regime Switches in Volatility and Correlation of Financial Institutions](../notes/2013__kris_boudt.md)
-- 2022 — Paul Laux — [Learning by lending in the interbank market](../notes/2022__paul_laux.md)
+- 2013 — Kris Boudt — [Regime Switches in Volatility and Correlation of Financial Institutions](../../notes/2013__kris_boudt.md)
+- 2022 — Paul Laux — [Learning by lending in the interbank market](../../notes/2022__paul_laux.md)
 

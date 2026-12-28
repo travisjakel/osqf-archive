@@ -74,8 +74,8 @@ _2014 · Yang Lu_
 - Re-Evaluation of the Low-Risk Anomaly in Finance via Matching. Yang Lu, Daniel Wu, Kwok W Yu (2013), *SSRN Electronic Journal*. <https://doi.org/10.2139/ssrn.2354965>
 
 ## See also
-- [`years/2014.md`](../years/2014.md)
-- [`speakers/yang_lu.md`](../speakers/yang_lu.md)
+- [`years/2014.md`](../wiki/years/2014.md)
+- [`speakers/yang_lu.md`](../wiki/speakers/yang_lu.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (4/4), source=ocr(paddle)*

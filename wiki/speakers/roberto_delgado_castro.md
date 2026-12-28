@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2023 — [Pivot Tables in R for Financial Analysis](../notes/2023__roberto_delgado_castro.md)
+- 2023 — [Pivot Tables in R for Financial Analysis](../../notes/2023__roberto_delgado_castro.md)
 

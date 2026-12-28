@@ -19,7 +19,7 @@ verified:
 3 talk(s) discuss this method.
 
 ## Talks
-- 2011 — Teetor — [Better Hedge Ratios](../notes/2011__teetor.md)
-- 2017 — Michael Weylandt — [Convex Optimization for High-Dimensional Portfolio Construction](../notes/2017__michael_weylandt.md)
-- 2024 — Oleg Bondarenko — [FX Futures Invariance](../notes/2024__oleg_bondarenko.md)
+- 2011 — Teetor — [Better Hedge Ratios](../../notes/2011__teetor.md)
+- 2017 — Michael Weylandt — [Convex Optimization for High-Dimensional Portfolio Construction](../../notes/2017__michael_weylandt.md)
+- 2024 — Oleg Bondarenko — [FX Futures Invariance](../../notes/2024__oleg_bondarenko.md)
 

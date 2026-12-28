@@ -19,6 +19,6 @@ verified:
 2 talk(s) at OSQF.
 
 ## Talks
-- 2014 — [The Imprecision of Volatility Indexes](../notes/2014__rohini_grover.md)
-- 2015 — [The informational role of algorithmic traders in the option market](../notes/2015__rohini_grover.md)
+- 2014 — [The Imprecision of Volatility Indexes](../../notes/2014__rohini_grover.md)
+- 2015 — [The informational role of algorithmic traders in the option market](../../notes/2015__rohini_grover.md)
 

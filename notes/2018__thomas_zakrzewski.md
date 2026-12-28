@@ -76,9 +76,9 @@ _2018 · Thomas Zakrzewski (S&P Global Market Intelligence)_
 - https://www.sciencedirect.com/science/article/pii/S0378437113005505
 
 ## See also
-- [`years/2018.md`](../years/2018.md)
-- [`speakers/thomas_zakrzewski.md`](../speakers/thomas_zakrzewski.md)
-- [`topics/credit_risk_modeling.md`](../topics/credit_risk_modeling.md)
+- [`years/2018.md`](../wiki/years/2018.md)
+- [`speakers/thomas_zakrzewski.md`](../wiki/speakers/thomas_zakrzewski.md)
+- [`topics/credit_risk_modeling.md`](../wiki/topics/credit_risk_modeling.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=50% (2/4)*

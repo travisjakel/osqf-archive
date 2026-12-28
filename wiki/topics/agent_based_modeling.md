@@ -19,7 +19,7 @@ verified:
 3 talk(s) discuss this topic.
 
 ## Talks
-- 2010 — North — [R and Repast Simphony](../notes/2010__north.md)
-- 2011 — North — [Repast Simphony](../notes/2011__north.md)
-- 2016 — Patrick Burns — [Some Linguistics of Quantitative Finance](../notes/2016__patrick_burns.md)
+- 2010 — North — [R and Repast Simphony](../../notes/2010__north.md)
+- 2011 — North — [Repast Simphony](../../notes/2011__north.md)
+- 2016 — Patrick Burns — [Some Linguistics of Quantitative Finance](../../notes/2016__patrick_burns.md)
 

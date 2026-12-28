@@ -79,9 +79,9 @@ _2019 · R. Andrew Butters (Indiana University)_
 *(none extracted)*
 
 ## See also
-- [`years/2019.md`](../years/2019.md)
-- [`speakers/r_andrew_butters.md`](../speakers/r_andrew_butters.md)
-- [`methods/state_space_models.md`](../methods/state_space_models.md)
+- [`years/2019.md`](../wiki/years/2019.md)
+- [`speakers/r_andrew_butters.md`](../wiki/speakers/r_andrew_butters.md)
+- [`methods/state_space_models.md`](../wiki/methods/state_space_models.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (4/4), source=ocr(paddle)*

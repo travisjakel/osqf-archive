@@ -19,8 +19,8 @@ verified:
 4 talk(s) discuss this method.
 
 ## Talks
-- 2016 — Kris Boudt — [Block rearranging elements within matrix columns to minimize the variability of the row sums](../notes/2016__kris_boudt.md)
-- 2018 — Kris Boudt — [The Minimum Regularized Covariance Determinant Estimator](../notes/2018__kris_boudt.md)
-- 2022 — Kris Boudt — [Estimation of Factors Using Higher-Order Multi-cumulants in Weak Factor Models](../notes/2022__kris_boudt.md)
-- 2022 — Eden Luvishis and Leonid Maksymenko — [Financial Applications of Linear Risk Management via Non-linear Machine Learning](../notes/2022__eden_luvishis_and_leonid_maksymenko.md)
+- 2016 — Kris Boudt — [Block rearranging elements within matrix columns to minimize the variability of the row sums](../../notes/2016__kris_boudt.md)
+- 2018 — Kris Boudt — [The Minimum Regularized Covariance Determinant Estimator](../../notes/2018__kris_boudt.md)
+- 2022 — Kris Boudt — [Estimation of Factors Using Higher-Order Multi-cumulants in Weak Factor Models](../../notes/2022__kris_boudt.md)
+- 2022 — Eden Luvishis and Leonid Maksymenko — [Financial Applications of Linear Risk Management via Non-linear Machine Learning](../../notes/2022__eden_luvishis_and_leonid_maksymenko.md)
 

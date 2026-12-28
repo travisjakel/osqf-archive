@@ -76,8 +76,8 @@ _2023 · Jason Cho (Cornell University)_
 - Ante, 2022
 
 ## See also
-- [`years/2023.md`](../years/2023.md)
-- [`speakers/jason_cho.md`](../speakers/jason_cho.md)
+- [`years/2023.md`](../wiki/years/2023.md)
+- [`speakers/jason_cho.md`](../wiki/speakers/jason_cho.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=33% (1/3), source=ocr(paddle)*

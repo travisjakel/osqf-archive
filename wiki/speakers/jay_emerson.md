@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2019 — [Financial Meta-Analyses: Making the Most of ESG Metrics](../notes/2019__jay_emerson.md)
+- 2019 — [Financial Meta-Analyses: Making the Most of ESG Metrics](../../notes/2019__jay_emerson.md)
 

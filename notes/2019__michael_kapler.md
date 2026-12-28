@@ -69,8 +69,8 @@ _2019 · Michael Kapler_
 *(none extracted)*
 
 ## See also
-- [`years/2019.md`](../years/2019.md)
-- [`speakers/michael_kapler.md`](../speakers/michael_kapler.md)
+- [`years/2019.md`](../wiki/years/2019.md)
+- [`speakers/michael_kapler.md`](../wiki/speakers/michael_kapler.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (4/4)*

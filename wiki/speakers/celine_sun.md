@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2013 — [Estimating High Dimensional Covariance Matrices Using a Factor Model](../notes/2013__celine_sun.md)
+- 2013 — [Estimating High Dimensional Covariance Matrices Using a Factor Model](../../notes/2013__celine_sun.md)
 

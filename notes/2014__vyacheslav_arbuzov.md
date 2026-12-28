@@ -80,9 +80,9 @@ _2014 · Vyacheslav Arbuzov (Perm State National Research University, Master in 
 - An empirical behavioral model of liquidity and volatility. Szabolcs Mike, J. Doyne Farmer (2008), *Journal of Economic Dynamics and Control*. <https://doi.org/10.1016/j.jedc.2007.01.025> (free copy: <https://arxiv.org/pdf/0709.0159>)
 
 ## See also
-- [`years/2014.md`](../years/2014.md)
-- [`speakers/vyacheslav_arbuzov.md`](../speakers/vyacheslav_arbuzov.md)
-- [`topics/high_frequency_trading_hft.md`](../topics/high_frequency_trading_hft.md)
+- [`years/2014.md`](../wiki/years/2014.md)
+- [`speakers/vyacheslav_arbuzov.md`](../wiki/speakers/vyacheslav_arbuzov.md)
+- [`topics/high_frequency_trading_hft.md`](../wiki/topics/high_frequency_trading_hft.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=0% (0/3), source=ocr(paddle)*

@@ -100,9 +100,9 @@ _2023 · Lizbeth Tlatenchi_
 - Does ESG Screening Enhance or Destroy Stock Portfolio Value? Evidence from China. Zhihao Wang, Kezhi Liao, Yu Zhang (2021), *Emerging Markets Finance and Trade*. <https://doi.org/10.1080/1540496x.2021.2014317>
 
 ## See also
-- [`years/2023.md`](../years/2023.md)
-- [`speakers/lizbeth_tlatenchi.md`](../speakers/lizbeth_tlatenchi.md)
-- [`methods/lasso_regression.md`](../methods/lasso_regression.md)
+- [`years/2023.md`](../wiki/years/2023.md)
+- [`speakers/lizbeth_tlatenchi.md`](../wiki/speakers/lizbeth_tlatenchi.md)
+- [`methods/lasso_regression.md`](../wiki/methods/lasso_regression.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3), source=ocr(paddle)*

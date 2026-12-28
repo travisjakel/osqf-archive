@@ -83,10 +83,10 @@ _2025 · Paul Teetor_
 - Portfolio Management Framework for Derivative Instruments. Anton Vorobets (2022), *SSRN Electronic Journal*. <https://doi.org/10.2139/ssrn.4217884>
 
 ## See also
-- [`years/2025.md`](../years/2025.md)
-- [`speakers/paul_teetor.md`](../speakers/paul_teetor.md)
-- [`topics/portfolio_construction.md`](../topics/portfolio_construction.md)
-- [`methods/risk_parity.md`](../methods/risk_parity.md)
+- [`years/2025.md`](../wiki/years/2025.md)
+- [`speakers/paul_teetor.md`](../wiki/speakers/paul_teetor.md)
+- [`topics/portfolio_construction.md`](../wiki/topics/portfolio_construction.md)
+- [`methods/risk_parity.md`](../wiki/methods/risk_parity.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=80% (4/5), source=ocr(paddle)*

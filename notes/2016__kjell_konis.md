@@ -83,10 +83,10 @@ _2016 · Kjell Konis (University of Washington, Dept. Applied Mathematics)_
 - Modeling Financial Time Series with S-PLUS®. Eric Zivot, Jiahui Wang (2006). <https://doi.org/10.1007/978-0-387-32348-0>
 
 ## See also
-- [`years/2016.md`](../years/2016.md)
-- [`speakers/kjell_konis.md`](../speakers/kjell_konis.md)
-- [`topics/factor_models.md`](../topics/factor_models.md)
-- [`methods/robust_regression.md`](../methods/robust_regression.md)
+- [`years/2016.md`](../wiki/years/2016.md)
+- [`speakers/kjell_konis.md`](../wiki/speakers/kjell_konis.md)
+- [`topics/factor_models.md`](../wiki/topics/factor_models.md)
+- [`methods/robust_regression.md`](../wiki/methods/robust_regression.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=50% (2/4), source=ocr(paddle)*

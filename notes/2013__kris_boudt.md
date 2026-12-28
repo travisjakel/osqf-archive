@@ -88,9 +88,9 @@ _2013 · Kris Boudt_
 - Regime switching for dynamic correlations. Denis Pelletier (2006), *Journal of Econometrics*. <https://doi.org/10.1016/j.jeconom.2005.01.013>
 
 ## See also
-- [`years/2013.md`](../years/2013.md)
-- [`speakers/kris_boudt.md`](../speakers/kris_boudt.md)
-- [`topics/regime_switching_models.md`](../topics/regime_switching_models.md)
+- [`years/2013.md`](../wiki/years/2013.md)
+- [`speakers/kris_boudt.md`](../wiki/speakers/kris_boudt.md)
+- [`topics/regime_switching_models.md`](../wiki/topics/regime_switching_models.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=33% (1/3), source=ocr(paddle)*

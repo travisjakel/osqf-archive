@@ -90,10 +90,10 @@ _2014 · Bernhard Pfaff (Invesco Asset Management GmbH)_
 - RUnit: R Unit Test Framework. Matthias Burger, Klaus Juenemann, Thomas Koenig (2004), *CRAN: Contributed Packages*. <https://doi.org/10.32614/cran.package.runit> (free copy: <https://cran.r-project.org/web/packages/RUnit/RUnit.pdf>)
 
 ## See also
-- [`years/2014.md`](../years/2014.md)
-- [`speakers/bernhard_pfaff.md`](../speakers/bernhard_pfaff.md)
-- [`topics/convex_optimization.md`](../topics/convex_optimization.md)
-- [`methods/s4_classes_methods.md`](../methods/s4_classes_methods.md)
+- [`years/2014.md`](../wiki/years/2014.md)
+- [`speakers/bernhard_pfaff.md`](../wiki/speakers/bernhard_pfaff.md)
+- [`topics/convex_optimization.md`](../wiki/topics/convex_optimization.md)
+- [`methods/s4_classes_methods.md`](../wiki/methods/s4_classes_methods.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=33% (1/3), source=ocr(paddle)*

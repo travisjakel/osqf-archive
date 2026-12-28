@@ -19,8 +19,8 @@ verified:
 4 talk(s) discuss this topic.
 
 ## Talks
-- 2010 — Ryan — [Trading with R: Idea to Execution in 50 Minutes with IBrokers and R](../notes/2010__ryan.md)
-- 2011 — Lewis — [The betfair Package](../notes/2011__lewis.md)
-- 2012 — Belianina — [OneTick and R for Market Data Time Series Analysis](../notes/2012__belianina.md)
-- 2014 — Dirk Eddelbuettel — [Building Simple Redis Data Caches](../notes/2014__dirk_eddelbuettel_2.md)
+- 2010 — Ryan — [Trading with R: Idea to Execution in 50 Minutes with IBrokers and R](../../notes/2010__ryan.md)
+- 2011 — Lewis — [The betfair Package](../../notes/2011__lewis.md)
+- 2012 — Belianina — [OneTick and R for Market Data Time Series Analysis](../../notes/2012__belianina.md)
+- 2014 — Dirk Eddelbuettel — [Building Simple Redis Data Caches](../../notes/2014__dirk_eddelbuettel_2.md)
 

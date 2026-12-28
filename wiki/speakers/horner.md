@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2011 — [Rack: A Web Server Interface for R](../notes/2011__horner.md)
+- 2011 — [Rack: A Web Server Interface for R](../../notes/2011__horner.md)
 

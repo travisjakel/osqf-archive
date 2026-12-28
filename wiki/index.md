@@ -1,19 +1,19 @@
 ---
 type: Index
 title: OSQF Conference Wiki — Index
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 status: archived
 n_talks: 626
-n_with_file: 468
+n_with_file: 508
 tags: [osqf, index]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T23:02:31Z }
 ---
 
 # OSQF Conference Wiki — Index
 
 626 talks across 15 years (2009-2025).
 
-See [README.md](README.md) for query patterns and [schema.md](schema.md) for conventions.
+See [README.md](../README.md) for query patterns and [schema.md](schema.md) for conventions.
 
 ## By year
 | Year | Talks | Page |
@@ -37,10 +37,10 @@ See [README.md](README.md) for query patterns and [schema.md](schema.md) for con
 ## By file format
 | Format | Talks |
 |---|---:|
-| `pdf` | 413 |
-| `(no file)` | 120 |
+| `pdf` | 415 |
+| `(no file)` | 113 |
 | `pptx` | 65 |
-| `html` | 19 |
+| `html` | 24 |
 | `ppt` | 8 |
 | `pptm` | 1 |
 
@@ -81,37 +81,37 @@ See [README.md](README.md) for query patterns and [schema.md](schema.md) for con
 ## Top topics
 | Topic | Talks | Page |
 |---|---:|---|
-| portfolio optimization | 55 | [topics/portfolio_optimization.md](topics/portfolio_optimization.md) |
-| risk management | 48 | [topics/risk_management.md](topics/risk_management.md) |
-| r package development | 39 | [topics/r_package_development.md](topics/r_package_development.md) |
-| r programming | 22 | [topics/r_programming.md](topics/r_programming.md) |
-| performance optimization | 16 | [topics/performance_optimization.md](topics/performance_optimization.md) |
+| portfolio optimization | 61 | [topics/portfolio_optimization.md](topics/portfolio_optimization.md) |
+| risk management | 53 | [topics/risk_management.md](topics/risk_management.md) |
+| r package development | 42 | [topics/r_package_development.md](topics/r_package_development.md) |
+| r programming | 33 | [topics/r_programming.md](topics/r_programming.md) |
+| performance optimization | 18 | [topics/performance_optimization.md](topics/performance_optimization.md) |
 | factor models | 14 | [topics/factor_models.md](topics/factor_models.md) |
+| high frequency trading | 11 | [topics/high_frequency_trading.md](topics/high_frequency_trading.md) |
+| machine learning finance | 11 | [topics/machine_learning_finance.md](topics/machine_learning_finance.md) |
 | time series analysis | 11 | [topics/time_series_analysis.md](topics/time_series_analysis.md) |
-| high frequency trading | 10 | [topics/high_frequency_trading.md](topics/high_frequency_trading.md) |
-| machine learning finance | 10 | [topics/machine_learning_finance.md](topics/machine_learning_finance.md) |
-| parallel computing | 9 | [topics/parallel_computing.md](topics/parallel_computing.md) |
+| parallel computing | 10 | [topics/parallel_computing.md](topics/parallel_computing.md) |
+| backtesting | 10 | [topics/backtesting.md](topics/backtesting.md) |
+| financial data analysis | 9 | [topics/financial_data_analysis.md](topics/financial_data_analysis.md) |
 | market microstructure | 8 | [topics/market_microstructure.md](topics/market_microstructure.md) |
 | bayesian inference | 8 | [topics/bayesian_inference.md](topics/bayesian_inference.md) |
 | volatility modeling | 8 | [topics/volatility_modeling.md](topics/volatility_modeling.md) |
-| backtesting | 8 | [topics/backtesting.md](topics/backtesting.md) |
+| volatility forecasting | 8 | [topics/volatility_forecasting.md](topics/volatility_forecasting.md) |
+| distributed computing | 7 | [topics/distributed_computing.md](topics/distributed_computing.md) |
+| r integration | 7 | [topics/r_integration.md](topics/r_integration.md) |
+| algorithmic trading | 7 | [topics/algorithmic_trading.md](topics/algorithmic_trading.md) |
 | portfolio management | 7 | [topics/portfolio_management.md](topics/portfolio_management.md) |
-| volatility forecasting | 7 | [topics/volatility_forecasting.md](topics/volatility_forecasting.md) |
 | financial modeling | 7 | [topics/financial_modeling.md](topics/financial_modeling.md) |
+| statistical modeling | 7 | [topics/statistical_modeling.md](topics/statistical_modeling.md) |
 | options pricing | 7 | [topics/options_pricing.md](topics/options_pricing.md) |
-| r integration | 6 | [topics/r_integration.md](topics/r_integration.md) |
+| machine learning | 7 | [topics/machine_learning.md](topics/machine_learning.md) |
+| sentiment analysis | 6 | [topics/sentiment_analysis.md](topics/sentiment_analysis.md) |
 | financial econometrics | 6 | [topics/financial_econometrics.md](topics/financial_econometrics.md) |
 | risk modeling | 6 | [topics/risk_modeling.md](topics/risk_modeling.md) |
-| algorithmic trading | 6 | [topics/algorithmic_trading.md](topics/algorithmic_trading.md) |
+| portfolio construction | 6 | [topics/portfolio_construction.md](topics/portfolio_construction.md) |
 | cointegration | 6 | [topics/cointegration.md](topics/cointegration.md) |
-| statistical modeling | 6 | [topics/statistical_modeling.md](topics/statistical_modeling.md) |
 | rcpp integration | 6 | [topics/rcpp_integration.md](topics/rcpp_integration.md) |
-| covariance matrix estimation | 6 | [topics/covariance_matrix_estimation.md](topics/covariance_matrix_estimation.md) |
-| financial risk management | 6 | [topics/financial_risk_management.md](topics/financial_risk_management.md) |
-| financial data analysis | 6 | [topics/financial_data_analysis.md](topics/financial_data_analysis.md) |
-| machine learning | 6 | [topics/machine_learning.md](topics/machine_learning.md) |
-| garch models | 5 | [topics/garch_models.md](topics/garch_models.md) |
-<details><summary>Rare topics (1 talk each, 1344)</summary>
+<details><summary>Rare topics (1 talk each, 1437)</summary>
 
 - profiling
 - vectorization
@@ -164,6 +164,7 @@ See [README.md](README.md) for query patterns and [schema.md](schema.md) for con
 - rcpp package usage
 - embedding r c applications
 - inline code integration
+- business objectives
 - gpu computing r
 - cuda programming
 - numerical linear algebra gpus
@@ -178,6 +179,8 @@ See [README.md](README.md) for query patterns and [schema.md](schema.md) for con
 - statistical algorithms big data
 - conditional value at risk cvar
 - dynamic portfolio allocation
+- event stream processing
+- concurrency
 - trading simulation
 - strategy backtesting
 - toolchain r
@@ -189,6 +192,8 @@ See [README.md](README.md) for query patterns and [schema.md](schema.md) for con
 - markov regime switching
 - stochastic simulations
 - insurance reinsurance modeling
+- gpu computing
+- bioinformatics
 - mapreduce r
 - data management hadoop
 - algorithm optimization
@@ -196,12 +201,20 @@ See [README.md](README.md) for query patterns and [schema.md](schema.md) for con
 - extreme value theory
 - dependence modeling
 - copula garch
-- data management
+- liquidity measurement
+- investment models
+- quantitative methods
 - market data challenges
 - quantitative research tools
+- mdfa
+- real time signal extraction
 - continuous time models
 - estimation techniques
 - simulation based methods
+- quantlib development
+- rquantlib integration
+- financial software interfaces
+- fixed income modeling
 - data indexing
 - large dataset management
 - technical analysis
@@ -215,6 +228,10 @@ See [README.md](README.md) for query patterns and [schema.md](schema.md) for con
 - microstructure noise modeling
 - epps effect
 - signature plots
+- market volatility
+- finra regulations
+- circuit breakers
+- regulatory effectiveness
 - clustering methods time series
 - statistical modeling diffusion processes
 - maximum likelihood estimation mle quasi mle
@@ -232,7 +249,6 @@ See [README.md](README.md) for query patterns and [schema.md](schema.md) for con
 - code integration
 - market sentiment analysis
 - social media analytics
-- hadoop
 - aws
 - high performance computing r
 - xts package
@@ -264,6 +280,10 @@ See [README.md](README.md) for query patterns and [schema.md](schema.md) for con
 - oil prices housing market
 - unemployment rate correlation
 - population correlation
+- low default portfolios
+- probability default pd estimation
+- basel ii compliance
+- statistical modeling limitations
 - financial dependence analysis
 - independent component analysis
 - distance covariance finance
@@ -287,18 +307,22 @@ See [README.md](README.md) for query patterns and [schema.md](schema.md) for con
 - simulation platforms
 - software tools
 - resource orchestration
+- strategic portfolio allocation
 - r c integration
-- rcpp
 - rinside
 - market data handling
 - indexing techniques
 - database design
 - market structure changes
 - reg nms market regulation
-- flash crash analysis
 - speed trading
 - coopetition trading firms
 - tail dependence
+- insurance claims reserving
+- stochastic reserving methods
+- capital management
+- chainladder package
+- traditional vs modern reserving techniques
 - technical pattern recognition
 - quantitative trading strategies
 - real time portfolio monitoring
@@ -306,6 +330,12 @@ See [README.md](README.md) for query patterns and [schema.md](schema.md) for con
 - market signal detection
 - analytics platforms
 - distributed systems
+- signal extraction
+- real time filtering
+- dfa
+- noise suppression
+- mean variance analysis
+- sustainability metrics
 - hotelling tests
 - sample size calculation
 - empirical asset pricing
@@ -318,19 +348,38 @@ See [README.md](README.md) for query patterns and [schema.md](schema.md) for con
 - r solvers
 - l1 regression
 - solver interoperability
+- sharpe ratio comparison
+- peer performance evaluation
+- statistical methods finance
+- cointegration models
+- structural econometrics
+- foreign exchange markets
+- dynamic price discovery measures
 - web application frameworks
 - rinside integration
 - wt toolkit
 - r c web apps
 - deployment challenges
+- googlevis package
+- lloyd s insurance market
 - lock avoidance
 - quality assurance
 - time series data management
+- illiquid debt valuation
+- term structure models
+- yield spreads
+- solvency analysis
 - monetary policy analysis
 - lasso assisted var lavar
 - high dimensional econometrics
 - economic forecasting
-- large scale data analysis
+- textual analysis
+- financial text processing
+- big data finance
+- memory management
+- news sentiment analysis
+- stock market prediction
+- nlp techniques
 - numerical stability
 - mcmc
 - monte carlo simulation
@@ -338,9 +387,13 @@ See [README.md](README.md) for query patterns and [schema.md](schema.md) for con
 - basel ii
 - loss distribution approach lda
 - vectorized operations
+- messaging patterns
+- elastic computing
 - data table package
 - efficient coding
 - tutorial methodology
+- intraday trading
+- r tools quantitative finance
 - c r type mapping
 - example driven programming
 - r package development rcpp
@@ -365,12 +418,14 @@ See [README.md](README.md) for query patterns and [schema.md](schema.md) for con
 - hybrid monte carlo
 - sensitivity analysis
 - complex event processing
+- equity portfolios
+- regression based methods
+- multi period linking
 - portfolio allocation
 - clustering methods
 - robust covariance estimation
 - market risk factors
 - diversification benefits
-- statistical finance
 - covariance forecasting
 - portfolio optimisation
 - principal component analysis pca
@@ -398,6 +453,9 @@ See [README.md](README.md) for query patterns and [schema.md](schema.md) for con
 - credit risk
 - liquidity compensation
 - corporate bonds
+- federal reserve policy
+- taylor rule
+- econometrics
 - markov models
 - exchange traded derivatives
 - lifecycle analysis
@@ -418,7 +476,6 @@ See [README.md](README.md) for query patterns and [schema.md](schema.md) for con
 - r quantlib integration
 - quantitative finance libraries
 - interoperability between r c
-- array databases
 - r interfaces
 - linear algebra
 - data storage
@@ -430,6 +487,10 @@ See [README.md](README.md) for query patterns and [schema.md](schema.md) for con
 - ex post risk analysis
 - performanceanalytics package development
 - code porting
+- volatility smile
+- computational error
+- implied volatility
+- numerical methods
 - risk neutral density rnd
 - greeks calculation
 - statistical factor analysis
@@ -472,8 +533,6 @@ See [README.md](README.md) for query patterns and [schema.md](schema.md) for con
 - performance metrics
 - robust regression
 - cone constrained programming
-- backtest overfitting
-- overfitting prevention
 - stochastic dominance
 - smooth transition ar models
 - twinkle package implementation
@@ -542,6 +601,8 @@ See [README.md](README.md) for query patterns and [schema.md](schema.md) for con
 - stl boost usage
 - price predictability
 - applications
+- quality minus junk strategy
+- factor measurement
 - stepwise correlation
 - momentum
 - correlation ranking
@@ -606,7 +667,6 @@ See [README.md](README.md) for query patterns and [schema.md](schema.md) for con
 - database connectivity
 - web data handling
 - quantitative trading challenges
-- strategy development
 - human factor trading
 - backtesting pitfalls
 - hft profitability
@@ -618,7 +678,6 @@ See [README.md](README.md) for query patterns and [schema.md](schema.md) for con
 - s p 500
 - graph algorithms
 - multivariate outlier detection
-- price discovery
 - etfs
 - multivariate time series
 - energy distance
@@ -639,8 +698,13 @@ See [README.md](README.md) for query patterns and [schema.md](schema.md) for con
 - financial network analysis
 - swift data infrastructure
 - cross border transactions
+- hierarchical optimization
+- feasible space analysis
 - rcpparmadillo usage
 - stl boost integration
+- bayesian time series analysis
+- educational resources
+- mit licensing
 - challenges algorithmic investing
 - misconceptions about ml quant funds
 - data driven investing vs traditional methods
@@ -668,7 +732,6 @@ See [README.md](README.md) for query patterns and [schema.md](schema.md) for con
 - leveraged etf volatility
 - nonparametric density estimation
 - simulation methods
-- stochastic volatility models
 - calibration financial models
 - pde methods
 - pricing errors
@@ -678,10 +741,13 @@ See [README.md](README.md) for query patterns and [schema.md](schema.md) for con
 - liquidity measurement methodologies
 - fixed income market illiquidity
 - etf nav discrepancy analysis
+- high frequency trading data analysis
+- interactive visualization
+- big data processing r
+- financial anomaly detection
 - market quality
 - liquidity
 - regulatory analysis
-- liquidity provision
 - order book dynamics
 - market structure
 - tick data management
@@ -737,6 +803,9 @@ See [README.md](README.md) for query patterns and [schema.md](schema.md) for con
 - statistical analysis finance
 - monotonicity constraints
 - regression models
+- regularized regression
+- c library development
+- lasso ridge algorithms
 - market timing strategies
 - linguistics quantitative finance
 - sapir whorf hypothesis
@@ -755,6 +824,7 @@ See [README.md](README.md) for query patterns and [schema.md](schema.md) for con
 - seasonality adjustment
 - multivariate volatility forecasting
 - energy agriculture futures
+- transaction cost analysis
 - computational complexity
 - algorithm efficiency
 - trade offs software optimization
@@ -771,6 +841,8 @@ See [README.md](README.md) for query patterns and [schema.md](schema.md) for con
 - shiny apps
 - rcpp integration r
 - data aggregation
+- financial market microstructure
+- order book analysis
 - return volatility
 - market microstructure noise
 - institutional investors
@@ -779,6 +851,13 @@ See [README.md](README.md) for query patterns and [schema.md](schema.md) for con
 - order routing
 - execution quality
 - empirical analysis
+- machine learning trading
+- manager selection
+- lookback windows
+- dynamic investing strategies
+- visualization r
+- equity factor portfolios
+- performance analysis
 - sentiment analysis corporate emails
 - email length as financial indicator
 - comparative analysis news content
@@ -786,7 +865,6 @@ See [README.md](README.md) for query patterns and [schema.md](schema.md) for con
 - data science practices
 - tooling efficiency
 - continuous time garch models
-- high frequency data analysis
 - monte carlo risk simulation
 - random forest aggregation
 - energy market modeling
@@ -860,6 +938,10 @@ See [README.md](README.md) for query patterns and [schema.md](schema.md) for con
 - maximum likelihood estimation
 - heston model calibration
 - statistical parameter estimation
+- reproducible finance
+- etf mapping
+- interactive data visualization
+- geospatial analysis
 - markov switching models
 - risk forecasting
 - markov switching garch models
@@ -876,8 +958,14 @@ See [README.md](README.md) for query patterns and [schema.md](schema.md) for con
 - sports betting markets
 - probability modeling
 - dynamic model calibration
+- krylov subspaces
+- matrix computations
+- network centrality
+- matrix completion
 - stl type mapping
 - multivariate analysis
+- quantitative strategy evaluation
+- walk forward analysis
 - spread analysis
 - ornstein uhlenbeck models
 - industry profitability
@@ -901,6 +989,9 @@ See [README.md](README.md) for query patterns and [schema.md](schema.md) for con
 - bankruptcy risk modeling
 - kernel density estimation kde
 - non parametric models
+- ordinal regression
+- r package mvord
+- correlated data analysis
 - vine copula models
 - portfolio risk management
 - community detection
@@ -941,7 +1032,6 @@ See [README.md](README.md) for query patterns and [schema.md](schema.md) for con
 - spx options
 - vix futures
 - esg investing
-- sustainable investing
 - alpha generation
 - risk return analysis
 - index performance
@@ -953,6 +1043,8 @@ See [README.md](README.md) for query patterns and [schema.md](schema.md) for con
 - bitcoin api implementation
 - blockchain analysis
 - data retrieval from bitcoin
+- forecast combination
+- statistical forecasting
 - cryptocurrency forecasting
 - dynamic model averaging
 - deep learning alpha generation
@@ -994,6 +1086,9 @@ See [README.md](README.md) for query patterns and [schema.md](schema.md) for con
 - currency risk
 - price adjustment
 - international capm
+- performance simulations
+- round turn trade simulation
+- stylized facts
 - options private equity funds
 - incomplete markets
 - derivative pricing
@@ -1109,6 +1204,7 @@ See [README.md](README.md) for query patterns and [schema.md](schema.md) for con
 - financial crises analysis
 - debt structure modeling
 - machine learning applications economics
+- c integration
 - pca limitations
 - weak factors
 - hedge fund performance evaluation
@@ -1138,7 +1234,6 @@ See [README.md](README.md) for query patterns and [schema.md](schema.md) for con
 - c optimization
 - markowitz portfolio
 - portfolio performance attribution
-- brinson model
 - factor selection
 - quantitative portfolio management
 - interbank lending networks
@@ -1180,7 +1275,6 @@ See [README.md](README.md) for query patterns and [schema.md](schema.md) for con
 - quantum annealing
 - backtest experiments
 - design experiments
-- parameter optimization
 - statistical methods quantitative finance
 - non standard errors
 - reproducibility finance
@@ -1442,7 +1536,6 @@ See [README.md](README.md) for query patterns and [schema.md](schema.md) for con
 - spread trading
 - returns based analysis
 - position sizing
-- backtesting methodologies
 - cloud computing finance
 - performance metrics trading strategies
 - common backtesting pitfalls
@@ -1464,36 +1557,36 @@ See [README.md](README.md) for query patterns and [schema.md](schema.md) for con
 | Method | Talks | Page |
 |---|---:|---|
 | principal component analysis pca | 14 | [methods/principal_component_analysis_pca.md](methods/principal_component_analysis_pca.md) |
-| monte carlo simulations | 10 | [methods/monte_carlo_simulations.md](methods/monte_carlo_simulations.md) |
+| monte carlo simulations | 13 | [methods/monte_carlo_simulations.md](methods/monte_carlo_simulations.md) |
 | regression analysis | 9 | [methods/regression_analysis.md](methods/regression_analysis.md) |
 | mean variance optimization | 8 | [methods/mean_variance_optimization.md](methods/mean_variance_optimization.md) |
 | cross validation | 8 | [methods/cross_validation.md](methods/cross_validation.md) |
+| kalman filter | 6 | [methods/kalman_filter.md](methods/kalman_filter.md) |
 | monte carlo simulation | 6 | [methods/monte_carlo_simulation.md](methods/monte_carlo_simulation.md) |
+| parallel processing | 6 | [methods/parallel_processing.md](methods/parallel_processing.md) |
+| logistic regression | 6 | [methods/logistic_regression.md](methods/logistic_regression.md) |
+| linear regression | 6 | [methods/linear_regression.md](methods/linear_regression.md) |
+| backtesting | 6 | [methods/backtesting.md](methods/backtesting.md) |
+| maximum likelihood estimation | 5 | [methods/maximum_likelihood_estimation.md](methods/maximum_likelihood_estimation.md) |
 | gibbs sampling | 5 | [methods/gibbs_sampling.md](methods/gibbs_sampling.md) |
-| logistic regression | 5 | [methods/logistic_regression.md](methods/logistic_regression.md) |
 | lasso | 5 | [methods/lasso.md](methods/lasso.md) |
-| linear regression | 5 | [methods/linear_regression.md](methods/linear_regression.md) |
-| parallel processing | 5 | [methods/parallel_processing.md](methods/parallel_processing.md) |
-| backtesting | 5 | [methods/backtesting.md](methods/backtesting.md) |
 | rcpp | 4 | [methods/rcpp.md](methods/rcpp.md) |
-| maximum likelihood estimation | 4 | [methods/maximum_likelihood_estimation.md](methods/maximum_likelihood_estimation.md) |
-| kalman filter | 4 | [methods/kalman_filter.md](methods/kalman_filter.md) |
+| risk budgeting | 4 | [methods/risk_budgeting.md](methods/risk_budgeting.md) |
 | maximum likelihood estimation mle | 4 | [methods/maximum_likelihood_estimation_mle.md](methods/maximum_likelihood_estimation_mle.md) |
 | factor models | 4 | [methods/factor_models.md](methods/factor_models.md) |
 | lasso regression | 4 | [methods/lasso_regression.md](methods/lasso_regression.md) |
 | simulation studies | 4 | [methods/simulation_studies.md](methods/simulation_studies.md) |
 | random forest | 4 | [methods/random_forest.md](methods/random_forest.md) |
+| bayesian inference | 3 | [methods/bayesian_inference.md](methods/bayesian_inference.md) |
 | quadratic programming | 3 | [methods/quadratic_programming.md](methods/quadratic_programming.md) |
 | differential evolution algorithm | 3 | [methods/differential_evolution_algorithm.md](methods/differential_evolution_algorithm.md) |
 | distributed computing | 3 | [methods/distributed_computing.md](methods/distributed_computing.md) |
 | black litterman model | 3 | [methods/black_litterman_model.md](methods/black_litterman_model.md) |
+| mapreduce | 3 | [methods/mapreduce.md](methods/mapreduce.md) |
 | time series analysis | 3 | [methods/time_series_analysis.md](methods/time_series_analysis.md) |
 | mean variance portfolio optimization | 3 | [methods/mean_variance_portfolio_optimization.md](methods/mean_variance_portfolio_optimization.md) |
 | ordinary least squares ols | 3 | [methods/ordinary_least_squares_ols.md](methods/ordinary_least_squares_ols.md) |
-| rcpp sugar syntax | 3 | [methods/rcpp_sugar_syntax.md](methods/rcpp_sugar_syntax.md) |
-| vector autoregression var | 3 | [methods/vector_autoregression_var.md](methods/vector_autoregression_var.md) |
-| markov chain monte carlo mcmc | 3 | [methods/markov_chain_monte_carlo_mcmc.md](methods/markov_chain_monte_carlo_mcmc.md) |
-<details><summary>Rare methods (1 talk each, 1506)</summary>
+<details><summary>Rare methods (1 talk each, 1632)</summary>
 
 - rprof
 - rprofmem
@@ -1530,7 +1623,6 @@ See [README.md](README.md) for query patterns and [schema.md](schema.md) for con
 - covariance matrix calculation
 - portfolio analysis factor exposures
 - garch 1 1 model
-- markov switching models
 - indirect inference
 - black litterman portfolio optimization
 - particle learning pl
@@ -1555,10 +1647,7 @@ See [README.md](README.md) for query patterns and [schema.md](schema.md) for con
 - rcpp c integration
 - convolution examples
 - linear regression gsl armadillo
-- cuda
 - stream api
-- qr decomposition
-- matrix multiplication
 - linear modeling
 - custom callback implementation
 - real time bars processing
@@ -1573,6 +1662,9 @@ See [README.md](README.md) for query patterns and [schema.md](schema.md) for con
 - cvar as objective function
 - cvar as constraint
 - deoptim optimization
+- esper epl event processing language
+- callback handling
+- pipeline concurrency
 - crossover signals
 - trend following strategy
 - adaptive quadrature package adapt
@@ -1582,19 +1674,37 @@ See [README.md](README.md) for query patterns and [schema.md](schema.md) for con
 - garch markov regime switching model
 - importance sampling
 - gaussian distribution modeling
+- granger causality testing
 - hadoop distributed file system hdfs
 - rhipe r hadoop integration parallel execution
 - quantile calculation large datasets
 - factorial design experiments
+- tm map
+- stemdocument
+- hive
 - block maxima
 - peaks over threshold
 - generalized extreme value distribution
 - generalized pareto distribution
 - poisson point process
+- realized volatility rv
+- effective spread es
+- aggregation functions
+- variance covariance model
+- constant correlation model ccm
+- multigroup model mgm
+- single index model sim
+- getreturns
+- stockmodel
+- optimalport
+- testport
 - data preprocessing
 - r analytics
 - onetick query integration
 - real time event processing
+- mdfa
+- moving average ma filters
+- bandpass filters
 - indirect inference ii
 - efficient method moments emm
 - gmm
@@ -1616,6 +1726,8 @@ See [README.md](README.md) for query patterns and [schema.md](schema.md) for con
 - conditional intensity modeling
 - signature plot analysis
 - epps effect quantification
+- back testing
+- statistical analysis trade data
 - agglomerative divisive clustering algorithms
 - distance measures time series euclidean sts dtw markov operator distance
 - maximum likelihood estimation mle diffusion processes
@@ -1633,7 +1745,6 @@ See [README.md](README.md) for query patterns and [schema.md](schema.md) for con
 - volatility filtering
 - self organizing fuzzy neural networks
 - mood tracking tools opinionfinder gpoms
-- hadoop
 - aws emr
 - s3 data transfer
 - r functional programming examples
@@ -1670,12 +1781,19 @@ See [README.md](README.md) for query patterns and [schema.md](schema.md) for con
 - total least squares tls
 - pearson correlation
 - regression model
+- most prudent principle
+- upper confidence bounds estimation
+- inter temporal correlation matrix analysis
+- asset value change modeling
 - independent component analysis ica
 - distance covariance
 - prototype based programming
 - environment manipulation
 - delegation
 - currying
+- two factor stochastic volatility model
+- nelder mead optimization
+- cuda c gpu acceleration
 - xml rpc client side api
 - reference classes builder static brewery
 - rhttpd internal server
@@ -1699,6 +1817,8 @@ See [README.md](README.md) for query patterns and [schema.md](schema.md) for con
 - bitmap indexing
 - rle compression
 - wah bitmap compression
+- exponential smoothing
+- time series cross validation
 - statistical arbitrage
 - volatility arbitrage
 - risk reversals
@@ -1708,6 +1828,14 @@ See [README.md](README.md) for query patterns and [schema.md](schema.md) for con
 - portfolio optimization tail dependence
 - comparison diversification strategies gmv mdp erc mtd
 - risk contribution analysis
+- chainladder package
+- mack method
+- bootstrap
+- munich chain ladder
+- multivariate chain ladder
+- generalised linear models glms
+- bayesian methods
+- loss development factor fitting
 - computational algorithm technical pattern definition
 - seasonality analysis
 - quantmod getquote quantstrat add signal
@@ -1716,6 +1844,12 @@ See [README.md](README.md) for query patterns and [schema.md](schema.md) for con
 - task callback functions signal checking
 - historical simulations
 - customizable securities portfolios
+- direct filter approach dfa
+- i mdfa
+- mean square optimization
+- cosine law
+- pca dimension reduction
+- shrinkage covariance matrix estimation
 - hotelling t
 - non central t distribution
 - f distribution
@@ -1733,14 +1867,38 @@ See [README.md](README.md) for query patterns and [schema.md](schema.md) for con
 - l constraint
 - q objective
 - roi solve solver interface
+- studentized test statistic ledoit wolf
+- storey s procedure estimating p0
+- reduced form cointegration
+- structural cointegration model
+- svar methodology
+- p t decomposition
+- impulse response functions
 - wt toolkit features comet programming unified rendering api websockets
 - rinside integration rcpp
 - qt wt conversion
+- googlevis api integration
+- interactive chart generation
+- statistical analysis r
 - tframe time series abstraction
 - setrng random number generation control
 - padi vendor api abstraction
 - tsdbi standardized database interface
+- penalized spline models
+- nonlinear optimization yield spreads
+- solvency analysis framework
 - factor augmented var favar
+- naive bayes classifier
+- n grams
+- harvard iv dictionary
+- notre dame dictionary
+- big matrix data structures
+- parallel processing foreach domc
+- disk backed data storage
+- text mining
+- nlp techniques sentence detection sentiment lexicons
+- corpus scoring positive negative word counts
+- r packages tm opennlp webcorpus
 - singular value decomposition svd
 - irlb algorithm
 - doornik s cointegration method
@@ -1756,11 +1914,18 @@ See [README.md](README.md) for query patterns and [schema.md](schema.md) for con
 - reduce
 - replicate
 - functional programming filter reduce
+- zeromq zmq messaging patterns
+- doredis elastic computing
+- scidb array operations
 - sd
 - 
 - set functions
 - joins
 - sql analogies
+- sma indicators
+- stop limit orders
+- parameter robustness testing
+- order chains
 - rcpp sugar vectorized operations
 - cppfunction sourcecpp c integration
 - stl type mapping
@@ -1787,6 +1952,8 @@ See [README.md](README.md) for query patterns and [schema.md](schema.md) for con
 - bucket aggregation
 - corporate action adjustment
 - cep complex event processing
+- brinson model allocation selection interaction effects
+- regression based attribution
 - hierarchical clustering
 - equal risk contribution erc
 - pairwise robust covariance estimates
@@ -1832,6 +1999,8 @@ See [README.md](README.md) for query patterns and [schema.md](schema.md) for con
 - multiple regression analysis
 - liquidity premium modeling
 - statistical analysis trace data
+- dynamic linear model dlm
+- taylor rule
 - bayesian gibbs sampling
 - dirichlet distribution
 - empirical cumulative distribution function ecdf
@@ -1862,6 +2031,9 @@ See [README.md](README.md) for query patterns and [schema.md](schema.md) for con
 - distribution analysis financial returns
 - code porting
 - replicating statistical models
+- black scholes merton model inversion
+- root finding techniques bisection secant regula falsi dekker brent newton raphson
+- quadruple precision arithmetic
 - non parametric estimator
 - single lognormal black scholes merton
 - generalized beta
@@ -1871,7 +2043,6 @@ See [README.md](README.md) for query patterns and [schema.md](schema.md) for con
 - payoff plotting
 - deoptim
 - random portfolios sample simplex grid
-- roi solvers
 - crra utility maximization
 - time series regression
 - principal components analysis
@@ -1992,7 +2163,6 @@ See [README.md](README.md) for query patterns and [schema.md](schema.md) for con
 - replicate division
 - bates model
 - fourier cosine method
-- differential evolution deoptim
 - parallel reduction shared memory
 - constrained least squares optimization
 - bayesian hierarchical linear mixed models bhlm
@@ -2006,7 +2176,6 @@ See [README.md](README.md) for query patterns and [schema.md](schema.md) for con
 - almgren chriss portfolios from sorts
 - factor model moment estimates
 - random portfolios algorithm
-- differential evolution
 - particle swarm optimization
 - calendar time sampling
 - business time sampling
@@ -2019,6 +2188,9 @@ See [README.md](README.md) for query patterns and [schema.md](schema.md) for con
 - c 11 features
 - deoptim package
 - eqdist etest function from energy package
+- p b ratio formula
+- filter companies function
+- get info tidyinfo functions
 - stepwise correlation ranking
 - momentum ranking
 - volatility ranking
@@ -2099,7 +2271,6 @@ See [README.md](README.md) for query patterns and [schema.md](schema.md) for con
 - mahalanobis distance
 - iterated reweighted mcd irmcd
 - vecm estimation
-- cointegration analysis
 - price discovery share decomposition
 - e cp3o procedure
 - energy distance calculation
@@ -2112,7 +2283,6 @@ See [README.md](README.md) for query patterns and [schema.md](schema.md) for con
 - centrality calculation bonacich 1987
 - fragility metric r e d e d
 - entity resolution
-- graph theory
 - centrality measures
 - igraph
 - sna
@@ -2121,6 +2291,9 @@ See [README.md](README.md) for query patterns and [schema.md](schema.md) for con
 - rcharts visualization
 - closeness centrality metrics
 - swift mt format parsing
+- simplex method
+- particle swarm optimization pso
+- generalized simulated annealing gensa
 - rcpp export
 - stl transform
 - boost integration
@@ -2166,6 +2339,9 @@ See [README.md](README.md) for query patterns and [schema.md](schema.md) for con
 - calculating liquidity spread as absolute difference between etf price nav
 - black scholes model adaptation illiquidity measurement implied by option formula notation
 - time series analysis etf nav divergence
+- windowed realized volatility
+- outlier detection
+- data rolling up construct order books
 - difference differences regression
 - intra day price movement analysis
 - exogenous event analysis
@@ -2223,6 +2399,9 @@ See [README.md](README.md) for query patterns and [schema.md](schema.md) for con
 - arborist
 - regmono
 - random forest splitting constraints
+- coordinate descent
+- penalized iteratively reweighted least squares pirls
+- safe strong variable selection rules
 - correlation screening
 - kitchen sink ks model
 - correlation screening cs
@@ -2249,6 +2428,10 @@ See [README.md](README.md) for query patterns and [schema.md](schema.md) for con
 - exponentially weighted moving average ewma covariance matrices
 - seasonal adjustment returns by month
 - generalized autoregressive conditional heteroskedasticity garch models
+- feather serialization
+- doredis parallel computing
+- scidb streaming api
+- ec2 instance configuration
 - benchmarking
 - doubling ratio experiments
 - algorithmic optimization
@@ -2260,12 +2443,25 @@ See [README.md](README.md) for query patterns and [schema.md](schema.md) for con
 - c 11 features rcpp
 - linking external libraries mlpack armadillo
 - xts time series analysis
-- dplyr data manipulation
 - data table efficient data handling
 - highfrequency high frequency data analysis
+- effective spread
+- bidask changes
+- market depth stats
+- trade imbalance
+- vpin
 - tsrv estimator
 - control variables market cap liquidity return turnover
 - test variables order market share routed orders cancellations
+- coin flipping model
+- trend following
+- ensemble
+- long short ensemble
+- network graphs
+- r visualization ggplot2 igraph
+- portfolioanalytics r package
+- crra utility function
+- random portfolio generation
 - moving average stock return analysis
 - regression modeling e g table 2 coefficient estimates email sentiment length vs stock returns
 - sentiment analysis harvard business review hbr lexicons
@@ -2368,6 +2564,10 @@ See [README.md](README.md) for query patterns and [schema.md](schema.md) for con
 - hermite expansion likelihood approximation
 - jacobian based likelihood transformation
 - numerical optimization parameter estimation
+- shiny app development
+- leaflet interactive maps
+- data wrangling r
+- geospatial data merging
 - msgarch models
 - gjr models
 - value at risk var tests
@@ -2389,6 +2589,11 @@ See [README.md](README.md) for query patterns and [schema.md](schema.md) for con
 - skellam process
 - dynamic model calibration real time odds
 - conditional probability calculations
+- tcor algorithm
+- svd
+- biclustering
+- krylov subspace methods
+- svt singular value thresholding
 - rcpp functions cppfunction sourcecpp
 - rcpparmadillo linear algebra
 - rcppmlpack machine learning
@@ -2398,6 +2603,11 @@ See [README.md](README.md) for query patterns and [schema.md](schema.md) for con
 - tukey huber model
 - robust covariance matrix estimation
 - iterative weighted least squares
+- macd trend following
+- signal analysis threshold crossing
+- parameter distribution testing
+- deflated sharpe ratio adjustment
+- walk forward parameter optimization
 - ornstein uhlenbeck model estimation
 - cointegration analysis urca package
 - linear regression spread parameters
@@ -2414,6 +2624,12 @@ See [README.md](README.md) for query patterns and [schema.md](schema.md) for con
 - matrix parallelization
 - kernel density estimators kde
 - monotonically constrained regression
+- multivariate ordinal regression
+- pairwise likelihood estimation
+- cor general error structure
+- cor ar1 error structure
+- mvlogit link function
+- mvprobit link function
 - arfima garch models
 - bayesian estimation rjags
 - vine copula structure d vine
@@ -2471,6 +2687,9 @@ See [README.md](README.md) for query patterns and [schema.md](schema.md) for con
 - s4 class implementation
 - rpc json api calls
 - blockchain data parsing
+- ols combination
+- simple averaging
+- complete subset regressions
 - dynamic linear models dlm
 - dynamic model averaging dma
 - dynamic model selection dms
@@ -2499,7 +2718,6 @@ See [README.md](README.md) for query patterns and [schema.md](schema.md) for con
 - turn month tom
 - federal open market committee fomc
 - state dependent momentum sdm
-- walk forward optimization
 - gradient boosting
 - autocorrelation analysis acf
 - realized variance calculation
@@ -2521,6 +2739,8 @@ See [README.md](README.md) for query patterns and [schema.md](schema.md) for con
 - sum auto regressive coefficients
 - test portfolios price adjustment
 - econometric modeling vpin size turnover institutional ownership
+- random sampling constrained by stylized facts
+- blotter txnsim function
 - black scholes model adaptation
 - factor decomposition b
 - cash flow replication
@@ -2649,6 +2869,7 @@ See [README.md](README.md) for query patterns and [schema.md](schema.md) for con
 - clustering analysis hopkins statistic mclust
 - correlation analysis pearson spearman
 - data preprocessing log transformation outlier handling
+- rcpp cppfunction
 - pca based factor analysis
 - higher order cumulant matrices
 - eigenvalue ratio selection
@@ -2813,7 +3034,6 @@ See [README.md](README.md) for query patterns and [schema.md](schema.md) for con
 - predictive regressions
 - autoregressive conditional duration acd model
 - bayesian inference r stan package
-- rmse evaluation
 - temporal fusion transformers tft
 - autogluon
 - flaml
@@ -2980,7 +3200,6 @@ See [README.md](README.md) for query patterns and [schema.md](schema.md) for con
 - trade summary function
 - mbo match details function
 - order book reconstruction
-- cvar
 - equal exposure
 - minimum volatility
 - inverse volatility

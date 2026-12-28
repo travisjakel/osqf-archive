@@ -102,8 +102,8 @@ _2024 · Giles Heywood_
 - Long Swings in Urban Development. Manuel Gottlieb (1976). <https://www.nber.org/books-and-chapters/long-swings-urban-development>
 
 ## See also
-- [`years/2024.md`](../years/2024.md)
-- [`speakers/giles_heywood.md`](../speakers/giles_heywood.md)
+- [`years/2024.md`](../wiki/years/2024.md)
+- [`speakers/giles_heywood.md`](../wiki/speakers/giles_heywood.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (5/5), source=ocr(paddle)*

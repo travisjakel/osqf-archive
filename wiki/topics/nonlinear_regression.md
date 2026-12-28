@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this topic.
 
 ## Talks
-- 2009 — David Ruppert — [Statistics for Financial Engineering: Some Examples](../notes/2009__david_ruppert.md)
-- 2025 — Fred Viole — [Partial Moments in QF](../notes/2025__fred_viole.md)
+- 2009 — David Ruppert — [Statistics for Financial Engineering: Some Examples](../../notes/2009__david_ruppert.md)
+- 2025 — Fred Viole — [Partial Moments in QF](../../notes/2025__fred_viole.md)
 

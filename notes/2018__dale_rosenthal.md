@@ -72,9 +72,9 @@ _2018 · Dale Rosenthal (Q36)_
 - farmdocdaily.illinois.edu/2017/02/...
 
 ## See also
-- [`years/2018.md`](../years/2018.md)
-- [`speakers/dale_rosenthal.md`](../speakers/dale_rosenthal.md)
-- [`topics/financial_modeling.md`](../topics/financial_modeling.md)
+- [`years/2018.md`](../wiki/years/2018.md)
+- [`speakers/dale_rosenthal.md`](../wiki/speakers/dale_rosenthal.md)
+- [`topics/financial_modeling.md`](../wiki/topics/financial_modeling.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*

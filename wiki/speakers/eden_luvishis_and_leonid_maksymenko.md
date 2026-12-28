@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2022 — [Financial Applications of Linear Risk Management via Non-linear Machine Learning](../notes/2022__eden_luvishis_and_leonid_maksymenko.md)
+- 2022 — [Financial Applications of Linear Risk Management via Non-linear Machine Learning](../../notes/2022__eden_luvishis_and_leonid_maksymenko.md)
 

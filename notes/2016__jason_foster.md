@@ -83,8 +83,8 @@ Variances inflation factors
 - BlackRock Global Investment Outlook (Apr-2016)
 
 ## See also
-- [`years/2016.md`](../years/2016.md)
-- [`speakers/jason_foster.md`](../speakers/jason_foster.md)
+- [`years/2016.md`](../wiki/years/2016.md)
+- [`speakers/jason_foster.md`](../wiki/speakers/jason_foster.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (4/4), source=ocr(paddle)*

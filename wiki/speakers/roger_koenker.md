@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2009 — [Quantile Regression in R: For Fin and Fun](../notes/2009__roger_koenker.md)
+- 2009 — [Quantile Regression in R: For Fin and Fun](../../notes/2009__roger_koenker.md)
 

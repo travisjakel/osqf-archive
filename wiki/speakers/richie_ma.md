@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2025 — [cme.mdp: Analyzing CME Market Data in R](../notes/2025__richie_ma.md)
+- 2025 — [cme.mdp: Analyzing CME Market Data in R](../../notes/2025__richie_ma.md)
 

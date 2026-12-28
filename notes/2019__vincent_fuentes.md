@@ -82,9 +82,9 @@ _2019 · Vincent Fuentes (Charles Schwab & Co., Inc.)_
 - The Minimum Regularized Covariance Determinant Estimator. Kris Boudt, Peter Rousseeuw, Steven Vanduffel et al. (2017). <https://doi.org/10.2139/ssrn.2905259> (free copy: <https://lirias.kuleuven.be/retrieve/b4bd67cd-8e14-4469-a378-530eb296025a>)
 
 ## See also
-- [`years/2019.md`](../years/2019.md)
-- [`speakers/vincent_fuentes.md`](../speakers/vincent_fuentes.md)
-- [`topics/portfolio_optimization.md`](../topics/portfolio_optimization.md)
+- [`years/2019.md`](../wiki/years/2019.md)
+- [`speakers/vincent_fuentes.md`](../wiki/speakers/vincent_fuentes.md)
+- [`topics/portfolio_optimization.md`](../wiki/topics/portfolio_optimization.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=25% (1/4)*

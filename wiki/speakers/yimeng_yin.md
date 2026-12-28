@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2019 — [Analyzing the Interplay Between Public Pension Finances and Governmental Finances: Lessons from Linking an Economic Model to a Pension Fund Model](../notes/2019__yimeng_yin.md)
+- 2019 — [Analyzing the Interplay Between Public Pension Finances and Governmental Finances: Lessons from Linking an Economic Model to a Pension Fund Model](../../notes/2019__yimeng_yin.md)
 

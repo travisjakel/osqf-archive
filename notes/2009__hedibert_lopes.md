@@ -70,9 +70,9 @@ _2009 · Hedibert Lopes (Booth School of Business, University of Chicago)_
 - Godsill, Doucet and West (2004)
 
 ## See also
-- [`years/2009.md`](../years/2009.md)
-- [`speakers/hedibert_lopes.md`](../speakers/hedibert_lopes.md)
-- [`topics/bayesian_inference.md`](../topics/bayesian_inference.md)
+- [`years/2009.md`](../wiki/years/2009.md)
+- [`speakers/hedibert_lopes.md`](../wiki/speakers/hedibert_lopes.md)
+- [`topics/bayesian_inference.md`](../wiki/topics/bayesian_inference.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=0% (0/3), source=ocr(paddle)*

@@ -71,8 +71,8 @@ _2013 · Grant Cavanaugh (University of Kentucky)_
 *(none extracted)*
 
 ## See also
-- [`years/2013.md`](../years/2013.md)
-- [`speakers/grant_cavanaugh.md`](../speakers/grant_cavanaugh.md)
+- [`years/2013.md`](../wiki/years/2013.md)
+- [`speakers/grant_cavanaugh.md`](../wiki/speakers/grant_cavanaugh.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3)*

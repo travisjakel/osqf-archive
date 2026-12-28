@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2013 — [Using quantstrat to evaluate intraday trading strategies](../notes/2013__humme_and_peterson.md)
+- 2013 — [Using quantstrat to evaluate intraday trading strategies](../../notes/2013__humme_and_peterson.md)
 

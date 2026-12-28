@@ -19,6 +19,6 @@ verified:
 2 talk(s) at OSQF.
 
 ## Talks
-- 2018 — [A Practitioner's Defense of the Use of Auto-Trading Algorithms](../notes/2018__phillip_guerra.md)
-- 2019 — [Things that make you go Hmm...: Getting dependent mixture models all mixed up](../notes/2019__phillip_guerra.md)
+- 2018 — [A Practitioner's Defense of the Use of Auto-Trading Algorithms](../../notes/2018__phillip_guerra.md)
+- 2019 — [Things that make you go Hmm...: Getting dependent mixture models all mixed up](../../notes/2019__phillip_guerra.md)
 

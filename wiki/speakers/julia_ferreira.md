@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2024 — [Transmuting Unequally-Spaced Data: A MIDAS Touch to Forecast Real GDP Growth](../notes/2024__julia_ferreira.md)
+- 2024 — [Transmuting Unequally-Spaced Data: A MIDAS Touch to Forecast Real GDP Growth](../../notes/2024__julia_ferreira.md)
 

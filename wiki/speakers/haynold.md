@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2011 — [RserveCLI: An Rserve Client Implementation for CLI/.NET](../notes/2011__haynold.md)
+- 2011 — [RserveCLI: An Rserve Client Implementation for CLI/.NET](../../notes/2011__haynold.md)
 

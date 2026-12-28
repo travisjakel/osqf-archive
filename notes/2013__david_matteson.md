@@ -74,9 +74,9 @@ _2013 · David Matteson (Cornell University)_
 - Locally stationary vector processes and adaptive multivariate modeling. David S. Matteson, Nicholas A. James, William B. Nicholson et al. (2013), *2013 IEEE International Conference on Acoustics, Speech and Signal Processing*. <https://doi.org/10.1109/icassp.2013.6639369>
 
 ## See also
-- [`years/2013.md`](../years/2013.md)
-- [`speakers/david_matteson.md`](../speakers/david_matteson.md)
-- [`topics/change_point_analysis.md`](../topics/change_point_analysis.md)
+- [`years/2013.md`](../wiki/years/2013.md)
+- [`speakers/david_matteson.md`](../wiki/speakers/david_matteson.md)
+- [`topics/change_point_analysis.md`](../wiki/topics/change_point_analysis.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3)*

@@ -82,9 +82,9 @@ _2018 · Kris Boudt_
 - Honey, I Shrunk the Sample Covariance Matrix. Olivier Ledoit, Michael Wolf (2004), *The Journal of Portfolio Management*. <https://doi.org/10.3905/jpm.2004.110> (free copy: <https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=433840>)
 
 ## See also
-- [`years/2018.md`](../years/2018.md)
-- [`speakers/kris_boudt.md`](../speakers/kris_boudt.md)
-- [`topics/robust_statistics.md`](../topics/robust_statistics.md)
+- [`years/2018.md`](../wiki/years/2018.md)
+- [`speakers/kris_boudt.md`](../wiki/speakers/kris_boudt.md)
+- [`topics/robust_statistics.md`](../wiki/topics/robust_statistics.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*

@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2014 — [Anti-Money Laundering and Suspicious Activity Reporting: A New Hope](../notes/2014__casey_king.md)
+- 2014 — [Anti-Money Laundering and Suspicious Activity Reporting: A New Hope](../../notes/2014__casey_king.md)
 

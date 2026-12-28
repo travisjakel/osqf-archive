@@ -73,8 +73,8 @@ _2010 · Ulrich_
 *(none extracted)*
 
 ## See also
-- [`years/2010.md`](../years/2010.md)
-- [`speakers/ulrich.md`](../speakers/ulrich.md)
+- [`years/2010.md`](../wiki/years/2010.md)
+- [`speakers/ulrich.md`](../wiki/speakers/ulrich.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3)*

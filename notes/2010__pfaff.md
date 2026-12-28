@@ -89,8 +89,8 @@ _2010 · Pfaff (Invesco Asset Management Deutschland GmbH)_
 - An Introduction to Copulas. Roger B. Nelsen (1999), *Lecture Notes in Statistics*. <https://doi.org/10.1007/978-1-4757-3076-0>
 
 ## See also
-- [`years/2010.md`](../years/2010.md)
-- [`speakers/pfaff.md`](../speakers/pfaff.md)
+- [`years/2010.md`](../wiki/years/2010.md)
+- [`speakers/pfaff.md`](../wiki/speakers/pfaff.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3)*

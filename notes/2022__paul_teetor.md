@@ -70,9 +70,9 @@ _2022 · Paul Teetor_
 *(none extracted)*
 
 ## See also
-- [`years/2022.md`](../years/2022.md)
-- [`speakers/paul_teetor.md`](../speakers/paul_teetor.md)
-- [`topics/risk_management.md`](../topics/risk_management.md)
+- [`years/2022.md`](../wiki/years/2022.md)
+- [`speakers/paul_teetor.md`](../wiki/speakers/paul_teetor.md)
+- [`topics/risk_management.md`](../wiki/topics/risk_management.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3)*

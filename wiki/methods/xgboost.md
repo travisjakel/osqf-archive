@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this method.
 
 ## Talks
-- 2022 — Matt Dancho — [M6 Financial Forecasting Competition: What we've learned](../notes/2022__matt_dancho.md)
-- 2025 — Davide Pandini — [From Regression to Neural Networks: Evaluating AI Models for Real-World Financial Trading Strategies](../notes/2025__davide_pandini.md)
+- 2022 — Matt Dancho — [M6 Financial Forecasting Competition: What we've learned](../../notes/2022__matt_dancho.md)
+- 2025 — Davide Pandini — [From Regression to Neural Networks: Evaluating AI Models for Real-World Financial Trading Strategies](../../notes/2025__davide_pandini.md)
 

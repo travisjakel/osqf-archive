@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this method.
 
 ## Talks
-- 2011 — Teetor — [Better Hedge Ratios](../notes/2011__teetor.md)
-- 2013 — Giles Heywood — [Covariance forecasting for portfolio optimisation](../notes/2013__giles_heywood.md)
+- 2011 — Teetor — [Better Hedge Ratios](../../notes/2011__teetor.md)
+- 2013 — Giles Heywood — [Covariance forecasting for portfolio optimisation](../../notes/2013__giles_heywood.md)
 

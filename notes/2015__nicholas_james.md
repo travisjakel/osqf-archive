@@ -80,9 +80,9 @@ b is too slow.
 - Change Points via Probabilistically Pruned Objectives. Nicholas A. James, David S. Matteson (2015), *arXiv*. <https://arxiv.org/abs/1505.04302> (free copy: <https://arxiv.org/abs/1505.04302>)
 
 ## See also
-- [`years/2015.md`](../years/2015.md)
-- [`speakers/nicholas_james.md`](../speakers/nicholas_james.md)
-- [`topics/change_point_analysis.md`](../topics/change_point_analysis.md)
+- [`years/2015.md`](../wiki/years/2015.md)
+- [`speakers/nicholas_james.md`](../wiki/speakers/nicholas_james.md)
+- [`topics/change_point_analysis.md`](../wiki/topics/change_point_analysis.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=50% (2/4)*

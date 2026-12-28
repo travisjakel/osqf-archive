@@ -19,8 +19,8 @@ verified:
 4 talk(s) at OSQF.
 
 ## Talks
-- 2013 — [OneTick and R: Handling High and Low Frequency Data](../notes/2013__maria_belianina.md)
-- 2014 — [Multi-Factor Models and Analytics with R, OneTick, and OneQuantData](../notes/2014__maria_belianina.md)
-- 2015 — [An Introduction to OneTick](../notes/2015__maria_belianina.md)
-- 2016 — [OneTick and R](../notes/2016__maria_belianina.md)
+- 2013 — [OneTick and R: Handling High and Low Frequency Data](../../notes/2013__maria_belianina.md)
+- 2014 — [Multi-Factor Models and Analytics with R, OneTick, and OneQuantData](../../notes/2014__maria_belianina.md)
+- 2015 — [An Introduction to OneTick](../../notes/2015__maria_belianina.md)
+- 2016 — [OneTick and R](../../notes/2016__maria_belianina.md)
 

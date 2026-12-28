@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this method.
 
 ## Talks
-- 2018 — Che Guan — [Machine Learning Application in Digital Currency Price Prediction](../notes/2018__che_guan.md)
-- 2023 — Carlos Carvalho — [Bayesian Time Series](../notes/2023__carlos_carvalho.md)
+- 2018 — Che Guan — [Machine Learning Application in Digital Currency Price Prediction](../../notes/2018__che_guan.md)
+- 2023 — Carlos Carvalho — [Bayesian Time Series](../../notes/2023__carlos_carvalho.md)
 

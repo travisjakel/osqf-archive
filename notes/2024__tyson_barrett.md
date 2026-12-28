@@ -78,9 +78,9 @@ _2024 · Tyson Barrett (Highmark Health, Barrett Evaluation, LLC)_
 - github.com/Rdatatable/data.table/GOVERNANCE.md
 
 ## See also
-- [`years/2024.md`](../years/2024.md)
-- [`speakers/tyson_barrett.md`](../speakers/tyson_barrett.md)
-- [`topics/r_programming.md`](../topics/r_programming.md)
+- [`years/2024.md`](../wiki/years/2024.md)
+- [`speakers/tyson_barrett.md`](../wiki/speakers/tyson_barrett.md)
+- [`topics/r_programming.md`](../wiki/topics/r_programming.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (4/4), source=ocr(paddle)*

@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2015 — [Parallel and other simulations in R made easy: An end-to-end study](../notes/2015__marius_hofert.md)
+- 2015 — [Parallel and other simulations in R made easy: An end-to-end study](../../notes/2015__marius_hofert.md)
 

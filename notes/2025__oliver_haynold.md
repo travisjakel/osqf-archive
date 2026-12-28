@@ -84,8 +84,8 @@ _2025 · Oliver Haynold (CME Group)_
 - The Grammar of Graphics, 2nd ed. (Springer, 2005)
 
 ## See also
-- [`years/2025.md`](../years/2025.md)
-- [`speakers/oliver_haynold.md`](../speakers/oliver_haynold.md)
+- [`years/2025.md`](../wiki/years/2025.md)
+- [`speakers/oliver_haynold.md`](../wiki/speakers/oliver_haynold.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=0% (0/4)*

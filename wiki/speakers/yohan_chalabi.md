@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2009 — [Econometrics and Practice: Mind the Gap](../notes/2009__yohan_chalabi.md)
+- 2009 — [Econometrics and Practice: Mind the Gap](../../notes/2009__yohan_chalabi.md)
 

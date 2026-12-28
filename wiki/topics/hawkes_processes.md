@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this topic.
 
 ## Talks
-- 2011 — Dunand-Chatellet — [Mutually Exciting Hawkes Processes for Microstructure Noise Modelling](../notes/2011__dunand_chatellet.md)
-- 2019 — Dean Markwick — [Hierarchical nonparametric Hawkes processes with applications to finance](../notes/2019__dean_markwick.md)
+- 2011 — Dunand-Chatellet — [Mutually Exciting Hawkes Processes for Microstructure Noise Modelling](../../notes/2011__dunand_chatellet.md)
+- 2019 — Dean Markwick — [Hierarchical nonparametric Hawkes processes with applications to finance](../../notes/2019__dean_markwick.md)
 

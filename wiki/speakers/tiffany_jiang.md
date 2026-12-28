@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2019 — [Using Statistical Learning to Analyze Merger Activity](../notes/2019__tiffany_jiang.md)
+- 2019 — [Using Statistical Learning to Analyze Merger Activity](../../notes/2019__tiffany_jiang.md)
 

@@ -19,6 +19,6 @@ verified:
 2 talk(s) at OSQF.
 
 ## Talks
-- 2016 — [Forecast combinations in R using the ForecastCombinations package](../notes/2016__eran_raviv.md)
-- 2018 — [Forecast Combinations in R using the ForecastComb Package](../notes/2018__eran_raviv.md)
+- 2016 — [Forecast combinations in R using the ForecastCombinations package](../../notes/2016__eran_raviv.md)
+- 2018 — [Forecast Combinations in R using the ForecastComb Package](../../notes/2018__eran_raviv.md)
 

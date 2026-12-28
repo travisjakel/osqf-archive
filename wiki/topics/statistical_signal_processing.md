@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this topic.
 
 ## Talks
-- 2024 — Marc Wildi — [Forecasting vs. Looking-Ahead: Instilling Effective Leads into Classic Forecast Designs](../notes/2024__marc_wildi.md)
-- 2025 — Killian Tattan — [Signal Quantiling & Signal Combination in the Cross-Section](../notes/2025__killian_tattan.md)
+- 2024 — Marc Wildi — [Forecasting vs. Looking-Ahead: Instilling Effective Leads into Classic Forecast Designs](../../notes/2024__marc_wildi.md)
+- 2025 — Killian Tattan — [Signal Quantiling & Signal Combination in the Cross-Section](../../notes/2025__killian_tattan.md)
 

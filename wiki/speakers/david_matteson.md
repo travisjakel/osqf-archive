@@ -19,7 +19,7 @@ verified:
 3 talk(s) at OSQF.
 
 ## Talks
-- 2009 — [ICA for Multivariate Nonlinear Financial Time Series](../notes/2009__david_matteson.md)
-- 2013 — [Nonparametric Estimation of Stationarity and Change Points in Finance](../notes/2013__david_matteson.md)
-- 2014 — [Identifying Recessions in Real-Time Using Time-Freq. Functional Models](../notes/2014__david_matteson.md)
+- 2009 — [ICA for Multivariate Nonlinear Financial Time Series](../../notes/2009__david_matteson.md)
+- 2013 — [Nonparametric Estimation of Stationarity and Change Points in Finance](../../notes/2013__david_matteson.md)
+- 2014 — [Identifying Recessions in Real-Time Using Time-Freq. Functional Models](../../notes/2014__david_matteson.md)
 

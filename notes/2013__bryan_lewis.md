@@ -1,6 +1,6 @@
 ---
 type: Talk
-title: The scidb packagean R interface to SciDB
+title: "The scidb package: an R interface to SciDB"
 description: "The scidb R package provides an interface to SciDB, a distributed array database optimized for parallel sparse/dense linear algebra."
 timestamp: "2026-12-28T00:00:00Z"
 year: 2013
@@ -14,15 +14,15 @@ file_url: "https://rinfinance.s3.amazonaws.com/past.rinfinance.com/agenda/2013/t
 file_local: "./_cache/files/2013/2013__bryan_lewis.pdf"
 slug: 2013__bryan_lewis
 status: archived
-tags: [osqf, 2013, bryan_lewis]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
+tags: [osqf, 2013, bryan_lewis, array_databases]
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T23:02:31Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
     checked: [links]
 ---
 
-# The scidb packagean R interface to SciDB
+# The scidb package: an R interface to SciDB
 
 _2013 · Bryan Lewis (Paradigm4)_
 
@@ -86,8 +86,9 @@ Values can be aggregated, along dimensions optionally over windows
 - NCBI 1K Genome Browser
 
 ## See also
-- [`years/2013.md`](../years/2013.md)
-- [`speakers/bryan_lewis.md`](../speakers/bryan_lewis.md)
+- [`years/2013.md`](../wiki/years/2013.md)
+- [`speakers/bryan_lewis.md`](../wiki/speakers/bryan_lewis.md)
+- [`topics/array_databases.md`](../wiki/topics/array_databases.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*

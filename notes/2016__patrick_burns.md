@@ -77,9 +77,9 @@ _2016 · Patrick Burns_
 - Sapir-Whorf Hypothesis
 
 ## See also
-- [`years/2016.md`](../years/2016.md)
-- [`speakers/patrick_burns.md`](../speakers/patrick_burns.md)
-- [`methods/agent_based_modeling.md`](../methods/agent_based_modeling.md)
+- [`years/2016.md`](../wiki/years/2016.md)
+- [`speakers/patrick_burns.md`](../wiki/speakers/patrick_burns.md)
+- [`methods/agent_based_modeling.md`](../wiki/methods/agent_based_modeling.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=75% (3/4)*

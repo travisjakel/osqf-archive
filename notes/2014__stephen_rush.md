@@ -79,9 +79,9 @@ _2014 · Stephen Rush (The University of Connecticut School of Business)_
 - Easley, Lopez de Prado, and O’Hara (2012)
 
 ## See also
-- [`years/2014.md`](../years/2014.md)
-- [`speakers/stephen_rush.md`](../speakers/stephen_rush.md)
-- [`topics/informed_trading.md`](../topics/informed_trading.md)
+- [`years/2014.md`](../wiki/years/2014.md)
+- [`speakers/stephen_rush.md`](../wiki/speakers/stephen_rush.md)
+- [`topics/informed_trading.md`](../wiki/topics/informed_trading.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3)*

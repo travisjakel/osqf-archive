@@ -76,9 +76,9 @@ _2019 · Andrew Nguyen (Federal Reserve Board of Governors, Federal Reserve Bank
 *(none extracted)*
 
 ## See also
-- [`years/2019.md`](../years/2019.md)
-- [`speakers/andrew_nguyen.md`](../speakers/andrew_nguyen.md)
-- [`methods/logistic_regression.md`](../methods/logistic_regression.md)
+- [`years/2019.md`](../wiki/years/2019.md)
+- [`speakers/andrew_nguyen.md`](../wiki/speakers/andrew_nguyen.md)
+- [`methods/logistic_regression.md`](../wiki/methods/logistic_regression.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (4/4), source=ocr(paddle)*

@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2017 — [A Nonparametric Estimate of the Risk-Neutral Density and Its Applications](../notes/2017__shuang_zhou.md)
+- 2017 — [A Nonparametric Estimate of the Risk-Neutral Density and Its Applications](../../notes/2017__shuang_zhou.md)
 

@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2009 — [Particle Learning and Smoothing](../notes/2009__hedibert_lopes.md)
+- 2009 — [Particle Learning and Smoothing](../../notes/2009__hedibert_lopes.md)
 

@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this topic.
 
 ## Talks
-- 2015 — Matthew Dixon — [Risk Decomposition for Fund Managers](../notes/2015__matthew_dixon.md)
-- 2018 — Wilmer Pineda — [Bayesian Estimation of Stock Market Value at Risk Using Vine-Copula models](../notes/2018__wilmer_pineda.md)
+- 2015 — Matthew Dixon — [Risk Decomposition for Fund Managers](../../notes/2015__matthew_dixon.md)
+- 2018 — Wilmer Pineda — [Bayesian Estimation of Stock Market Value at Risk Using Vine-Copula models](../../notes/2018__wilmer_pineda.md)
 

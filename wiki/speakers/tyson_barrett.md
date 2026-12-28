@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2024 — [Using and Contributing to the data.table Package for Efficient Big Data Analysis](../notes/2024__tyson_barrett.md)
+- 2024 — [Using and Contributing to the data.table Package for Efficient Big Data Analysis](../../notes/2024__tyson_barrett.md)
 

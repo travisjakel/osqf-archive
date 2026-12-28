@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this method.
 
 ## Talks
-- 2009 — Eric Zivot — [Making the Transition from S-PLUS and S+Finmetrics and Using R in a Hedge Fund of Funds Environment](../notes/2009__eric_zivot.md)
-- 2016 — Frank Diebold — [Estimating Global Bank Network Connectedness](../notes/2016__frank_diebold.md)
+- 2009 — Eric Zivot — [Making the Transition from S-PLUS and S+Finmetrics and Using R in a Hedge Fund of Funds Environment](../../notes/2009__eric_zivot.md)
+- 2016 — Frank Diebold — [Estimating Global Bank Network Connectedness](../../notes/2016__frank_diebold.md)
 

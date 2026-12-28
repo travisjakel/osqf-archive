@@ -84,8 +84,8 @@ _2011 · Gramacy (Booth School of Business, The University of Chicago)_
 - Klein & Bawa, 1976
 
 ## See also
-- [`years/2011.md`](../years/2011.md)
-- [`speakers/gramacy.md`](../speakers/gramacy.md)
+- [`years/2011.md`](../wiki/years/2011.md)
+- [`speakers/gramacy.md`](../wiki/speakers/gramacy.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=80% (4/5), source=ocr(paddle)*

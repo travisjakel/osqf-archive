@@ -78,8 +78,8 @@ _2025 · Kris Boudt (Dutch Central Bank (Annick van Ool))_
 - Van Leeuwen (2012, 2014)
 
 ## See also
-- [`years/2025.md`](../years/2025.md)
-- [`speakers/kris_boudt.md`](../speakers/kris_boudt.md)
+- [`years/2025.md`](../wiki/years/2025.md)
+- [`speakers/kris_boudt.md`](../wiki/speakers/kris_boudt.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*

@@ -78,8 +78,8 @@ _2015 · Oleg Bondarenko (University of Illinois at Chicago)_
 - Menkveld and Yueshen (2013)
 
 ## See also
-- [`years/2015.md`](../years/2015.md)
-- [`speakers/oleg_bondarenko.md`](../speakers/oleg_bondarenko.md)
+- [`years/2015.md`](../wiki/years/2015.md)
+- [`speakers/oleg_bondarenko.md`](../wiki/speakers/oleg_bondarenko.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=33% (1/3), source=ocr(paddle)*

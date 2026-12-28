@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2025 — [The Hard, Transition, and the Calm Times](../notes/2025__emmanuel_senyo_fianu.md)
+- 2025 — [The Hard, Transition, and the Calm Times](../../notes/2025__emmanuel_senyo_fianu.md)
 

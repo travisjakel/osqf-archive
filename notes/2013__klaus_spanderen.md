@@ -86,8 +86,8 @@ _2013 · Klaus Spanderen_
 - Accelerating Exotic Option Pricing and Model Calibration Using GPUs. André Bernemann, Ralph Schreyer, Klaus Spanderen (2011), *SSRN Electronic Journal*. <https://doi.org/10.2139/ssrn.1753596>
 
 ## See also
-- [`years/2013.md`](../years/2013.md)
-- [`speakers/klaus_spanderen.md`](../speakers/klaus_spanderen.md)
+- [`years/2013.md`](../wiki/years/2013.md)
+- [`speakers/klaus_spanderen.md`](../wiki/speakers/klaus_spanderen.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (4/4), source=ocr(paddle)*

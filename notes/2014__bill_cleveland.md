@@ -84,10 +84,10 @@ _2014 · Bill Cleveland (Purdue University, Pacific Northwest National Laborator
 *(none extracted)*
 
 ## See also
-- [`years/2014.md`](../years/2014.md)
-- [`speakers/bill_cleveland.md`](../speakers/bill_cleveland.md)
-- [`topics/big_data_analysis.md`](../topics/big_data_analysis.md)
-- [`methods/logistic_regression.md`](../methods/logistic_regression.md)
+- [`years/2014.md`](../wiki/years/2014.md)
+- [`speakers/bill_cleveland.md`](../wiki/speakers/bill_cleveland.md)
+- [`topics/big_data_analysis.md`](../wiki/topics/big_data_analysis.md)
+- [`methods/logistic_regression.md`](../wiki/methods/logistic_regression.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (5/5), source=ocr(paddle)*

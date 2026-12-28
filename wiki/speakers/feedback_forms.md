@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2013 — [](../notes/2013__feedback_forms.md)
+- 2013 — [](../../notes/2013__feedback_forms.md)
 

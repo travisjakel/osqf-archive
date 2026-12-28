@@ -19,6 +19,6 @@ verified:
 2 talk(s) at OSQF.
 
 ## Talks
-- 2017 — [Risk and Performance Estimator Standard Errors for Serially Correlated Returns](../notes/2017__xin_chen.md)
-- 2018 — [Generalized Linear Model Fitting with Elastic Net Regularization for Gamma Distributed Data using Rcpp](../notes/2018__xin_chen.md)
+- 2017 — [Risk and Performance Estimator Standard Errors for Serially Correlated Returns](../../notes/2017__xin_chen.md)
+- 2018 — [Generalized Linear Model Fitting with Elastic Net Regularization for Gamma Distributed Data using Rcpp](../../notes/2018__xin_chen.md)
 

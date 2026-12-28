@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2019 — [Contrasting GARCH daily variance predictions between foreign exchange returns and carry trade strategy returns](../notes/2019__larissa_adamiec.md)
+- 2019 — [Contrasting GARCH daily variance predictions between foreign exchange returns and carry trade strategy returns](../../notes/2019__larissa_adamiec.md)
 

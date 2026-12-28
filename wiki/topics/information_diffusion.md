@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this topic.
 
 ## Talks
-- 2015 — Stephen Rush — [Information Diffusion in Equity Markets](../notes/2015__stephen_rush.md)
-- 2018 — Stephen Rush — [Currency Risk and Information Diffusion](../notes/2018__stephen_rush.md)
+- 2015 — Stephen Rush — [Information Diffusion in Equity Markets](../../notes/2015__stephen_rush.md)
+- 2018 — Stephen Rush — [Currency Risk and Information Diffusion](../../notes/2018__stephen_rush.md)
 

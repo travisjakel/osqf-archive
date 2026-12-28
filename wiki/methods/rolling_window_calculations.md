@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this method.
 
 ## Talks
-- 2016 — Jason Foster — [Multi-Asset Principal Component Regression using RcppParallel](../notes/2016__jason_foster.md)
-- 2022 — Jerzy Pawlowski — [Package backpack for Fast Backtest Simulations of Trading Strategies](../notes/2022__jerzy_pawlowski.md)
+- 2016 — Jason Foster — [Multi-Asset Principal Component Regression using RcppParallel](../../notes/2016__jason_foster.md)
+- 2022 — Jerzy Pawlowski — [Package backpack for Fast Backtest Simulations of Trading Strategies](../../notes/2022__jerzy_pawlowski.md)
 

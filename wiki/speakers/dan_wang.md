@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2025 — [Strategy Backtesting in the Cloud](../notes/2025__dan_wang.md)
+- 2025 — [Strategy Backtesting in the Cloud](../../notes/2025__dan_wang.md)
 

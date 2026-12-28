@@ -65,10 +65,10 @@ _2018 · Majeed Simaan (Rensselaer Polytechnic Institute / Stevens Institute of 
 - Bernstein, 2011 (Sharpe citation)
 
 ## See also
-- [`years/2018.md`](../years/2018.md)
-- [`speakers/majeed_simaan.md`](../speakers/majeed_simaan.md)
-- [`topics/asset_allocation.md`](../topics/asset_allocation.md)
-- [`methods/mean_variance_optimization_mvo.md`](../methods/mean_variance_optimization_mvo.md)
+- [`years/2018.md`](../wiki/years/2018.md)
+- [`speakers/majeed_simaan.md`](../wiki/speakers/majeed_simaan.md)
+- [`topics/asset_allocation.md`](../wiki/topics/asset_allocation.md)
+- [`methods/mean_variance_optimization_mvo.md`](../wiki/methods/mean_variance_optimization_mvo.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=50% (1/2)*

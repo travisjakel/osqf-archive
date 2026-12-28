@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this topic.
 
 ## Talks
-- 2014 — Matthew Clegg — [On the Persistence of Cointegration in Pairs Trading](../notes/2014__matthew_clegg.md)
-- 2017 — Jonas Rende — [partialCI: An R package for the analysis of partially cointegrated time series](../notes/2017__jonas_rende.md)
+- 2014 — Matthew Clegg — [On the Persistence of Cointegration in Pairs Trading](../../notes/2014__matthew_clegg.md)
+- 2017 — Jonas Rende — [partialCI: An R package for the analysis of partially cointegrated time series](../../notes/2017__jonas_rende.md)
 

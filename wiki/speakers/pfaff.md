@@ -19,7 +19,7 @@ verified:
 3 talk(s) at OSQF.
 
 ## Talks
-- 2010 — [Risk Modeling with R](../notes/2010__pfaff.md)
-- 2011 — [Interfacing NEOS from R: The rneos Package](../notes/2011__pfaff.md)
-- 2012 — [Diversification Reconsidered: Minimum Tail Dependence](../notes/2012__pfaff.md)
+- 2010 — [Risk Modeling with R](../../notes/2010__pfaff.md)
+- 2011 — [Interfacing NEOS from R: The rneos Package](../../notes/2011__pfaff.md)
+- 2012 — [Diversification Reconsidered: Minimum Tail Dependence](../../notes/2012__pfaff.md)
 

@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this topic.
 
 ## Talks
-- 2018 — Glenn Schultz — [Fixed Income Analytics at Scale: Using R and Bond Lab to Improve the UST Securities Market](../notes/2018__glenn_schultz.md)
-- 2025 — Steven Sklar — [The Future of Fast Databases: Lessons from a Decade of QuestDB](../notes/2025__steven_sklar.md)
+- 2018 — Glenn Schultz — [Fixed Income Analytics at Scale: Using R and Bond Lab to Improve the UST Securities Market](../../notes/2018__glenn_schultz.md)
+- 2025 — Steven Sklar — [The Future of Fast Databases: Lessons from a Decade of QuestDB](../../notes/2025__steven_sklar.md)
 

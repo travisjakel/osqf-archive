@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2012 — [Examining the Revolution: How Technology is Changing the Trading Landscape](../notes/2012__blair_hull.md)
+- 2012 — [Examining the Revolution: How Technology is Changing the Trading Landscape](../../notes/2012__blair_hull.md)
 

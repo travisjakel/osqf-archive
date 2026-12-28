@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2025 — [Simulating Multivariate Variables Using Non-Parametric Smoothed Historical Data Procedures](../notes/2025__joseph_atwood.md)
+- 2025 — [Simulating Multivariate Variables Using Non-Parametric Smoothed Historical Data Procedures](../../notes/2025__joseph_atwood.md)
 

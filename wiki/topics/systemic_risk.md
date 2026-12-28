@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this topic.
 
 ## Talks
-- 2016 — Frank Diebold — [Estimating Global Bank Network Connectedness](../notes/2016__frank_diebold.md)
-- 2017 — Dave DeMers — [Risk Fast and Slow](../notes/2017__dave_demers.md)
+- 2016 — Frank Diebold — [Estimating Global Bank Network Connectedness](../../notes/2016__frank_diebold.md)
+- 2017 — Dave DeMers — [Risk Fast and Slow](../../notes/2017__dave_demers.md)
 

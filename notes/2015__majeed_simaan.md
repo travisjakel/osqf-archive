@@ -70,9 +70,9 @@ _2015 · Majeed Simaan (RPI)_
 - DeMiguel et al (2013)
 
 ## See also
-- [`years/2015.md`](../years/2015.md)
-- [`speakers/majeed_simaan.md`](../speakers/majeed_simaan.md)
-- [`topics/portfolio_optimization.md`](../topics/portfolio_optimization.md)
+- [`years/2015.md`](../wiki/years/2015.md)
+- [`speakers/majeed_simaan.md`](../wiki/speakers/majeed_simaan.md)
+- [`topics/portfolio_optimization.md`](../wiki/topics/portfolio_optimization.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=50% (2/4), source=ocr(paddle)*

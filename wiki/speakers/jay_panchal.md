@@ -19,6 +19,6 @@ verified:
 2 talk(s) at OSQF.
 
 ## Talks
-- 2022 — [qicR: Quantum Information & Computation in R - Bringing quantum computing to the R ecosystem](../notes/2022__jay_panchal.md)
-- 2023 — [TBA: Quantum Computing Update](../notes/2023__jay_panchal.md)
+- 2022 — [qicR: Quantum Information & Computation in R - Bringing quantum computing to the R ecosystem](../../notes/2022__jay_panchal.md)
+- 2023 — [TBA: Quantum Computing Update](../../notes/2023__jay_panchal.md)
 

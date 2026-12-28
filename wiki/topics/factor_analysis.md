@@ -19,7 +19,7 @@ verified:
 3 talk(s) discuss this topic.
 
 ## Talks
-- 2018 — Xiao Qiao — [Correlated Idiosyncratic Volatility Shocks](../notes/2018__xiao_qiao.md)
-- 2022 — Kris Boudt — [Estimation of Factors Using Higher-Order Multi-cumulants in Weak Factor Models](../notes/2022__kris_boudt.md)
-- 2023 — Ryan Brown — [Risk Management Challenges in Sustainability Themed Portfolios](../notes/2023__ryan_brown.md)
+- 2018 — Xiao Qiao — [Correlated Idiosyncratic Volatility Shocks](../../notes/2018__xiao_qiao.md)
+- 2022 — Kris Boudt — [Estimation of Factors Using Higher-Order Multi-cumulants in Weak Factor Models](../../notes/2022__kris_boudt.md)
+- 2023 — Ryan Brown — [Risk Management Challenges in Sustainability Themed Portfolios](../../notes/2023__ryan_brown.md)
 

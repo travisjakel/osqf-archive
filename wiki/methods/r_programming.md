@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this method.
 
 ## Talks
-- 2012 — Kapler — [Seasonality Analysis and Pattern Matching in R](../notes/2012__kapler.md)
-- 2016 — Patrick Burns — [Some Linguistics of Quantitative Finance](../notes/2016__patrick_burns.md)
+- 2012 — Kapler — [Seasonality Analysis and Pattern Matching in R](../../notes/2012__kapler.md)
+- 2016 — Patrick Burns — [Some Linguistics of Quantitative Finance](../../notes/2016__patrick_burns.md)
 

@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2010 — [GPU computing with the gputools package](../notes/2010__buckner_and_seligman.md)
+- 2010 — [GPU computing with the gputools package](../../notes/2010__buckner_and_seligman.md)
 

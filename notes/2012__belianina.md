@@ -75,8 +75,8 @@ _2012 · Belianina (Director, Pre-Sales Engineering Support)_
 - R/Finance 2012: Applied Finance with R
 
 ## See also
-- [`years/2012.md`](../years/2012.md)
-- [`speakers/belianina.md`](../speakers/belianina.md)
+- [`years/2012.md`](../wiki/years/2012.md)
+- [`speakers/belianina.md`](../wiki/speakers/belianina.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=50% (1/2)*

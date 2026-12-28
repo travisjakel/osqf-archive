@@ -76,8 +76,8 @@ _2014 · Rohini Grover_
 - Grover & Thomas (2012)
 
 ## See also
-- [`years/2014.md`](../years/2014.md)
-- [`speakers/rohini_grover.md`](../speakers/rohini_grover.md)
+- [`years/2014.md`](../wiki/years/2014.md)
+- [`speakers/rohini_grover.md`](../wiki/speakers/rohini_grover.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=50% (2/4), source=ocr(paddle)*

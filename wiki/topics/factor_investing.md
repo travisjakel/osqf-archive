@@ -19,6 +19,6 @@ verified:
 2 talk(s) discuss this topic.
 
 ## Talks
-- 2018 — Guanhao Feng — [Deep Learning Alpha](../notes/2018__guanhao_feng.md)
-- 2019 — Jingyu He — [Factor Investing: Hierarchical Ensemble Learning](../notes/2019__jingyu_he.md)
+- 2018 — Guanhao Feng — [Deep Learning Alpha](../../notes/2018__guanhao_feng.md)
+- 2019 — Jingyu He — [Factor Investing: Hierarchical Ensemble Learning](../../notes/2019__jingyu_he.md)
 

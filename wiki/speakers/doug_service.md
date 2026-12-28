@@ -19,5 +19,5 @@ verified:
 1 talk(s) at OSQF.
 
 ## Talks
-- 2016 — [Leveraging Azure Compute from R](../notes/2016__doug_service.md)
+- 2016 — [Leveraging Azure Compute from R](../../notes/2016__doug_service.md)
 

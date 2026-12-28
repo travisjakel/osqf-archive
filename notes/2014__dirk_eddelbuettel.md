@@ -77,9 +77,9 @@ _2014 · Dirk Eddelbuettel_
 - Rcpp Gallery articles
 
 ## See also
-- [`years/2014.md`](../years/2014.md)
-- [`speakers/dirk_eddelbuettel.md`](../speakers/dirk_eddelbuettel.md)
-- [`topics/rcpp_integration.md`](../topics/rcpp_integration.md)
+- [`years/2014.md`](../wiki/years/2014.md)
+- [`speakers/dirk_eddelbuettel.md`](../wiki/speakers/dirk_eddelbuettel.md)
+- [`topics/rcpp_integration.md`](../wiki/topics/rcpp_integration.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3), source=ocr(paddle)*
