@@ -14,14 +14,26 @@ project: not affiliated with or endorsed by the osQF conference.
 
 ## Chat with the archive in five minutes
 
-No models, no GPU, no server needed:
+No models, no GPU, no server needed. You need Python 3.10 or newer.
 
-1. `pip install "mcp>=1.9,<2" "duckdb>=1.1"` (`mcp` 2.x removed the `FastMCP`
-   API this server uses)
-2. Download `notes.duckdb` from this repo's **Releases** (~35 MB).
-3. Register the stdio server in your MCP client (Claude Desktop, Claude Code,
-   Cursor, ...) — full copy-paste configs in
-   [`osqf_mcp/CLIENT_SETUP.md`](osqf_mcp/CLIENT_SETUP.md).
+1. Install the archive's server (git is not needed):
+
+   ```bash
+   pip install "https://github.com/travisjakel/osqf-archive/archive/refs/heads/main.zip#subdirectory=osqf_mcp"
+   ```
+
+2. Download
+   [`notes.duckdb`](https://github.com/travisjakel/osqf-archive/releases/latest/download/notes.duckdb)
+   (about 30 MB) from this repo's **Releases**.
+3. Check that it answers. In the folder that holds the file:
+
+   ```bash
+   python -c "from osqf_mcp.server import search_talks; print(search_talks('regime switching', k=2))"
+   ```
+
+4. Register the server in your MCP client (Claude Desktop, Claude Code,
+   Cursor, ...). [`osqf_mcp/CLIENT_SETUP.md`](osqf_mcp/CLIENT_SETUP.md) has
+   the configs to copy.
 
 Then ask things like *"Who are the recurring experts on portfolio optimization
 and what did they present most recently?"* or *"Which talks covered regime
@@ -38,7 +50,7 @@ It needs the shared bearer token from the conference talk's closing slide.
 | `notes/` | 626 derived talk notes (markdown; headline, key findings with verbatim evidence quotes, methods, source URL) |
 | `wiki/` | rollup pages: years, speakers, 199 topics, 111 methods |
 | `R/pipeline/` | the 8-stage build pipeline (scrape → text extract → OCR gate → LLM extraction → render → embed → paper harvest → MCP precompute) |
-| `R/query.R`, `R/assoc.R` | semantic search + Personalized-PageRank associative retrieval |
+| `R/query.R`, `R/assoc.R` | the same search from R, plus Personalized-PageRank associative retrieval (setup below) |
 | `python/pixel/` | PixelRAG layer: page rendering, pixel embedding (late-interaction), VLM reader with crop-on-demand zoom, OCR serving |
 | `osqf_mcp/` | the MCP server (stdio + authenticated HTTP), see its `CLIENT_SETUP.md` |
 | `docs/` | the retrieval **decision matrix** and the paper |
@@ -46,6 +58,22 @@ It needs the shared bearer token from the conference talk's closing slide.
 Release assets (not tracked): `notes.duckdb` — chunks + embeddings, notes,
 manifest, tags, precomputed related-talks/experts tables, and a persisted
 full-text index so search works with zero models.
+
+## Search it from R
+
+`R/query.R` searches the same database. Unlike the Python route it needs a
+local embedding server: [Ollama](https://ollama.com) with
+`ollama pull nomic-embed-text`, or see the settings under "Rebuild it yourself".
+
+1. Clone or download this repo.
+2. Make a folder `embeddings/` in it and put two files from the **Releases**
+   there: `notes.duckdb` and `talk_tags.fst`.
+3. From the repo's root:
+
+   ```r
+   source("R/query.R")
+   osqf_query("regime switching", k = 5)
+   ```
 
 ## How it was built
 

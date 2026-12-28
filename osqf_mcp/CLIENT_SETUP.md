@@ -56,18 +56,51 @@ is forever and needs nothing from anyone.
 
 ## B. Offline (runs on your laptop, no server, no account)
 
-1. `pip install "mcp>=1.9,<2" "duckdb>=1.1"` (Python ≥ 3.10; `mcp` 2.x removed the
-   `FastMCP` API this server uses)
-2. Download **`notes.duckdb`** from the repo's Release assets (~60 MB).
-3. Point your MCP client at the package over stdio:
+You need Python 3.10 or newer.
 
-```bash
-claude mcp add osqf-archive \
-  --env OSQF_DB=/path/to/notes.duckdb \
-  -- python -m osqf_mcp
-```
+1. Install the server. This also installs the two libraries it uses, and git
+   is not needed:
 
-(or the equivalent `command`/`args`/`env` block in Claude Desktop.)
+   ```bash
+   pip install "https://github.com/travisjakel/osqf-archive/archive/refs/heads/main.zip#subdirectory=osqf_mcp"
+   ```
+
+2. Download
+   [**`notes.duckdb`**](https://github.com/travisjakel/osqf-archive/releases/latest/download/notes.duckdb)
+   from the repo's Release assets (about 30 MB).
+3. Check that it answers. In the folder that holds `notes.duckdb`:
+
+   ```bash
+   python -c "from osqf_mcp.server import search_talks; print(search_talks('regime switching', k=2))"
+   ```
+
+4. Point your MCP client at it over stdio.
+
+   **Claude Code**
+
+   ```bash
+   claude mcp add osqf-archive \
+     --env OSQF_DB=/path/to/notes.duckdb \
+     -- python -m osqf_mcp
+   ```
+
+   **Claude Desktop** (`claude_desktop_config.json`)
+
+   ```json
+   {
+     "mcpServers": {
+       "osqf-archive": {
+         "command": "python",
+         "args": ["-m", "osqf_mcp"],
+         "env": { "OSQF_DB": "/path/to/notes.duckdb" }
+       }
+     }
+   }
+   ```
+
+If the client reports `No module named osqf_mcp`, its `python` is not the one
+you installed into. Put the full path of that Python in place of `python`;
+`python -c "import sys; print(sys.executable)"` prints it.
 
 Offline mode uses a **built-in BM25 full-text index** — no models needed.
 For semantic search, optionally run [Ollama](https://ollama.com) and
