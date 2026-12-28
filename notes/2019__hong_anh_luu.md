@@ -2,7 +2,7 @@
 type: Talk
 title: Food price inflation at risk
 description: Analyzing food inflation risk using DCC-GARCH models and quantile risk measures to assess volatility and component contributions
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2019
 date: ~
 speaker: Hong Anh Luu
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2019/2019__hong_anh_luu.pdf"
 slug: 2019__hong_anh_luu
 status: archived
 tags: [osqf, 2019, hong_anh_luu]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -87,10 +87,20 @@ Food           0.53           0.57           0.71           0.63           0.43
 - Santos, A.A. et al. (2012)
 - Zangari, P. (1996)
 
+## Papers the slides cite
+*Each reference on the slides was looked up in Crossref and arXiv and matched by a fixed rule. On a checked sample about 9 in 10 matches were the paper the slide names; the check was a language model's reading, not a person's.*
+
+- Dynamic Conditional Correlation. Robert Engle (2002), *Journal of Business & Economic Statistics*. <https://doi.org/10.1198/073500102288618487> (free copy: <https://doi.org/10.2139/ssrn.236998>)
+- Estimation and decomposition of downside risk for portfolios with non-normal returns. Kris Boudt, Brian Peterson, Christophe Croux (2008), *The Journal of Risk*. <https://doi.org/10.21314/jor.2008.188> (free copy: <https://lirias.kuleuven.be/retrieve/059ab980-ab17-449a-aaa0-5a4edfd6cb9a>)
+- Theoretical and Empirical properties of Dynamic Conditional Correlation Multivariate GARCH. Robert Engle, Kevin Sheppard (2001). <https://doi.org/10.3386/w8554>
+- Comparing Univariate and Multivariate Models to Forecast Portfolio Value-at-Risk. A. A. P. Santos, F. J. Nogales, E. Ruiz (2012), *Journal of Financial Econometrics*. <https://doi.org/10.1093/jjfinec/nbs015> (free copy: <http://hdl.handle.net/10016/22359>)
+
 ## See also
 - [`years/2019.md`](../years/2019.md)
 - [`speakers/hong_anh_luu.md`](../speakers/hong_anh_luu.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202019__hong_anh_luu&talk=2019__hong_anh_luu).
 

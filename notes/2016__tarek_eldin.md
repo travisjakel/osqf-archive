@@ -1,8 +1,8 @@
 ---
 type: Talk
-title: Random Pricing Errors and Systematic ReturnsThe Flaw in Fundamental Prices
+title: "Random Pricing Errors and Systematic Returns: The Flaw in Fundamental Prices"
 description: "Random pricing errors can explain systematic returns like size and value effects, with implications for market efficiency and pricing models."
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2016
 date: ~
 speaker: Tarek Eldin
@@ -15,14 +15,14 @@ file_local: "./_cache/files/2016/2016__tarek_eldin.pptx"
 slug: 2016__tarek_eldin
 status: archived
 tags: [osqf, 2016, tarek_eldin]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
     checked: [links]
 ---
 
-# Random Pricing Errors and Systematic ReturnsThe Flaw in Fundamental Prices
+# Random Pricing Errors and Systematic Returns: The Flaw in Fundamental Prices
 
 _2016 · Tarek Eldin (Geode Capital Management)_
 
@@ -84,4 +84,6 @@ _2016 · Tarek Eldin (Geode Capital Management)_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202016__tarek_eldin&talk=2016__tarek_eldin).
 

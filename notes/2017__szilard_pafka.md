@@ -2,7 +2,7 @@
 type: Talk
 title: No-Bullshit Data Science
 description: "Practical data science tips for big data analysis, emphasizing tools like data.table/xgboost and avoiding unnecessary complexity."
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2017
 date: ~
 speaker: Szilard Pafka
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2017/2017__szilard_pafka.pdf"
 slug: 2017__szilard_pafka
 status: archived
 tags: [osqf, 2017, szilard_pafka, big_data_analysis]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -84,4 +84,6 @@ _2017 · Szilard Pafka (Epoch)_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=33% (1/3), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202017__szilard_pafka&talk=2017__szilard_pafka).
 

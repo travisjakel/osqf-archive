@@ -2,7 +2,7 @@
 type: Talk
 title: Financial Applications of Linear Risk Management via Non-linear Machine Learning
 description: "The talk explores using nonlinear machine learning to enhance linear risk management, addressing limitations of traditional models through explainable AI techniques."
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2022
 date: ~
 speaker: Eden Luvishis and Leonid Maksymenko
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2022/2022__eden_luvishis_and_leonid_maksymenko.pdf"
 slug: 2022__eden_luvishis_and_leonid_maksymenko
 status: archived
 tags: [osqf, 2022, eden_luvishis_and_leonid_maksymenko, financial_risk_management]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -84,4 +84,6 @@ _2022 · Eden Luvishis and Leonid Maksymenko (Stevens Institute of Technology)_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=25% (1/4)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202022__eden_luvishis_and_leonid_maksymenko&talk=2022__eden_luvishis_and_leonid_maksymenko).
 

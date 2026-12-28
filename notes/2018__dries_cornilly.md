@@ -2,7 +2,7 @@
 type: Talk
 title: The rTrawl Package for Modeling High Frequency Financial Time Series
 description: Introduction to the rTrawl R package for modeling high-frequency financial time series data.
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2018
 date: ~
 speaker: Dries Cornilly
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2018/2018__dries_cornilly.pptx"
 slug: 2018__dries_cornilly
 status: archived
 tags: [osqf, 2018, dries_cornilly]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -72,4 +72,6 @@ _2018 · Dries Cornilly (KU Leuven)_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (2/2), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202018__dries_cornilly&talk=2018__dries_cornilly).
 

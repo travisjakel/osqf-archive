@@ -2,7 +2,7 @@
 type: Talk
 title: Exploring Higher Order Risk Premia Using High Frequency Data
 description: "Analyzing higher-order risk premia using high-frequency data and R packages for volatility, liquidity, and Hurst exponent estimation."
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2016
 date: ~
 speaker: Jerzy Pawlowski
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2016/2016__jerzy_pawlowski.pdf"
 slug: 2016__jerzy_pawlowski
 status: archived
 tags: [osqf, 2016, jerzy_pawlowski, risk_premia, garman_klass_volatility_estimator]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -85,6 +85,14 @@ _2016 · Jerzy Pawlowski (NYU Tandon School of Engineering)_
 - Amaya et al., Does Realized Skewness Predict the Cross-Section of Equity Returns?
 - Donier et al., Why Do Markets Crash? Bitcoin Data Offers Unprecedented Insights
 
+## Papers the slides cite
+*Each reference on the slides was looked up in Crossref and arXiv and matched by a fixed rule. On a checked sample about 9 in 10 matches were the paper the slide names; the check was a language model's reading, not a person's.*
+
+- Does realized skewness predict the cross-section of equity returns? Diego Amaya, Peter Christoffersen, Kris Jacobs et al. (2015), *Journal of Financial Economics*. <https://doi.org/10.1016/j.jfineco.2015.02.009> (free copy: <https://repec.econ.au.dk/repec/creates/rp/13/rp13_41.pdf>)
+- Fact, Fiction and Momentum Investing. Clifford S. Asness, Andrea Frazzini, Ronen Israel et al. (2014), *SSRN Electronic Journal*. <https://doi.org/10.2139/ssrn.2435323>
+- Why Do Markets Crash? Bitcoin Data Offers Unprecedented Insights. Jonathan Donier, Jean-Philippe Bouchaud (2015). <https://doi.org/10.2139/ssrn.2583743>
+- Dissecting Anomalies. Eugene F. Fama, Kenneth R. French (2007), *SSRN Electronic Journal*. <https://doi.org/10.2139/ssrn.911960>
+
 ## See also
 - [`years/2016.md`](../years/2016.md)
 - [`speakers/jerzy_pawlowski.md`](../speakers/jerzy_pawlowski.md)
@@ -93,4 +101,6 @@ _2016 · Jerzy Pawlowski (NYU Tandon School of Engineering)_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=40% (2/5)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202016__jerzy_pawlowski&talk=2016__jerzy_pawlowski).
 

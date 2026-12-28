@@ -2,7 +2,7 @@
 type: Talk
 title: "Large scale portfolio optimization: which sigma works?"
 description: "Evaluating covariance matrix estimators (Sigma) for large-scale portfolio optimization, focusing on computational feasibility and performance."
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2019
 date: ~
 speaker: Vincent Fuentes
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2019/2019__vincent_fuentes.pdf"
 slug: 2019__vincent_fuentes
 status: archived
 tags: [osqf, 2019, vincent_fuentes, portfolio_optimization]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -76,6 +76,11 @@ _2019 · Vincent Fuentes (Charles Schwab & Co., Inc.)_
 ## References cited
 - Kris Boudt (R in Finance 2018): Minimum Regularized Covariance Determinant Estimator
 
+## Papers the slides cite
+*Each reference on the slides was looked up in Crossref and arXiv and matched by a fixed rule. On a checked sample about 9 in 10 matches were the paper the slide names; the check was a language model's reading, not a person's.*
+
+- The Minimum Regularized Covariance Determinant Estimator. Kris Boudt, Peter Rousseeuw, Steven Vanduffel et al. (2017). <https://doi.org/10.2139/ssrn.2905259> (free copy: <https://lirias.kuleuven.be/retrieve/b4bd67cd-8e14-4469-a378-530eb296025a>)
+
 ## See also
 - [`years/2019.md`](../years/2019.md)
 - [`speakers/vincent_fuentes.md`](../speakers/vincent_fuentes.md)
@@ -83,4 +88,6 @@ _2019 · Vincent Fuentes (Charles Schwab & Co., Inc.)_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=25% (1/4)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202019__vincent_fuentes&talk=2019__vincent_fuentes).
 

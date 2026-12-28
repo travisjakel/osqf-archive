@@ -1,8 +1,8 @@
 ---
 type: Talk
-title: RQuantLibInterfacing QuantLib from R
+title: "RQuantLib: Interfacing QuantLib from R"
 description: ~
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2010
 date: ~
 speaker: Eddelbuettel/Nguyen
@@ -15,14 +15,14 @@ file_local: ~
 slug: 2010__eddelbuettel_and_nguyen
 status: no_file
 tags: [osqf, 2010, eddelbuettel_and_nguyen]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
     checked: [links]
 ---
 
-# RQuantLibInterfacing QuantLib from R
+# RQuantLib: Interfacing QuantLib from R
 
 _2010 · Eddelbuettel/Nguyen_
 
@@ -36,4 +36,7 @@ _2010 · Eddelbuettel/Nguyen_
 
 ## Note
 *No file was attached on the OSQF page for this talk.*
+
+---
+Do you have the slides for this talk, or is something here wrong? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202010__eddelbuettel_and_nguyen&talk=2010__eddelbuettel_and_nguyen).
 

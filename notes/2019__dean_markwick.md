@@ -2,7 +2,7 @@
 type: Talk
 title: Hierarchical nonparametric Hawkes processes with applications to finance
 description: Application of hierarchical nonparametric Hawkes processes to predict FX trade patterns and model financial events like flash crashes and macroeconomic impacts
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2019
 date: ~
 speaker: Dean Markwick
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2019/2019__dean_markwick.pdf"
 slug: 2019__dean_markwick
 status: archived
 tags: [osqf, 2019, dean_markwick, hawkes_processes]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -82,4 +82,6 @@ _2019 · Dean Markwick_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=0% (0/3), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202019__dean_markwick&talk=2019__dean_markwick).
 

@@ -2,7 +2,7 @@
 type: Talk
 title: Generalized Linear Model Fitting with Elastic Net Regularization for Gamma Distributed Data using Rcpp
 description: Generalized Linear Model with Elastic Net Regularization for Gamma Distributed Response Variables using Rcpp
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2018
 date: ~
 speaker: XIn Chen
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2018/2018__xin_chen.pdf"
 slug: 2018__xin_chen
 status: archived
 tags: [osqf, 2018, xin_chen]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -78,10 +78,18 @@ _2018 · XIn Chen (University of Washington, Department of Applied Mathematics)_
 - SSRN:3085672
 - https://github.com/chenx26/glmGammaNet
 
+## Papers the slides cite
+*Each reference on the slides was looked up in Crossref and arXiv and matched by a fixed rule. On a checked sample about 9 in 10 matches were the paper the slide names; the check was a language model's reading, not a person's.*
+
+- Standard Errors of Risk and Performance Estimators with Serially Correlated Returns. Xin Chen, R. Douglas Martin (2017). <https://doi.org/10.2139/ssrn.3085672>
+- Generalized Linear Model for Gamma Distributed Variables via Elastic Net Regularization. Xin Chen, Aleksandr Y. Aravkin, R. Douglas Martin (2018), *arXiv*. <https://arxiv.org/abs/1804.07780> (free copy: <https://arxiv.org/abs/1804.07780>)
+
 ## See also
 - [`years/2018.md`](../years/2018.md)
 - [`speakers/xin_chen.md`](../speakers/xin_chen.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=25% (1/4), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202018__xin_chen&talk=2018__xin_chen).
 

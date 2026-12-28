@@ -14,6 +14,7 @@ suppressPackageStartupMessages({
 })
 
 source("R/pipeline/00_helpers.R")
+source("R/pipeline/corrections_lib.R")
 
 MANIFEST_PATH <- file.path(WIKI_ROOT, "manifest.fst")
 
@@ -292,6 +293,11 @@ m <- rbindlist(per_year, fill = TRUE)
 if (nrow(m) == 0) {
   cat("WARN: no rows parsed across all years; manifest will be empty.\n")
 }
+
+# Links to slides that people sent in (corrections/talks.csv) replace or fill the page's own.
+# Titles and speakers are corrected where they are used (04, 07): the manifest keeps what the
+# conference page says.
+if (nrow(m)) m <- apply_slide_corrections(m)
 
 # Build local file path & download status fields
 m[, file_local := file.path(FILES_DIR, year, paste0(slug, ".", file_ext))]

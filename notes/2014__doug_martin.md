@@ -2,7 +2,7 @@
 type: Talk
 title: Tests for Robust versus Least Squares Factor Model Fits
 description: Presentation on statistical tests comparing robust and least squares factor model fits in finance.
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2014
 date: ~
 speaker: Doug Martin
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2014/2014__doug_martin.pptx"
 slug: 2014__doug_martin
 status: archived
 tags: [osqf, 2014, doug_martin, factor_model_comparison]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -70,6 +70,11 @@ _2014 · Doug Martin (University of Washington)_
 - Maravina and Martin (2014) SSRN
 - Hausman (1978)
 
+## Papers the slides cite
+*Each reference on the slides was looked up in Crossref and arXiv and matched by a fixed rule. On a checked sample about 9 in 10 matches were the paper the slide names; the check was a language model's reading, not a person's.*
+
+- Robust Betas In Asset Management. Heiko M. Bailer, Tatiana A. Maravina, R. Douglas Martin (2011), *Oxford Handbooks Online*. <https://doi.org/10.1093/oxfordhb/9780199553433.013.0011> (free copy: <http://dx.doi.org/10.2139/ssrn.4867150>)
+
 ## See also
 - [`years/2014.md`](../years/2014.md)
 - [`speakers/doug_martin.md`](../speakers/doug_martin.md)
@@ -77,4 +82,6 @@ _2014 · Doug Martin (University of Washington)_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=0% (0/3), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202014__doug_martin&talk=2014__doug_martin).
 

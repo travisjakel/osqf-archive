@@ -1,8 +1,8 @@
 ---
 type: Talk
-title: RackA Web Server Interface for R
+title: "Rack: A Web Server Interface for R"
 description: "Rook is an R package enabling web application development with Rhttpd, reference classes, and server compatibility."
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2011
 date: ~
 speaker: Horner
@@ -15,14 +15,14 @@ file_local: "./_cache/files/2011/2011__horner.pdf"
 slug: 2011__horner
 status: archived
 tags: [osqf, 2011, horner]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
     checked: [links]
 ---
 
-# RackA Web Server Interface for R
+# Rack: A Web Server Interface for R
 
 _2011 · Horner (Vanderbilt University)_
 
@@ -95,4 +95,6 @@ R Application Space
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=60% (3/5), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202011__horner&talk=2011__horner).
 

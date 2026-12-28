@@ -2,7 +2,7 @@
 type: Talk
 title: "Values Aligned: ESG Screens and Investment Selection Skill"
 description: Analyzing how ESG screens affect investable universe properties and active management probabilities
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2023
 date: ~
 speaker: Kyle Balkissoon
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2023/2023__kyle_balkissoon.pdf"
 slug: 2023__kyle_balkissoon
 status: archived
 tags: [osqf, 2023, kyle_balkissoon]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -74,4 +74,6 @@ _2023 · Kyle Balkissoon (Stance Capital LLC)_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=33% (1/3), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202023__kyle_balkissoon&talk=2023__kyle_balkissoon).
 

@@ -2,7 +2,7 @@
 type: Talk
 title: yuimaGUIA graphical user interface for the yuima package
 description: yuimaGUI provides a user-friendly interface for advanced stochastic process analysis using the yuima R package.
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2017
 date: ~
 speaker: Emanuele Guidotti
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2017/2017__emanuele_guidotti.pptx"
 slug: 2017__emanuele_guidotti
 status: archived
 tags: [osqf, 2017, emanuele_guidotti, stochastic_differential_equations_sdes, quasi_maximum_likelihood_estimation_qmle]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -88,4 +88,6 @@ Yuima | Change point
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=75% (3/4), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202017__emanuele_guidotti&talk=2017__emanuele_guidotti).
 

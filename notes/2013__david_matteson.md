@@ -2,7 +2,7 @@
 type: Talk
 title: Nonparametric Estimation of Stationarity and Change Points in Finance
 description: Nonparametric methods for detecting change points and assessing stationarity in financial time series data.
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2013
 date: ~
 speaker: David Matteson
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2013/2013__david_matteson.pdf"
 slug: 2013__david_matteson
 status: archived
 tags: [osqf, 2013, david_matteson, change_point_analysis]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -68,6 +68,11 @@ _2013 · David Matteson (Cornell University)_
 ## References cited
 *(none extracted)*
 
+## Papers the slides cite
+*Each reference on the slides was looked up in Crossref and arXiv and matched by a fixed rule. On a checked sample about 9 in 10 matches were the paper the slide names; the check was a language model's reading, not a person's.*
+
+- Locally stationary vector processes and adaptive multivariate modeling. David S. Matteson, Nicholas A. James, William B. Nicholson et al. (2013), *2013 IEEE International Conference on Acoustics, Speech and Signal Processing*. <https://doi.org/10.1109/icassp.2013.6639369>
+
 ## See also
 - [`years/2013.md`](../years/2013.md)
 - [`speakers/david_matteson.md`](../speakers/david_matteson.md)
@@ -75,4 +80,6 @@ _2013 · David Matteson (Cornell University)_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202013__david_matteson&talk=2013__david_matteson).
 

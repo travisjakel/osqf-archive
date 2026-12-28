@@ -2,7 +2,7 @@
 type: Talk
 title: Dynamic Multiple Quantile Models
 description: Dynamic multiple quantile models ensuring monotonicity via spacing-based construction and score-driven updates for risk management and density prediction
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2022
 date: ~
 speaker: Leopoldo Catania
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2022/2022__leopoldo_catania.pdf"
 slug: 2022__leopoldo_catania
 status: archived
 tags: [osqf, 2022, leopoldo_catania]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -78,10 +78,17 @@ _2022 · Leopoldo Catania (Aarhus University)_
 - White et al. (2015)
 - Harvey (2013)
 
+## Papers the slides cite
+*Each reference on the slides was looked up in Crossref and arXiv and matched by a fixed rule. On a checked sample about 9 in 10 matches were the paper the slide names; the check was a language model's reading, not a person's.*
+
+- Quantile Spacings: An Interpretable and Scalable Approach to Distributional Modeling. Lawrence Schmidt, Yinchu Zhu (2013). <https://doi.org/10.2139/ssrn.2220901>
+
 ## See also
 - [`years/2022.md`](../years/2022.md)
 - [`speakers/leopoldo_catania.md`](../speakers/leopoldo_catania.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202022__leopoldo_catania&talk=2022__leopoldo_catania).
 

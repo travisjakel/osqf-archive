@@ -2,7 +2,7 @@
 type: Talk
 title: How much structure is best
 description: "The talk explores covariance matrix estimation techniques, comparing fully unstructured methods (sample, shrinkage, EWMA) with conditionally structured approaches (region/sector effects) and their impact on forecast accuracy."
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2017
 date: ~
 speaker: Andy Tang
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2017/2017__andy_tang.pptx"
 slug: 2017__andy_tang
 status: archived
 tags: [osqf, 2017, andy_tang, covariance_matrix_estimation]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -80,4 +80,6 @@ _2017 · Andy Tang (William Blair)_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (4/4), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202017__andy_tang&talk=2017__andy_tang).
 

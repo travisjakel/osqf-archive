@@ -2,7 +2,7 @@
 type: Talk
 title: Twenty Years of VPIN
 description: "Analysis of VPIN (Volume Synchronized Probability of Informed Trading) over 20 years, covering models, econometrics, and applications to mergers/acquisitions."
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2014
 date: ~
 speaker: Stephen Rush
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2014/2014__stephen_rush.pdf"
 slug: 2014__stephen_rush
 status: archived
 tags: [osqf, 2014, stephen_rush, informed_trading]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -85,4 +85,6 @@ _2014 · Stephen Rush (The University of Connecticut School of Business)_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202014__stephen_rush&talk=2014__stephen_rush).
 

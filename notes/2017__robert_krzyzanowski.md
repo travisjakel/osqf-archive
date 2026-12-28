@@ -1,8 +1,8 @@
 ---
 type: Talk
-title: SyberiaA development framework for R
+title: "Syberia: A development framework for R"
 description: Syberia is a framework for organizing complex R projects through modular engines and resource-based architecture.
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2017
 date: ~
 speaker: Robert Krzyzanowski
@@ -15,14 +15,14 @@ file_local: "./_cache/files/2017/2017__robert_krzyzanowski.pdf"
 slug: 2017__robert_krzyzanowski
 status: archived
 tags: [osqf, 2017, robert_krzyzanowski]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
     checked: [links]
 ---
 
-# SyberiaA development framework for R
+# Syberia: A development framework for R
 
 _2017 · Robert Krzyzanowski (Avant)_
 
@@ -90,4 +90,6 @@ version: 1.12.0
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (7/7), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202017__robert_krzyzanowski&talk=2017__robert_krzyzanowski).
 

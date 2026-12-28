@@ -1,8 +1,8 @@
 ---
 type: Talk
-title: Hypothesis Driven DevelopmentAn Understandable Example
+title: "Hypothesis Driven Development: An Understandable Example"
 description: "The talk presents a hypothesis-driven approach to bond rotation strategies, testing cross-sectional and time-series momentum hypotheses using mutual funds and statistical methods."
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2016
 date: ~
 speaker: Ilya Kipnis
@@ -15,14 +15,14 @@ file_local: "./_cache/files/2016/2016__ilya_kipnis.pptx"
 slug: 2016__ilya_kipnis
 status: archived
 tags: [osqf, 2016, ilya_kipnis]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
     checked: [links]
 ---
 
-# Hypothesis Driven DevelopmentAn Understandable Example
+# Hypothesis Driven Development: An Understandable Example
 
 _2016 · Ilya Kipnis_
 
@@ -79,4 +79,6 @@ _2016 · Ilya Kipnis_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202016__ilya_kipnis&talk=2016__ilya_kipnis).
 

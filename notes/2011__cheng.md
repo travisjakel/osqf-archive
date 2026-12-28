@@ -2,7 +2,7 @@
 type: Talk
 title: RStudio
 description: RStudio
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2011
 date: ~
 speaker: Cheng
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2011/2011__cheng.pdf"
 slug: 2011__cheng
 status: tiny_deck
 tags: [osqf, 2011, cheng]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -61,4 +61,6 @@ _2011 · Cheng_
 
 ---
 *Extraction: model=stub, evidence_quote pass rate=NA% (0/0)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202011__cheng&talk=2011__cheng).
 

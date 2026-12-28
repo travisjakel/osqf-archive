@@ -2,7 +2,7 @@
 type: Talk
 title: An R Package on Credit Default Swaps
 description: An R package for modeling Credit Default Swaps (CDS) with ISDA-standard calculations and real-world data integration
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2014
 date: ~
 speaker: Heidi Chen
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2014/2014__heidi_chen.pdf"
 slug: 2014__heidi_chen
 status: archived
 tags: [osqf, 2014, heidi_chen]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -75,4 +75,6 @@ _2014 · Heidi Chen_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202014__heidi_chen&talk=2014__heidi_chen).
 

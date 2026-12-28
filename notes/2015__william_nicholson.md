@@ -2,7 +2,7 @@
 type: Talk
 title: Structured Regularization for Large Vector Autoregression
 description: Applying structured regularization techniques to improve forecasting in large vector autoregressions with exogenous variables
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2015
 date: ~
 speaker: William Nicholson
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2015/2015__william_nicholson.pdf"
 slug: 2015__william_nicholson
 status: archived
 tags: [osqf, 2015, william_nicholson, group_lasso]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -71,6 +71,11 @@ _2015 · William Nicholson (Cornell University)_
 - arXiv:1412.5250
 - Nicholsonetal2015
 
+## Papers the slides cite
+*Each reference on the slides was looked up in Crossref and arXiv and matched by a fixed rule. On a checked sample about 9 in 10 matches were the paper the slide names; the check was a language model's reading, not a person's.*
+
+- High Dimensional Forecasting via Interpretable Vector Autoregression. William B. Nicholson, Ines Wilms, Jacob Bien et al. (2014), *arXiv*. <https://arxiv.org/abs/1412.5250> (free copy: <https://arxiv.org/abs/1412.5250>)
+
 ## See also
 - [`years/2015.md`](../years/2015.md)
 - [`speakers/william_nicholson.md`](../speakers/william_nicholson.md)
@@ -78,4 +83,6 @@ _2015 · William Nicholson (Cornell University)_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202015__william_nicholson&talk=2015__william_nicholson).
 

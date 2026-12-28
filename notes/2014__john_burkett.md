@@ -1,8 +1,8 @@
 ---
 type: Talk
-title: "Portfolio OptimizationUtility, Computaton, Equities Applications"
+title: "Portfolio Optimization: Utility, Computaton, Equities Applications"
 description: "Portfolio optimization using utility functions, computational methods, and applications to equities."
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2014
 date: ~
 speaker: John Burkett
@@ -15,14 +15,14 @@ file_local: "./_cache/files/2014/2014__john_burkett.pdf"
 slug: 2014__john_burkett
 status: archived
 tags: [osqf, 2014, john_burkett, portfolio_optimization]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
     checked: [links]
 ---
 
-# Portfolio OptimizationUtility, Computaton, Equities Applications
+# Portfolio Optimization: Utility, Computaton, Equities Applications
 
 _2014 · John Burkett (University of Rhode Island Department of Economics)_
 
@@ -84,4 +84,6 @@ _2014 · John Burkett (University of Rhode Island Department of Economics)_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=80% (4/5), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202014__john_burkett&talk=2014__john_burkett).
 

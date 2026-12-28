@@ -2,7 +2,7 @@
 type: Talk
 title: Dividend strategytowards the efficient market
 description: Analysis of dividend strategies and their relation to market efficiency using statistical models and ex-dividend day anomalies
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2017
 date: ~
 speaker: Vyacheslav Arbuzov
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2017/2017__vyacheslav_arbuzov.pdf"
 slug: 2017__vyacheslav_arbuzov
 status: archived
 tags: [osqf, 2017, vyacheslav_arbuzov]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -74,4 +74,6 @@ _2017 · Vyacheslav Arbuzov (Olympia Capital, Perm State University, Criptoecono
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202017__vyacheslav_arbuzov&talk=2017__vyacheslav_arbuzov).
 

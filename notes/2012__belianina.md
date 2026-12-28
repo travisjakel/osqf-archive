@@ -2,7 +2,7 @@
 type: Talk
 title: OneTick and R for Market Data Time Series Analysis
 description: Integration of OneTick and R for real-time market data analysis and backtesting
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2012
 date: ~
 speaker: Belianina
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2012/2012__belianina.pdf"
 slug: 2012__belianina
 status: archived
 tags: [osqf, 2012, belianina]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -80,4 +80,6 @@ _2012 · Belianina (Director, Pre-Sales Engineering Support)_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=50% (1/2)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202012__belianina&talk=2012__belianina).
 

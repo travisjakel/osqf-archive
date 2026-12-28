@@ -1,13 +1,13 @@
 ---
 type: Method
 title: "Method: mean variance optimization"
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 status: archived
 key: mean variance optimization
 kind: method
 n_talks: 8
 tags: [osqf, method, mean_variance_optimization]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -25,6 +25,6 @@ verified:
 - 2015 — Marjan Wauters — [Characteristic-based equity portfolioseconomic value and dynamic style allocation](../notes/2015__marjan_wauters.md)
 - 2016 — Majeed Simaan — [The Implicit Value of Tracking the Market](../notes/2016__majeed_simaan.md)
 - 2017 — Ilya Kipnis — [Global Adaptive Asset Allocation, and the Possible End of Momentum](../notes/2017__ilya_kipnis.md)
-- 2018 — Petra Bakosova — [Seasonal Effect, Trends and Pre-Announcement DriftsFrom Anomalies to Trades](../notes/2018__petra_bakosova.md)
+- 2018 — Petra Bakosova — [Seasonal Effect, Trends and Pre-Announcement Drifts: From Anomalies to Trades](../notes/2018__petra_bakosova.md)
 - 2023 — Cheng Lu — [Non-Myopic Equity Risk Premium](../notes/2023__cheng_lu.md)
 

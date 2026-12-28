@@ -2,7 +2,7 @@
 type: Talk
 title: Cross-Over Options
 description: Introduces cross-over (CO) options – a novel class of path-dependent volatility instruments with robust replication strategies and applications to vanilla options and variance trading.
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2025
 date: ~
 speaker: Oleg Bondarenko
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2025/2025__oleg_bondarenko.pdf"
 slug: 2025__oleg_bondarenko
 status: archived
 tags: [osqf, 2025, oleg_bondarenko]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -85,4 +85,6 @@ _2025 · Oleg Bondarenko (University of Illinois at Chicago)_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202025__oleg_bondarenko&talk=2025__oleg_bondarenko).
 

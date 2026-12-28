@@ -2,7 +2,7 @@
 type: Talk
 title: Estimating Factor Models and Managing Risk with FactorAnalytics
 description: The factorAnalytics R package provides tools for estimating factor models and managing portfolio risk through factor decomposition and risk budgeting.
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2014
 date: ~
 speaker: Yi-An Chen
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2014/2014__yi_an_chen.pdf"
 slug: 2014__yi_an_chen
 status: archived
 tags: [osqf, 2014, yi_an_chen, factor_models]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -83,4 +83,6 @@ _2014 · Yi-An Chen (Department of Economics University of Washington)_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=33% (1/3), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202014__yi_an_chen&talk=2014__yi_an_chen).
 

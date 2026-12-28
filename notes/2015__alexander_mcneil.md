@@ -2,7 +2,7 @@
 type: Talk
 title: R Tools for Understanding Credit Risk Modelling
 description: "Presentation on using R tools for credit risk modeling, covering Markov chains, Merton's model, distance-to-default calculations, and portfolio loss distributions with FFT."
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2015
 date: ~
 speaker: Alexander McNeil
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2015/2015__alexander_mcneil.pdf"
 slug: 2015__alexander_mcneil
 status: archived
 tags: [osqf, 2015, alexander_mcneil, credit_risk_modeling]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -79,6 +79,11 @@ _2015 · Alexander McNeil (Heriot-Watt University, Edinburgh)_
 - Crosbie and Bohn (2002) default risk modeling
 - Sun et al (2012) EDF methodology
 
+## Papers the slides cite
+*Each reference on the slides was looked up in Crossref and arXiv and matched by a fixed rule. On a checked sample about 9 in 10 matches were the paper the slide names; the check was a language model's reading, not a person's.*
+
+- Modeling Default Risk. Peter Crosbie, Jeffrey Bohn (2019), *World Scientific Reference on Contingent Claims Analysis in Corporate Finance*. <https://doi.org/10.1142/9789814759595_0020>
+
 ## See also
 - [`years/2015.md`](../years/2015.md)
 - [`speakers/alexander_mcneil.md`](../speakers/alexander_mcneil.md)
@@ -86,4 +91,6 @@ _2015 · Alexander McNeil (Heriot-Watt University, Edinburgh)_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=75% (3/4), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202015__alexander_mcneil&talk=2015__alexander_mcneil).
 

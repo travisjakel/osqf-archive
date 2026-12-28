@@ -2,7 +2,7 @@
 type: Talk
 title: Machine Learning Application in Digital Currency Price Prediction
 description: "Application of random forests and gradient boosting models to predict Bitcoin price movements using multiple factors including alternative coin prices, gold/silver prices, and search trends"
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2018
 date: ~
 speaker: Che Guan
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2018/2018__che_guan.pdf"
 slug: 2018__che_guan
 status: archived
 tags: [osqf, 2018, che_guan, machine_learning_finance, random_forests]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -69,6 +69,12 @@ _2018 · Che Guan (Noble Markets, LLC)_
 - Walter2017
 - Rauchs2016
 
+## Papers the slides cite
+*Each reference on the slides was looked up in Crossref and arXiv and matched by a fixed rule. On a checked sample about 9 in 10 matches were the paper the slide names; the check was a language model's reading, not a person's.*
+
+- An Equilibrium Model of the Market for Bitcoin Mining. Julien Prat, Benjamin Walter (2018). <https://doi.org/10.2139/ssrn.3143410> (free copy: <https://crest.science/RePEc/wpstorage/2017-15.pdf>)
+- The Elements of Statistical Learning. Trevor Hastie, Robert Tibshirani, Jerome Friedman (2009), *Springer Series in Statistics*. <https://doi.org/10.1007/978-0-387-84858-7>
+
 ## See also
 - [`years/2018.md`](../years/2018.md)
 - [`speakers/che_guan.md`](../speakers/che_guan.md)
@@ -77,4 +83,6 @@ _2018 · Che Guan (Noble Markets, LLC)_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=75% (3/4), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202018__che_guan&talk=2018__che_guan).
 

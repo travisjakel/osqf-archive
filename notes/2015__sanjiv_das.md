@@ -2,7 +2,7 @@
 type: Talk
 title: Efficient Rebalancing of Taxable Portfolios
 description: "Optimal rebalancing strategies for taxable portfolios considering U.S. tax rules, using Monte Carlo simulations to determine stock fraction intervals that maximize utility."
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2015
 date: ~
 speaker: Sanjiv Das
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2015/2015__sanjiv_das.pdf"
 slug: 2015__sanjiv_das
 status: archived
 tags: [osqf, 2015, sanjiv_das, monte_carlo_simulations]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -97,4 +97,6 @@ _2015 · Sanjiv Das (Santa Clara University)_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=80% (4/5)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202015__sanjiv_das&talk=2015__sanjiv_das).
 

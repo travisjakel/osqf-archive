@@ -1,8 +1,8 @@
 ---
 type: Talk
-title: "Return Volatility, Market Microstructure Noise, and Institutional InvestorsEvidence from High Frequency Market"
+title: "Return Volatility, Market Microstructure Noise, and Institutional Investors: Evidence from High Frequency Market"
 description: Examines the impact of institutional investors and mutual funds on stock return volatility and market microstructure noise using high-frequency data.
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2017
 date: ~
 speaker: Yuting Tan
@@ -15,14 +15,14 @@ file_local: "./_cache/files/2017/2017__yuting_tan.pdf"
 slug: 2017__yuting_tan
 status: archived
 tags: [osqf, 2017, yuting_tan]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
     checked: [links]
 ---
 
-# Return Volatility, Market Microstructure Noise, and Institutional InvestorsEvidence from High Frequency Market
+# Return Volatility, Market Microstructure Noise, and Institutional Investors: Evidence from High Frequency Market
 
 _2017 · Yuting Tan (UIC)_
 
@@ -74,4 +74,6 @@ _2017 · Yuting Tan (UIC)_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202017__yuting_tan&talk=2017__yuting_tan).
 

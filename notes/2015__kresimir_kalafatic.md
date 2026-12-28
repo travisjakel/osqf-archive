@@ -2,7 +2,7 @@
 type: Talk
 title: Financial network analysis using SWIFT and R
 description: Building infrastructure to analyze how EU accession affects financial systems using SWIFT data and R
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2015
 date: ~
 speaker: Kresimir Kalafatic
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2015/2015__kresimir_kalafatic.pdf"
 slug: 2015__kresimir_kalafatic
 status: archived
 tags: [osqf, 2015, kresimir_kalafatic]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -88,4 +88,6 @@ _2015 · Kresimir Kalafatic (PBZ Bank (kresimir.kalafatic@pbz.hr))_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202015__kresimir_kalafatic&talk=2015__kresimir_kalafatic).
 

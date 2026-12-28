@@ -2,7 +2,7 @@
 type: Talk
 title: Robust Statistics in Finance
 description: This talk explains how robust statistical methods improve portfolio construction by reducing sensitivity to outliers compared to classical techniques like least squares regression.
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2012
 date: ~
 speaker: Martin
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2012/2012__martin.pdf"
 slug: 2012__martin
 status: archived
 tags: [osqf, 2012, martin, robust_statistics, robust_regression]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -73,6 +73,13 @@ _2012 · Martin (University of Washington)_
 - Martin, R. D., Clark, A and Green, C. G. (2010). 'Robust Portfolio Construction'
 - Bailer, H., Maravina, T. and Martin, R. D. (2012). 'Robust Betas for Asset Managers'
 
+## Papers the slides cite
+*Each reference on the slides was looked up in Crossref and arXiv and matched by a fixed rule. On a checked sample about 9 in 10 matches were the paper the slide names; the check was a language model's reading, not a person's.*
+
+- Robust Betas In Asset Management. Heiko M. Bailer, Tatiana A. Maravina, R. Douglas Martin (2011), *Oxford Handbooks Online*. <https://doi.org/10.1093/oxfordhb/9780199553433.013.0011> (free copy: <http://dx.doi.org/10.2139/ssrn.4867150>)
+- Robust Statistics. Ricardo A. Maronna, R. Douglas Martin, Víctor J. Yohai (2006), *Wiley Series in Probability and Statistics*. <https://doi.org/10.1002/0470010940>
+- Robust Portfolio Construction. R. Douglas Martin, Andrew Clark, Christopher G. Green (2010), *Handbook of Portfolio Construction*. <https://doi.org/10.1007/978-0-387-77439-8_11>
+
 ## See also
 - [`years/2012.md`](../years/2012.md)
 - [`speakers/martin.md`](../speakers/martin.md)
@@ -81,4 +88,6 @@ _2012 · Martin (University of Washington)_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=0% (0/3), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202012__martin&talk=2012__martin).
 

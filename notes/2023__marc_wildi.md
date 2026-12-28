@@ -2,7 +2,7 @@
 type: Talk
 title: A Time Series Approach to Explainability for Neural Nets with Applications to Risk Management
 description: "This talk introduces a time series-based explainability framework for neural networks, applied to Bitcoin risk management and fraud detection."
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2023
 date: ~
 speaker: Marc Wildi
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2023/2023__marc_wildi.pdf"
 slug: 2023__marc_wildi
 status: archived
 tags: [osqf, 2023, marc_wildi, neural_networks]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -75,4 +75,6 @@ _2023 · Marc Wildi (ZHAW)_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202023__marc_wildi&talk=2023__marc_wildi).
 

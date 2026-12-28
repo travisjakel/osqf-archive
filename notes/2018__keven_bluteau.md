@@ -1,8 +1,8 @@
 ---
 type: Talk
-title: Abnormal Tone and Abnormal ReturnsAn Event Study Analysis
+title: "Abnormal Tone and Abnormal Returns: An Event Study Analysis"
 description: Analyzing abnormal tone using event study methods in the context of earnings announcements.
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2018
 date: ~
 speaker: Keven Bluteau
@@ -15,14 +15,14 @@ file_local: "./_cache/files/2018/2018__keven_bluteau.pdf"
 slug: 2018__keven_bluteau
 status: archived
 tags: [osqf, 2018, keven_bluteau, event_study_analysis]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
     checked: [links]
 ---
 
-# Abnormal Tone and Abnormal ReturnsAn Event Study Analysis
+# Abnormal Tone and Abnormal Returns: An Event Study Analysis
 
 _2018 · Keven Bluteau (University of Neuchâtel & Vrije Universiteit Brussel)_
 
@@ -75,6 +75,16 @@ _2018 · Keven Bluteau (University of Neuchâtel & Vrije Universiteit Brussel)_
 - Loughran & McDonald (2011)
 - Tetlock (2007)
 
+## Papers the slides cite
+*Each reference on the slides was looked up in Crossref and arXiv and matched by a fixed rule. On a checked sample about 9 in 10 matches were the paper the slide names; the check was a language model's reading, not a person's.*
+
+- Yahoo! for Amazon: Sentiment Extraction from Small Talk on the Web. Sanjiv R. Das, Mike Y. Chen (2007), *Management Science*. <https://doi.org/10.1287/mnsc.1070.0704> (free copy: <https://doi.org/10.2139/ssrn.276189>)
+- Word power: A new approach for content analysis. Narasimhan Jegadeesh, Di Wu (2013), *Journal of Financial Economics*. <https://doi.org/10.1016/j.jfineco.2013.08.018> (free copy: <https://repository.upenn.edu/bitstreams/caf9d0c9-0de5-475a-ac72-f6e4ad3bfce5/download>)
+- When Is a Liability Not a Liability? Textual Analysis, Dictionaries, and 10‐Ks. Tim Loughran, Bill Mcdonald (2011), *The Journal of Finance*. <https://doi.org/10.1111/j.1540-6261.2010.01625.x> (free copy: <https://papers.ssrn.com/sol3/Delivery.cfm/SSRN_ID1331573_code16609.pdf?abstractid=1331573&mirid=1>)
+- Giving Content to Investor Sentiment: The Role of Media in the Stock Market. Paul C. Tetlock (2007), *The Journal of Finance*. <https://doi.org/10.1111/j.1540-6261.2007.01232.x> (free copy: <https://doi.org/10.2139/ssrn.685145>)
+- Questioning the News About Economic Growth: Sparse Forecasting Using Thousands of News-Based Sentiment Values. David Ardia, Keven Bluteau, Kris Boudt (2017). <https://doi.org/10.2139/ssrn.2976084> (free copy: <https://www.sciencedirect.com/science/article/pii/S0169207018302036?via%3Dihub>)
+- Measuring Economic Policy Uncertainty\*. Scott R. Baker, Nicholas Bloom, Steven J. Davis (2016), *The Quarterly Journal of Economics*. <https://doi.org/10.1093/qje/qjw024>
+
 ## See also
 - [`years/2018.md`](../years/2018.md)
 - [`speakers/keven_bluteau.md`](../speakers/keven_bluteau.md)
@@ -82,4 +92,6 @@ _2018 · Keven Bluteau (University of Neuchâtel & Vrije Universiteit Brussel)_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (2/2), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202018__keven_bluteau&talk=2018__keven_bluteau).
 

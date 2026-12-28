@@ -2,7 +2,7 @@
 type: Talk
 title: OneTick and R
 description: OneTick presents a comprehensive tick data management solution with R integration for financial market analysis
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2016
 date: ~
 speaker: Maria Belianina
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2016/2016__maria_belianina.pptx"
 slug: 2016__maria_belianina
 status: archived
 tags: [osqf, 2016, maria_belianina]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -76,4 +76,6 @@ _2016 · Maria Belianina (Global Pre-Sales Engineering & Professional Services)_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202016__maria_belianina&talk=2016__maria_belianina).
 

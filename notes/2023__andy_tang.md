@@ -2,7 +2,7 @@
 type: Talk
 title: Equity Duration Based on Bayesian Hierarchical Model
 description: Equity Duration Based on Bayesian Hierarchical Model
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2023
 date: ~
 speaker: Andy Tang
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2023/2023__andy_tang.pdf"
 slug: 2023__andy_tang
 status: archived
 tags: [osqf, 2023, andy_tang]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -73,4 +73,6 @@ _2023 · Andy Tang (William Blair/EDHEC)_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202023__andy_tang&talk=2023__andy_tang).
 

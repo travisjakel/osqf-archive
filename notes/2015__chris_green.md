@@ -2,7 +2,7 @@
 type: Talk
 title: Detecting Multivariate Financial Data Outliers using Calibrated Robust Mahalanobis Distances
 description: Detecting multivariate outliers in financial data using calibrated robust Mahalanobis distances to improve factor model reliability
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2015
 date: ~
 speaker: Chris Green
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2015/2015__chris_green.pdf"
 slug: 2015__chris_green
 status: archived
 tags: [osqf, 2015, chris_green]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -70,10 +70,19 @@ _2015 · Chris Green (University of Washington)_
 - Cerioli et al. (2009) Statistical Computing
 - Hardin and Rocke (2005) JCGS
 
+## Papers the slides cite
+*Each reference on the slides was looked up in Crossref and arXiv and matched by a fixed rule. On a checked sample about 9 in 10 matches were the paper the slide names; the check was a language model's reading, not a person's.*
+
+- Multivariate Outlier Detection With High-Breakdown Estimators. Andrea Cerioli (2010), *Journal of the American Statistical Association*. <https://doi.org/10.1198/jasa.2009.tm09147>
+- Controlling the size of multivariate outlier tests with the MCD estimator of scatter. Andrea Cerioli, Marco Riani, Anthony C. Atkinson (2008), *Statistics and Computing*. <https://doi.org/10.1007/s11222-008-9096-5>
+- The Distribution of Robust Distances. Johanna Hardin, David M Rocke (2005), *Journal of Computational and Graphical Statistics*. <https://doi.org/10.1198/106186005x77685>
+
 ## See also
 - [`years/2015.md`](../years/2015.md)
 - [`speakers/chris_green.md`](../speakers/chris_green.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=0% (0/3), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202015__chris_green&talk=2015__chris_green).
 

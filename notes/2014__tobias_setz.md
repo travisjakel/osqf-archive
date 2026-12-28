@@ -1,8 +1,8 @@
 ---
 type: Talk
-title: BCP Stability AnalyticsNew Directions in Tactical Asset Management
+title: "BCP Stability Analytics: New Directions in Tactical Asset Management"
 description: BCP Stability Analytics applies Bayesian change point methods to improve tactical asset management through volatility reduction and drawdown minimization.
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2014
 date: ~
 speaker: Tobias Setz
@@ -15,14 +15,14 @@ file_local: "./_cache/files/2014/2014__tobias_setz.pdf"
 slug: 2014__tobias_setz
 status: archived
 tags: [osqf, 2014, tobias_setz]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
     checked: [links]
 ---
 
-# BCP Stability AnalyticsNew Directions in Tactical Asset Management
+# BCP Stability Analytics: New Directions in Tactical Asset Management
 
 _2014 · Tobias Setz (Swiss Federal Institute of Technology (ETH) and Record Currency Management)_
 
@@ -84,10 +84,19 @@ _2014 · Tobias Setz (Swiss Federal Institute of Technology (ETH) and Record Cur
 - Erdman & Emerson (2008) Bayesian Change Point for Microarray Data
 - Würtz et al. (2010) Computational Finance Conference
 
+## Papers the slides cite
+*Each reference on the slides was looked up in Crossref and arXiv and matched by a fixed rule. On a checked sample about 9 in 10 matches were the paper the slide names; the check was a language model's reading, not a person's.*
+
+- A Bayesian Analysis for Change Point Problems. Daniel Barry, J. A. Hartigan (1993), *Journal of the American Statistical Association*. <https://doi.org/10.1080/01621459.1993.10594323>
+- A fast Bayesian change point analysis for the segmentation of microarray data. Chandra Erdman, John W. Emerson (2008), *Bioinformatics*. <https://doi.org/10.1093/bioinformatics/btn404> (free copy: <https://academic.oup.com/bioinformatics/article-pdf/24/19/2143/49050810/bioinformatics_24_19_2143.pdf>)
+- Portfolio Selection. Harry Markowitz (1952), *The Journal of Finance*. <https://doi.org/10.2307/2975974>
+
 ## See also
 - [`years/2014.md`](../years/2014.md)
 - [`speakers/tobias_setz.md`](../speakers/tobias_setz.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=33% (1/3), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202014__tobias_setz&talk=2014__tobias_setz).
 

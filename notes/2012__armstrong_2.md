@@ -1,8 +1,8 @@
 ---
 type: Talk
-title: CppBugsNative MCMC for R
+title: "CppBugs: Native MCMC for R"
 description: "rcppbugs is an R package providing native MCMC sampling with C++ backend, offering faster alternatives to BUGS/JAGS for Bayesian modeling."
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2012
 date: ~
 speaker: Armstrong
@@ -15,14 +15,14 @@ file_local: "./_cache/files/2012/2012__armstrong_2.pdf"
 slug: 2012__armstrong_2
 status: archived
 tags: [osqf, 2012, armstrong]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
     checked: [links]
 ---
 
-# CppBugsNative MCMC for R
+# CppBugs: Native MCMC for R
 
 _2012 · Armstrong (KLS Diversified Asset Management)_
 
@@ -89,4 +89,6 @@ I   it uses random walk Metropolis for sampling (Gibbs within Metropolis will be
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202012__armstrong_2&talk=2012__armstrong_2).
 

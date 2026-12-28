@@ -2,7 +2,7 @@
 type: Talk
 title: R Programming for Financial Data
 description: "Tutorial on using R for financial data processing, focusing on data structures, abstraction layers, and tools like quantmod."
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2013
 date: ~
 speaker: Jeff Ryan
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2013/2013__jeff_ryan.pdf"
 slug: 2013__jeff_ryan
 status: archived
 tags: [osqf, 2013, jeff_ryan]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -77,4 +77,6 @@ _2013 · Jeff Ryan (Lemnica)_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=33% (1/3)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202013__jeff_ryan&talk=2013__jeff_ryan).
 

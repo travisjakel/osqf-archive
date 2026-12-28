@@ -2,7 +2,7 @@
 type: Talk
 title: Julia as a Compiler for R Packages
 description: "Julia can compile R packages for performance gains while retaining R's development ergonomics"
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2025
 date: ~
 speaker: Michael Kane
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2025/2025__michael_kane.pdf"
 slug: 2025__michael_kane
 status: archived
 tags: [osqf, 2025, michael_kane, r_package_development]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -87,4 +87,6 @@ _2025 · Michael Kane (MD Anderson Cancer Center, Telperian Inc.)_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=33% (1/3), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202025__michael_kane&talk=2025__michael_kane).
 

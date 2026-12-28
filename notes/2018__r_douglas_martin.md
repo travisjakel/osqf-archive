@@ -2,7 +2,7 @@
 type: Talk
 title: Tutorial on Robust Statistics in Quantitative Finance
 description: "Tutorial on robust statistical methods for quantitative finance, focusing on M-estimators, MM-estimators, and applications in regression, multivariate analysis, and portfolio management."
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2018
 date: ~
 speaker: R. Douglas Martin
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2018/2018__r_douglas_martin.pdf"
 slug: 2018__r_douglas_martin
 status: archived
 tags: [osqf, 2018, r_douglas_martin, robust_statistics, m_estimators]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -85,6 +85,15 @@ _2018 · R. Douglas Martin (University of Washington)_
 - Robust Statistics: Theory and Methods (2018) by Maronna et al.
 - Green and Martin (2017) 'Fama-French Redux with Robust Regression'
 
+## Papers the slides cite
+*Each reference on the slides was looked up in Crossref and arXiv and matched by a fixed rule. On a checked sample about 9 in 10 matches were the paper the slide names; the check was a language model's reading, not a person's.*
+
+- Fama-French 1992 Redux with Robust Statistics. Christopher G Green, R. Douglas Martin (2017). <https://doi.org/10.2139/ssrn.2963855>
+- Robust Betas In Asset Management. Heiko M. Bailer, Tatiana A. Maravina, R. Douglas Martin (2011), *Oxford Handbooks Online*. <https://doi.org/10.1093/oxfordhb/9780199553433.013.0011> (free copy: <http://dx.doi.org/10.2139/ssrn.4867150>)
+- RobStatTM: Robust Statistics: Theory and Methods. Victor Yohai, Ricardo Maronna, Doug Martin et al. (2019), *CRAN: Contributed Packages*. <https://doi.org/10.32614/cran.package.robstattm> (free copy: <https://cran.r-project.org/web/packages/RobStatTM/RobStatTM.pdf>)
+- Robust Portfolio Construction. R. Douglas Martin, Andrew Clark, Christopher G. Green (2010), *Handbook of Portfolio Construction*. <https://doi.org/10.1007/978-0-387-77439-8_11>
+- Robust Statistics. Ricardo A. Maronna, R. Douglas Martin, Victor J. Yohai et al. (2018), *Wiley Series in Probability and Statistics*. <https://doi.org/10.1002/9781119214656>
+
 ## See also
 - [`years/2018.md`](../years/2018.md)
 - [`speakers/r_douglas_martin.md`](../speakers/r_douglas_martin.md)
@@ -93,4 +102,6 @@ _2018 · R. Douglas Martin (University of Washington)_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=80% (4/5), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202018__r_douglas_martin&talk=2018__r_douglas_martin).
 

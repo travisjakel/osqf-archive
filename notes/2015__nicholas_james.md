@@ -2,7 +2,7 @@
 type: Talk
 title: Efficient Multivariate Analysis of Change Points
 description: The talk presents a method for detecting change points in multivariate time series using energy distance and the e-cp3o procedure.
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2015
 date: ~
 speaker: Nicholas James
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2015/2015__nicholas_james.pdf"
 slug: 2015__nicholas_james
 status: archived
 tags: [osqf, 2015, nicholas_james, change_point_analysis]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -74,6 +74,11 @@ b is too slow.
 ## References cited
 *(none extracted)*
 
+## Papers the slides cite
+*Each reference on the slides was looked up in Crossref and arXiv and matched by a fixed rule. On a checked sample about 9 in 10 matches were the paper the slide names; the check was a language model's reading, not a person's.*
+
+- Change Points via Probabilistically Pruned Objectives. Nicholas A. James, David S. Matteson (2015), *arXiv*. <https://arxiv.org/abs/1505.04302> (free copy: <https://arxiv.org/abs/1505.04302>)
+
 ## See also
 - [`years/2015.md`](../years/2015.md)
 - [`speakers/nicholas_james.md`](../speakers/nicholas_james.md)
@@ -81,4 +86,6 @@ b is too slow.
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=50% (2/4)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202015__nicholas_james&talk=2015__nicholas_james).
 

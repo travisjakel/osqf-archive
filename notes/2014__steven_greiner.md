@@ -2,7 +2,7 @@
 type: Talk
 title: Stress Testing your way to Better Portfolio Management
 description: Stress Testing your way to Better Portfolio Management
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2014
 date: ~
 speaker: Steven Greiner
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2014/2014__steven_greiner.pptx"
 slug: 2014__steven_greiner
 status: archived
 tags: [osqf, 2014, steven_greiner]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -70,4 +70,6 @@ _2014 · Steven Greiner_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=0% (0/5), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202014__steven_greiner&talk=2014__steven_greiner).
 

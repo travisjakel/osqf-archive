@@ -2,7 +2,7 @@
 type: Talk
 title: Alt. Data Sources for Measuring Market Sentiment and Events
 description: Explores alternative data sources like danceability indices and social media sentiment to measure market sentiment and predict financial trends using R.
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2011
 date: ~
 speaker: Rothermich
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2011/2011__rothermich.pdf"
 slug: 2011__rothermich
 status: archived
 tags: [osqf, 2011, rothermich, sentiment_analysis]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -91,4 +91,6 @@ _2011 · Rothermich (Natural Selection Financial, Inc.)_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=0% (0/3), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202011__rothermich&talk=2011__rothermich).
 

@@ -2,7 +2,7 @@
 type: Talk
 title: Estimation of Factors Using Higher-Order Multi-cumulants in Weak Factor Models
 description: Higher-order factor analysis improves factor estimation in weak factor models by leveraging multi-cumulants instead of covariance matrices.
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2022
 date: ~
 speaker: Kris Boudt
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2022/2022__kris_boudt.pdf"
 slug: 2022__kris_boudt
 status: archived
 tags: [osqf, 2022, kris_boudt, factor_analysis]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -75,6 +75,11 @@ _2022 · Kris Boudt (HFA)_
 - DeMol et al. (2008)
 - SSRN: 3599632
 
+## Papers the slides cite
+*Each reference on the slides was looked up in Crossref and arXiv and matched by a fixed rule. On a checked sample about 9 in 10 matches were the paper the slide names; the check was a language model's reading, not a person's.*
+
+- Higher-order Multi-cumulant Factor Analysis. Wanbo Lu, Guanglin Huang, Kris Boudt (2021), *SSRN Electronic Journal*. <https://doi.org/10.2139/ssrn.3599632>
+
 ## See also
 - [`years/2022.md`](../years/2022.md)
 - [`speakers/kris_boudt.md`](../speakers/kris_boudt.md)
@@ -82,4 +87,6 @@ _2022 · Kris Boudt (HFA)_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=75% (3/4), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202022__kris_boudt&talk=2022__kris_boudt).
 

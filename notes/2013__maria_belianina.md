@@ -1,8 +1,8 @@
 ---
 type: Talk
-title: OneTick and RHandling High and Low Frequency Data
+title: "OneTick and R: Handling High and Low Frequency Data"
 description: OneTick and R integration for handling high/low frequency financial time series data with real-time analytics
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2013
 date: ~
 speaker: Maria Belianina
@@ -15,14 +15,14 @@ file_local: "./_cache/files/2013/2013__maria_belianina.pdf"
 slug: 2013__maria_belianina
 status: archived
 tags: [osqf, 2013, maria_belianina, time_series_databases]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
     checked: [links]
 ---
 
-# OneTick and RHandling High and Low Frequency Data
+# OneTick and R: Handling High and Low Frequency Data
 
 _2013 · Maria Belianina (Director, Pre-Sales Engineering Support)_
 
@@ -85,4 +85,6 @@ _2013 · Maria Belianina (Director, Pre-Sales Engineering Support)_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202013__maria_belianina&talk=2013__maria_belianina).
 

@@ -2,7 +2,7 @@
 type: Talk
 title: "screen: Yahoo Finance Screener in R and Python"
 description: "yfscreen is an R and Python package that provides simple access to Yahoo Finance's screener functionality for querying financial data."
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2025
 date: ~
 speaker: Jason Foster
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2025/2025__jason_foster.pdf"
 slug: 2025__jason_foster
 status: archived
 tags: [osqf, 2025, jason_foster, financial_data_retrieval]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -89,4 +89,6 @@ _2025 · Jason Foster_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=80% (4/5), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202025__jason_foster&talk=2025__jason_foster).
 

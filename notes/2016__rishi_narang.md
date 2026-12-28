@@ -2,7 +2,7 @@
 type: Talk
 title: Rage Against the Machine Learning
 description: "Critique of machine learning applications in investing, emphasizing challenges and misconceptions"
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2016
 date: ~
 speaker: Rishi Narang
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2016/2016__rishi_narang.pptx"
 slug: 2016__rishi_narang
 status: archived
 tags: [osqf, 2016, rishi_narang, machine_learning_finance]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -75,4 +75,6 @@ _2016 · Rishi Narang (T2AM)_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=33% (1/3), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202016__rishi_narang&talk=2016__rishi_narang).
 

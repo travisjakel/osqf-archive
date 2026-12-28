@@ -2,7 +2,7 @@
 type: Talk
 title: Design and Analysis of (Backtest) Experiments
 description: Applying Design of Experiments (DoE) methodology to optimize quantitative trading strategies by systematically testing parameter interactions and reducing overfitting risks.
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2023
 date: ~
 speaker: Brian Peterson
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2023/2023__brian_peterson.pdf"
 slug: 2023__brian_peterson
 status: archived
 tags: [osqf, 2023, brian_peterson]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -82,10 +82,22 @@ _2023 · Brian Peterson_
 - Viana 2016
 - Overstall, Woods, and Adamou 2017
 
+## Papers the slides cite
+*Each reference on the slides was looked up in Crossref and arXiv and matched by a fixed rule. On a checked sample about 9 in 10 matches were the paper the slide names; the check was a language model's reading, not a person's.*
+
+- The Deflated Sharpe Ratio: Correcting for Selection Bias, Backtest Overfitting, and Non-Normality. David H. Bailey, Marcos López de Prado (2014), *The Journal of Portfolio Management*. <https://doi.org/10.3905/jpm.2014.40.5.094> (free copy: <https://doi.org/10.2139/ssrn.2460551>)
+- Backtesting. Campbell R. Harvey, Yan Liu (2013). <https://doi.org/10.2139/ssrn.2345489>
+- Design and Analysis of Experiments. Angela Dean, Daniel Voss, Danel Draguljić (2017), *Springer Texts in Statistics*. <https://doi.org/10.1007/978-3-319-52250-0>
+- Optimal experimental design. Valerii Fedorov (2010), *WIREs Computational Statistics*. <https://doi.org/10.1002/wics.100>
+- Design and Analysis of Experiments with R. John Lawson (2014). <https://doi.org/10.1201/b17883>
+- acebayes: An R Package for Bayesian Optimal Design of Experiments via Approximate Coordinate Exchange. Antony M. Overstall, David C. Woods, Maria Adamou (2020), *Journal of Statistical Software*. <https://doi.org/10.18637/jss.v095.i13>
+
 ## See also
 - [`years/2023.md`](../years/2023.md)
 - [`speakers/brian_peterson.md`](../speakers/brian_peterson.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (4/4), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202023__brian_peterson&talk=2023__brian_peterson).
 

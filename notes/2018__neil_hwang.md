@@ -2,7 +2,7 @@
 type: Talk
 title: Dynamic k-Partite Stochastic Block Model
 description: Development of dynamic bi-partite stochastic block models for community detection in network data with time-varying structures
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2018
 date: ~
 speaker: Neil Hwang
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2018/2018__neil_hwang.pptx"
 slug: 2018__neil_hwang
 status: archived
 tags: [osqf, 2018, neil_hwang]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -80,4 +80,6 @@ _2018 · Neil Hwang_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202018__neil_hwang&talk=2018__neil_hwang).
 

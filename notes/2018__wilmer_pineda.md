@@ -2,7 +2,7 @@
 type: Talk
 title: Bayesian Estimation of Stock Market Value at Risk Using Vine-Copula models
 description: Bayesian Estimation of Stock Market Value at Risk Using Vine-Copula models to analyze multivariate dependencies in portfolio risk management
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2018
 date: ~
 speaker: Wilmer Pineda
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2018/2018__wilmer_pineda.pdf"
 slug: 2018__wilmer_pineda
 status: archived
 tags: [osqf, 2018, wilmer_pineda, value_at_risk_var_estimation]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -73,6 +73,12 @@ _2018 · Wilmer Pineda_
 - Brechmann E & Schepsmeier U. (2013). Modeling Dependence with C- and D-Vine Copulas
 - Czado, C. (2013). Vine copulas and their applications to financial data
 
+## Papers the slides cite
+*Each reference on the slides was looked up in Crossref and arXiv and matched by a fixed rule. On a checked sample about 9 in 10 matches were the paper the slide names; the check was a language model's reading, not a person's.*
+
+- Bayesian Computation with R. Jim Albert (2009). <https://doi.org/10.1007/978-0-387-92298-0>
+- Modeling Dependence with C- and D-Vine Copulas: The R Package CDVine. Eike Christian Brechmann, Ulf Schepsmeier (2013), *Journal of Statistical Software*. <https://doi.org/10.18637/jss.v052.i03>
+
 ## See also
 - [`years/2018.md`](../years/2018.md)
 - [`speakers/wilmer_pineda.md`](../speakers/wilmer_pineda.md)
@@ -80,4 +86,6 @@ _2018 · Wilmer Pineda_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202018__wilmer_pineda&talk=2018__wilmer_pineda).
 

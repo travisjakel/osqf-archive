@@ -1,8 +1,8 @@
 ---
 type: Talk
-title: Robust Covariances And DistancesCommon Risk Factor Versus Idiosyncratic Outliers
+title: "Robust Covariances And Distances: Common Risk Factor Versus Idiosyncratic Outliers"
 description: "The talk discusses robust covariance estimation techniques for distinguishing between common risk factors and idiosyncratic outliers in financial data, with applications to portfolio optimization and risk management."
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2013
 date: ~
 speaker: Doug Martin
@@ -15,14 +15,14 @@ file_local: "./_cache/files/2013/2013__doug_martin.pdf"
 slug: 2013__doug_martin
 status: archived
 tags: [osqf, 2013, doug_martin, minimum_covariance_determinant_mcd]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
     checked: [links]
 ---
 
-# Robust Covariances And DistancesCommon Risk Factor Versus Idiosyncratic Outliers
+# Robust Covariances And Distances: Common Risk Factor Versus Idiosyncratic Outliers
 
 _2013 · Doug Martin (University of Washington)_
 
@@ -91,4 +91,6 @@ _2013 · Doug Martin (University of Washington)_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202013__doug_martin&talk=2013__doug_martin).
 

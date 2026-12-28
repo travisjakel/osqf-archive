@@ -2,7 +2,7 @@
 type: Talk
 title: Hierarchical Hidden Markov Models in High-Frequency Stock Markets
 description: Application of hierarchical Hidden Markov Models to identify and predict price trends in high-frequency stock markets using feature engineering and statistical modeling.
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2018
 date: ~
 speaker: Luis Damiano
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2018/2018__luis_damiano.pdf"
 slug: 2018__luis_damiano
 status: archived
 tags: [osqf, 2018, luis_damiano]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -75,10 +75,19 @@ _2018 · Luis Damiano_
 - Domingos 2012
 - Write-up (last slides)
 
+## Papers the slides cite
+*Each reference on the slides was looked up in Crossref and arXiv and matched by a fixed rule. On a checked sample about 9 in 10 matches were the paper the slide names; the check was a language model's reading, not a person's.*
+
+- A few useful things to know about machine learning. Pedro Domingos (2012), *Communications of the ACM*. <https://doi.org/10.1145/2347736.2347755>
+- The Price Impact of Order Book Events. R. Cont, A. Kukanov, S. Stoikov (2013), *Journal of Financial Econometrics*. <https://doi.org/10.1093/jjfinec/nbt003> (free copy: <https://arxiv.org/pdf/1011.6402>)
+- The Volume Clock: Insights into the High-Frequency Paradigm. David Easley, Marcos M. López de Prado, Maureen O’Hara (2012), *The Journal of Portfolio Management*. <https://doi.org/10.3905/jpm.2012.39.1.019> (free copy: <https://doi.org/10.2139/ssrn.2034858>)
+
 ## See also
 - [`years/2018.md`](../years/2018.md)
 - [`speakers/luis_damiano.md`](../speakers/luis_damiano.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=50% (2/4)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202018__luis_damiano&talk=2018__luis_damiano).
 

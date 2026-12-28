@@ -1,8 +1,8 @@
 ---
 type: Talk
-title: Conditional Autoregressive Value-at-Riskall flavors of CAViaR
+title: "Conditional Autoregressive Value-at-Risk: all flavors of CAViaR"
 description: Evaluation of 13 parametric CAViaR models for Value-at-Risk across 27 stock indices using Bootstrap resampling and MSE analysis
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2018
 date: ~
 speaker: Pedro Albuquergue
@@ -15,14 +15,14 @@ file_local: "./_cache/files/2018/2018__pedro_albuquergue.pdf"
 slug: 2018__pedro_albuquergue
 status: archived
 tags: [osqf, 2018, pedro_albuquergue]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
     checked: [links]
 ---
 
-# Conditional Autoregressive Value-at-Riskall flavors of CAViaR
+# Conditional Autoregressive Value-at-Risk: all flavors of CAViaR
 
 _2018 · Pedro Albuquergue (University of Brasília)_
 
@@ -72,4 +72,6 @@ _2018 · Pedro Albuquergue (University of Brasília)_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202018__pedro_albuquergue&talk=2018__pedro_albuquergue).
 

@@ -2,7 +2,7 @@
 type: Talk
 title: Matrix Profile Enhanced Bayesian Online Change Point Detection for Bitcoin ETF Trading
 description: Developing an explainable online workflow combining Bayesian Online Change Point Detection (BOCPD) and Matrix Profile Analysis (MPA) to detect distributional shifts and recurring regimes in Bitcoin ETF trading.
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2025
 date: ~
 speaker: Masoud Neshastehriz
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2025/2025__masoud_neshastehriz.pdf"
 slug: 2025__masoud_neshastehriz
 status: archived
 tags: [osqf, 2025, masoud_neshastehriz]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -78,4 +78,6 @@ _2025 · Masoud Neshastehriz (Institute for Financial Services Analytics Alfred 
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=33% (1/3), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202025__masoud_neshastehriz&talk=2025__masoud_neshastehriz).
 

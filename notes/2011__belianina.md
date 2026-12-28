@@ -2,7 +2,7 @@
 type: Talk
 title: Solutions from OneTick and R
 description: "Integration of OneTick and R for Portfolio & Risk Analytics with real-time and historical data processing"
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2011
 date: ~
 speaker: Belianina
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2011/2011__belianina.pptx"
 slug: 2011__belianina
 status: archived
 tags: [osqf, 2011, belianina]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -81,4 +81,6 @@ _2011 · Belianina (Pre-Sales Engineering Support, OneTick)_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202011__belianina&talk=2011__belianina).
 

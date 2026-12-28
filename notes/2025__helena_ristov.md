@@ -2,7 +2,7 @@
 type: Talk
 title: AI Pattern Recognition and Deep Learning for Trading
 description: "The talk introduces AI-driven pattern detection for algorithmic trading, covering technical analysis patterns, LSTM networks, and AI trading platforms."
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2025
 date: ~
 speaker: Helena Ristov
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2025/2025__helena_ristov.pdf"
 slug: 2025__helena_ristov
 status: archived
 tags: [osqf, 2025, helena_ristov, long_short_term_memory_lstm_networks]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -78,4 +78,6 @@ _2025 · Helena Ristov (University of Illinois at Chicago)_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202025__helena_ristov&talk=2025__helena_ristov).
 

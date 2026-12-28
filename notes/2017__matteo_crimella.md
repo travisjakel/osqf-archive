@@ -1,8 +1,8 @@
 ---
 type: Talk
-title: Operational Risk Stress TestingAn Empirical Comparison of Machine Learning Algorithms and Time Series Forecasting Methods
+title: "Operational Risk Stress Testing: An Empirical Comparison of Machine Learning Algorithms and Time Series Forecasting Methods"
 description: Comparison of machine learning and time series models for operational risk stress testing using PCA and macroeconomic scenarios
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2017
 date: ~
 speaker: Matteo Crimella
@@ -15,14 +15,14 @@ file_local: "./_cache/files/2017/2017__matteo_crimella.pdf"
 slug: 2017__matteo_crimella
 status: archived
 tags: [osqf, 2017, matteo_crimella, operational_risk]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
     checked: [links]
 ---
 
-# Operational Risk Stress TestingAn Empirical Comparison of Machine Learning Algorithms and Time Series Forecasting Methods
+# Operational Risk Stress Testing: An Empirical Comparison of Machine Learning Algorithms and Time Series Forecasting Methods
 
 _2017 · Matteo Crimella (Goldman Sachs Global Investment Research)_
 
@@ -80,4 +80,6 @@ China Hard-Landing Scenario
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202017__matteo_crimella&talk=2017__matteo_crimella).
 

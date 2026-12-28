@@ -2,7 +2,7 @@
 type: Talk
 title: "Statistics for Financial Engineering: Some Examples"
 description: "The talk discusses statistical methods in financial engineering with a focus on nonlinear regression, default probability estimation, and the Box-Cox transformation, using R for implementation."
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2009
 date: ~
 speaker: David Ruppert
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2009/2009__david_ruppert.pdf"
 slug: 2009__david_ruppert
 status: archived
 tags: [osqf, 2009, david_ruppert, nonlinear_regression]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -79,4 +79,6 @@ _2009 · David Ruppert (Cornell University)_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=25% (1/4)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202009__david_ruppert&talk=2009__david_ruppert).
 

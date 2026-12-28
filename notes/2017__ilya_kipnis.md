@@ -2,7 +2,7 @@
 type: Talk
 title: "Global Adaptive Asset Allocation, and the Possible End of Momentum"
 description: Analysis of global adaptive asset allocation strategies and challenges to momentum investing using historical asset data and Monte Carlo simulations.
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2017
 date: ~
 speaker: Ilya Kipnis
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2017/2017__ilya_kipnis.pptx"
 slug: 2017__ilya_kipnis
 status: archived
 tags: [osqf, 2017, ilya_kipnis, asset_allocation, mean_variance_optimization]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -87,4 +87,6 @@ _2017 · Ilya Kipnis_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202017__ilya_kipnis&talk=2017__ilya_kipnis).
 

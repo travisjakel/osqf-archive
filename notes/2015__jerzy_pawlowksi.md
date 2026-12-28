@@ -2,7 +2,7 @@
 type: Talk
 title: "Are High Frequency Traders Prudent and Temperate?"
 description: Analyzes high-frequency trading behavior through statistical measures of prudence (skewness preference) and temperance (kurtosis aversion) using R packages.
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2015
 date: ~
 speaker: Jerzy Pawlowksi
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2015/2015__jerzy_pawlowksi.pdf"
 slug: 2015__jerzy_pawlowksi
 status: archived
 tags: [osqf, 2015, jerzy_pawlowksi, high_frequency_trading, garman_klass_volatility_estimator]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -78,6 +78,11 @@ _2015 · Jerzy Pawlowksi (NYU Polytechnic School of Engineering)_
 ## References cited
 - Amaya et al., Does Realized Skewness Predict the Cross-Section of Equity Returns? (SSRN abstract id=1898735)
 
+## Papers the slides cite
+*Each reference on the slides was looked up in Crossref and arXiv and matched by a fixed rule. On a checked sample about 9 in 10 matches were the paper the slide names; the check was a language model's reading, not a person's.*
+
+- Do Realized Skewness and Kurtosis Predict the Cross-Section of Equity Returns? Diego Amaya, Peter Christoffersen, Kris Jacobs et al. (2011), *SSRN Electronic Journal*. <https://doi.org/10.2139/ssrn.1898735> (free copy: <https://doi.org/10.2139/ssrn.2024782>)
+
 ## See also
 - [`years/2015.md`](../years/2015.md)
 - [`speakers/jerzy_pawlowksi.md`](../speakers/jerzy_pawlowksi.md)
@@ -86,4 +91,6 @@ _2015 · Jerzy Pawlowksi (NYU Polytechnic School of Engineering)_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=33% (1/3)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202015__jerzy_pawlowksi&talk=2015__jerzy_pawlowksi).
 

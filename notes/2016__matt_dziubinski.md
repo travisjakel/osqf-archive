@@ -1,8 +1,8 @@
 ---
 type: Talk
-title: Getting the most out of RcppHigh-Performance C++ in Practice
+title: "Getting the most out of Rcpp: High-Performance C++ in Practice"
 description: "This talk discusses optimizing Rcpp for high-performance C++ in R, focusing on performance measurement, code optimization, and trade-offs in computational complexity."
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2016
 date: ~
 speaker: Matt Dziubinski
@@ -15,14 +15,14 @@ file_local: "./_cache/files/2016/2016__matt_dziubinski.pdf"
 slug: 2016__matt_dziubinski
 status: archived
 tags: [osqf, 2016, matt_dziubinski, rcpp_optimization]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
     checked: [links]
 ---
 
-# Getting the most out of RcppHigh-Performance C++ in Practice
+# Getting the most out of Rcpp: High-Performance C++ in Practice
 
 _2016 · Matt Dziubinski (Aalborg University / CREATES)_
 
@@ -84,6 +84,12 @@ _2016 · Matt Dziubinski (Aalborg University / CREATES)_
 - Lock-Free Approaches to Parallelizing Stochastic Gradient Descent
 - Array Layouts for Comparison-Based Searching
 
+## Papers the slides cite
+*Each reference on the slides was looked up in Crossref and arXiv and matched by a fixed rule. On a checked sample about 9 in 10 matches were the paper the slide names; the check was a language model's reading, not a person's.*
+
+- The Cost of Address Translation. Tomasz Jurkiewicz, Kurt Mehlhorn (2012), *arXiv*. <https://arxiv.org/abs/1212.0703> (free copy: <https://arxiv.org/abs/1212.0703>)
+- Reducing DRAM Latency at Low Cost by Exploiting Heterogeneity. Donghyuk Lee (2016), *arXiv*. <https://arxiv.org/abs/1604.08041> (free copy: <https://arxiv.org/abs/1604.08041>)
+
 ## See also
 - [`years/2016.md`](../years/2016.md)
 - [`speakers/matt_dziubinski.md`](../speakers/matt_dziubinski.md)
@@ -91,4 +97,6 @@ _2016 · Matt Dziubinski (Aalborg University / CREATES)_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=75% (3/4), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202016__matt_dziubinski&talk=2016__matt_dziubinski).
 

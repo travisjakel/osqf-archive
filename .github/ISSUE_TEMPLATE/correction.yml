@@ -1,0 +1,48 @@
+name: Correct a talk
+description: A wrong title, speaker or paper, slides the archive lacks, or a paper that came out of a talk.
+title: "Correction: "
+labels: ["correction"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        One correction per form, please. If you came from a talk's page, the talk is already filled in.
+        Your GitHub name is recorded next to the correction.
+  - type: input
+    id: talk
+    attributes:
+      label: Talk
+      description: The talk's id, which is the name of its page in the notes folder.
+      placeholder: 2019__kris_boudt
+    validations:
+      required: true
+  - type: dropdown
+    id: what
+    attributes:
+      label: What should change?
+      options:
+        - The title is wrong
+        - The speaker's name is wrong
+        - I have a link to the slides
+        - A paper in the list is not one the slides cite
+        - The slides cite a paper that is not in the list
+        - This talk was published as a paper
+        - Something else, or please take this talk down
+    validations:
+      required: true
+  - type: input
+    id: right
+    attributes:
+      label: The right title, name or link
+      description: For a title, a name or slides. A link should lead straight to the file.
+  - type: input
+    id: paper
+    attributes:
+      label: The paper
+      description: For a correction about a paper. Its DOI or arXiv number, or a link if it has neither.
+      placeholder: 10.1257/aer.20181735
+  - type: textarea
+    id: details
+    attributes:
+      label: How do you know?
+      description: For example "I gave this talk", or where it can be seen. A paper given as a link also needs its title, authors and year.

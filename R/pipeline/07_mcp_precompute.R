@@ -33,6 +33,11 @@ suppressPackageStartupMessages({
   library(data.table); library(duckdb); library(DBI); library(fst); library(igraph)
 })
 
+# titles and speakers go into the release as corrections/talks.csv has them, like the pages;
+# slugify_speaker() comes with the helpers
+source("R/pipeline/00_helpers.R")
+source("R/pipeline/corrections_lib.R")
+
 HOME_DOCS <- path.expand("~")
 ROOT   <- Sys.getenv("OSQF_WIKI_ROOT",  ".")
 STAGE  <- Sys.getenv("OSQF_STAGE_DIR",  ".")
@@ -71,11 +76,18 @@ root_bck <- gsub("/", "\\", root_fwd, fixed = TRUE)
 live_tabs <- dbGetQuery(con, "SELECT table_name FROM duckdb_tables() WHERE database_name = 'live'")$table_name
 stopifnot("chunks" %in% live_tabs)
 if (!"paper_chunks" %in% live_tabs) cat("paper_chunks  not in the live db (06_harvest_papers.R not run); skipped\n")
+# The release carries NO paper text: paper_chunks is created from its DDL and left empty, so
+# a query against it returns no rows instead of an error. Licence check 2026-12-21
+# (_cache/db_r7/arxiv_licences.R): of the 14 harvested arXiv papers, 12 carry arXiv's
+# non-exclusive distribution licence (only arXiv may redistribute them), 1 CC BY-NC-SA and
+# 1 CC BY. The papers stay reachable through paper_links and the notes' links. The local
+# index keeps its copy (it is never published).
 for (tb in intersect(c("chunks", "paper_chunks"), live_tabs)) {
   ddl <- dbGetQuery(con, sprintf(
     "SELECT sql FROM duckdb_tables() WHERE database_name = 'live' AND table_name = '%s'", tb))$sql
   stopifnot(length(ddl) == 1L)
   dbExecute(con, ddl)
+  if (tb == "paper_chunks") { cat("paper_chunks  created empty: paper text is not released\n"); next }
   dbExecute(con, sprintf(
     "INSERT INTO main.%s SELECT * REPLACE (replace(replace(text, ?, '.'), ?, '.') AS text) FROM live.%s",
     tb, tb), params = list(root_fwd, root_bck))
@@ -92,7 +104,7 @@ for (tb in intersect(c("chunks", "paper_chunks"), live_tabs)) {
 dbExecute(con, "DETACH live")
 
 # ---- 2. talks (sanitized manifest) ---------------------------------------------
-man <- as.data.table(read_fst(file.path(ROOT, "manifest.fst")))
+man <- apply_talk_corrections(as.data.table(read_fst(file.path(ROOT, "manifest.fst"))))
 talks <- man[, .(slug, year, speaker = speaker_raw, speaker_slug, title,
                  talk_type, time_slot, file_url, file_ext, download_status)]
 setorder(talks, year, slug)
@@ -205,11 +217,11 @@ about <- data.table(
   k = c("product", "version", "built", "coverage", names(counts), "provenance", "license",
         "author"),
   v = c("osqf-archive MCP database",
-            "v0.2",
+            "v0.3",
             format(Sys.Date()),
             "18 years of osQF / R-in-finance conference talks (2009-2026)",
             as.character(unlist(counts)),
-            "Derived notes + embeddings from publicly posted conference decks; original PDFs are NOT redistributed - use file_url links.",
+            "Derived notes + embeddings from publicly posted conference decks; original PDFs are NOT redistributed - use file_url links. Companion papers are links only (paper_links); no paper text is included.",
             paste("Apache-2.0 (code; v0.1 was MIT); derived notes CC BY 4.0 for the",
                   "maintainer's contribution only - speakers' quotes and slides stay with",
                   "their authors. See NOTICE.md."),

@@ -2,7 +2,7 @@
 type: Talk
 title: "New Ideas for Large Network Analysis, Implemented in R"
 description: "Presentation on large network analysis techniques implemented in R, focusing on matrix functions and IRL methods for centrality measures."
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2014
 date: ~
 speaker: Bryan Lewis
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2014/2014__bryan_lewis.pdf"
 slug: 2014__bryan_lewis
 status: archived
 tags: [osqf, 2014, bryan_lewis, network_analysis]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -82,4 +82,6 @@ user system elapsed
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202014__bryan_lewis&talk=2014__bryan_lewis).
 

@@ -2,7 +2,7 @@
 type: Talk
 title: Machine Learning for Multi-Market Factor Timing
 description: "Machine learning helps predict multi-market factor timing by combining characteristics/anomalies ('factors') and using principal components (PCs) for dimension reduction."
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2023
 date: ~
 speaker: Paul Laux
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2023/2023__paul_laux.pdf"
 slug: 2023__paul_laux
 status: archived
 tags: [osqf, 2023, paul_laux, random_forest]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -83,4 +83,6 @@ _2023 · Paul Laux (University of Delaware, Department of Finance and Institute 
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=75% (3/4), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202023__paul_laux&talk=2023__paul_laux).
 

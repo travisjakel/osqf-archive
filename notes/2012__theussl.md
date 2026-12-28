@@ -1,8 +1,8 @@
 ---
 type: Talk
-title: ROIThe R Optimization Infrastructure Package
+title: "ROI: The R Optimization Infrastructure Package"
 description: "ROI is an R package providing a unified infrastructure for solving various optimization problems, including portfolio optimization and L1 regression."
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2012
 date: ~
 speaker: Theussl
@@ -15,14 +15,14 @@ file_local: "./_cache/files/2012/2012__theussl.pdf"
 slug: 2012__theussl
 status: archived
 tags: [osqf, 2012, theussl, linear_programming_lp]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
     checked: [links]
 ---
 
-# ROIThe R Optimization Infrastructure Package
+# ROI: The R Optimization Infrastructure Package
 
 _2012 · Theussl (Department of Finance, Accounting and Statistics, Institute for Statistics and Mathematics, WU Wirtschaftsuniversität Wien)_
 
@@ -97,4 +97,6 @@ _2012 · Theussl (Department of Finance, Accounting and Statistics, Institute fo
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=25% (1/4), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202012__theussl&talk=2012__theussl).
 

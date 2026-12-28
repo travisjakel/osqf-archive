@@ -1,8 +1,8 @@
 ---
 type: Talk
-title: Rblapi RevisitedOne Year Later
+title: "Rblapi Revisited: One Year Later"
 description: "Rblpapi package evolution over one year including CRAN integration, Windows support, and expanded Bloomberg API features"
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2016
 date: ~
 speaker: Dirk Eddelbuettel
@@ -15,14 +15,14 @@ file_local: "./_cache/files/2016/2016__dirk_eddelbuettel_2.pdf"
 slug: 2016__dirk_eddelbuettel_2
 status: archived
 tags: [osqf, 2016, dirk_eddelbuettel, software_development]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
     checked: [links]
 ---
 
-# Rblapi RevisitedOne Year Later
+# Rblapi Revisited: One Year Later
 
 _2016 · Dirk Eddelbuettel (Ketchum Trading; Debian and R Projects)_
 
@@ -77,4 +77,6 @@ _2016 · Dirk Eddelbuettel (Ketchum Trading; Debian and R Projects)_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=75% (3/4)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202016__dirk_eddelbuettel_2&talk=2016__dirk_eddelbuettel_2).
 

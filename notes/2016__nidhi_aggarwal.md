@@ -2,7 +2,7 @@
 type: Talk
 title: The causal impact of algorithmic trading on market quality
 description: "Analysis of algorithmic trading's causal impact on liquidity, volatility, and market quality using exogenous co-location adoption as a natural experiment."
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2016
 date: ~
 speaker: Nidhi Aggarwal
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2016/2016__nidhi_aggarwal.pdf"
 slug: 2016__nidhi_aggarwal
 status: archived
 tags: [osqf, 2016, nidhi_aggarwal, algorithmic_trading]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -81,4 +81,6 @@ _2016 · Nidhi Aggarwal (Macro-Finance Group, NIPFP)_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202016__nidhi_aggarwal&talk=2016__nidhi_aggarwal).
 

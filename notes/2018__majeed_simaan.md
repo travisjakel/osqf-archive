@@ -2,7 +2,7 @@
 type: Talk
 title: Rational Explanation for Rule-of-Thumb Practices in Asset Allocation
 description: Explaining rule-of-thumb asset allocation practices through Modern Portfolio Theory (MPT) and empirical analysis of efficient frontiers.
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2018
 date: ~
 speaker: Majeed Simaan
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2018/2018__majeed_simaan.pdf"
 slug: 2018__majeed_simaan
 status: archived
 tags: [osqf, 2018, majeed_simaan, asset_allocation, mean_variance_optimization_mvo]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -72,4 +72,6 @@ _2018 · Majeed Simaan (Rensselaer Polytechnic Institute / Stevens Institute of 
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=50% (1/2)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202018__majeed_simaan&talk=2018__majeed_simaan).
 

@@ -2,7 +2,7 @@
 type: Talk
 title: Tactical Asset Allocation using Machine Learning
 description: Application of machine learning in tactical asset allocation to improve risk-adjusted returns
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2019
 date: ~
 speaker: Majeed Simaan
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2019/2019__majeed_simaan.pdf"
 slug: 2019__majeed_simaan
 status: archived
 tags: [osqf, 2019, majeed_simaan, tactical_asset_allocation]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -88,4 +88,6 @@ _2019 · Majeed Simaan (Stevens Institute of Technology)_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=33% (1/3)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202019__majeed_simaan&talk=2019__majeed_simaan).
 

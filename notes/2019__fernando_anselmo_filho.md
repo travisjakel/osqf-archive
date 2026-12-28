@@ -2,7 +2,7 @@
 type: Talk
 title: "Mergers and acquisitions: Influence of competition on the target company evaluation."
 description: "Analyzes how competition affects premium valuation in M&A deals using 2007-2015 data."
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2019
 date: ~
 speaker: Fernando Anselmo Filho
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2019/2019__fernando_anselmo_filho.pdf"
 slug: 2019__fernando_anselmo_filho
 status: archived
 tags: [osqf, 2019, fernando_anselmo_filho]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -72,10 +72,19 @@ _2019 · Fernando Anselmo Filho (Universidade de Brasília, Brazil)_
 - Dimopoulos e Sacchetto (2014)
 - Dai et al. (2013)
 
+## Papers the slides cite
+*Each reference on the slides was looked up in Crossref and arXiv and matched by a fixed rule. On a checked sample about 9 in 10 matches were the paper the slide names; the check was a language model's reading, not a person's.*
+
+- Similar bidders in takeover contests. Yun Dai, Sebastian Gryglewicz, Han T.J. Smit et al. (2013), *Games and Economic Behavior*. <https://doi.org/10.1016/j.geb.2013.08.010> (free copy: <https://doi.org/10.2139/ssrn.1803603>)
+- Preemptive bidding, target resistance, and takeover premiums. Theodosios Dimopoulos, Stefano Sacchetto (2014), *Journal of Financial Economics*. <https://doi.org/10.1016/j.jfineco.2014.07.013> (free copy: <https://doi.org/10.2139/ssrn.1945837>)
+- Can preemptive bidding in takeover auctions be socially optimal? Yes it can. Anna Dodonova, Yuri Khoroshilov (2014), *The North American Journal of Economics and Finance*. <https://doi.org/10.1016/j.najef.2013.11.001>
+
 ## See also
 - [`years/2019.md`](../years/2019.md)
 - [`speakers/fernando_anselmo_filho.md`](../speakers/fernando_anselmo_filho.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=33% (1/3), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202019__fernando_anselmo_filho&talk=2019__fernando_anselmo_filho).
 

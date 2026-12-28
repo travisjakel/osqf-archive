@@ -2,7 +2,7 @@
 type: Talk
 title: Calibration of the Heston Local Stochastic Volatility Model
 description: Combines Heston and Local Volatility models to improve option pricing calibration
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2016
 date: ~
 speaker: Klaus Spanderen
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2016/2016__klaus_spanderen.pdf"
 slug: 2016__klaus_spanderen
 status: archived
 tags: [osqf, 2016, klaus_spanderen, options_pricing]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -76,6 +76,13 @@ _2016 · Klaus Spanderen_
 - http://ssrn.com/abstract=2182411
 - http://papers.ssrn.com/abstract_id=2278122
 
+## Papers the slides cite
+*Each reference on the slides was looked up in Crossref and arXiv and matched by a fixed rule. On a checked sample about 9 in 10 matches were the paper the slide names; the check was a language model's reading, not a person's.*
+
+- The Heston Stochastic-Local Volatility Model: Efficient Monte Carlo Simulation. Anthonie van der Stoep, Lech Aleksander Grzelak, Cornelis W. Oosterlee (2013). <https://doi.org/10.2139/ssrn.2278122> (free copy: <https://ir.cwi.nl/pub/22747/22747D.pdf>)
+- Calibrating and Pricing with a Stochastic-Local Volatility Model. Yu Tian, Zili Zhu, Geoffrey Lee et al. (2012). <https://doi.org/10.2139/ssrn.2182411>
+- ADI Finite Difference Schemes for Option Pricing in the Heston Model with Correlation. K. J. In ’t Hout, S. Foulon (2010), *International Journal of Numerical Analysis and Modeling*. <https://doi.org/10.4208/ijnam.v7.n2.p303> (free copy: <https://repository.uantwerpen.be/docman/irua/54ec4b/4501.pdf>)
+
 ## See also
 - [`years/2016.md`](../years/2016.md)
 - [`speakers/klaus_spanderen.md`](../speakers/klaus_spanderen.md)
@@ -83,4 +90,6 @@ _2016 · Klaus Spanderen_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202016__klaus_spanderen&talk=2016__klaus_spanderen).
 

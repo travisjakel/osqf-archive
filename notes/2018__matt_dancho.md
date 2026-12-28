@@ -2,7 +2,7 @@
 type: Talk
 title: A Time Series Platform For The Tidyverse
 description: "Introduces tibbletime, a time series platform for the tidyverse, and demonstrates its use in algorithmic trading with Quantopian's Zipline via flyingfox and furrr."
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2018
 date: ~
 speaker: Matt Dancho
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2018/2018__matt_dancho.pptx"
 slug: 2018__matt_dancho
 status: archived
 tags: [osqf, 2018, matt_dancho, time_series_analysis]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -101,4 +101,6 @@ Parallel Iteration
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202018__matt_dancho&talk=2018__matt_dancho).
 

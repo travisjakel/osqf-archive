@@ -2,7 +2,7 @@
 type: Talk
 title: Latent Variable Approach to Validate Credit Rating
 description: The talk presents a latent variable approach using R to validate credit rating systems by modeling PD as a latent variable and analyzing rater effects.
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2009
 date: ~
 speaker: Christoph Leitner and Paul Hofmarcher
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2009/2009__christoph_leitner_and_paul_hofmarcher.pdf
 slug: 2009__christoph_leitner_and_paul_hofmarcher
 status: archived
 tags: [osqf, 2009, christoph_leitner_and_paul_hofmarcher]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -81,4 +81,6 @@ _2009 · Christoph Leitner and Paul Hofmarcher (WU Wien)_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=0% (0/3)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202009__christoph_leitner_and_paul_hofmarcher&talk=2009__christoph_leitner_and_paul_hofmarcher).
 

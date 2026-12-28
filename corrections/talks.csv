@@ -1,0 +1,80 @@
+talk,field,value,by,source,note
+2009__xts_and_quantmod,title,xts/quantmod,model,"",speaker and title swapped (source row reads 'Jeffrey Ryan: xts/quantmod')
+2009__xts_and_quantmod,speaker,Jeffrey Ryan,model,"",speaker and title swapped (source row reads 'Jeffrey Ryan: xts/quantmod')
+2010__cornelissen,title,RTAQ: Tools for Analysis of Trades and Quotes,model,"",the conference page runs title and subtitle together
+2010__eddelbuettel,title,Rcpp / Rinside: Extending and Embedding R with C,model,"",the conference page runs title and subtitle together
+2010__eddelbuettel_and_nguyen,title,RQuantLib: Interfacing QuantLib from R,model,"",the conference page runs title and subtitle together
+2010__grossman,title,Running R over Clouds: Why There are So Many Choices and Why They Matter,model,"",the conference page runs title and subtitle together
+2010__plate,title,Mean-variance Portfolio Optimization: Do Historical Correlations Help or Hinder Risk Control in a Crisis,model,"",the conference page runs title and subtitle together
+2010__ryan,title,Trading with R: Idea to Execution in 50 Minutes with IBrokers and R,model,"",the conference page runs title and subtitle together
+2010__ryan_2,title,Databasing without the Database: The indexing package,model,"",the conference page runs title and subtitle together
+2011__bollinger,title,"Yesterday, Today and Tomorrow: A Trip Through Computational Finance",model,"",the conference page runs title and subtitle together
+2011__haynold,title,RserveCLI: An Rserve Client Implementation for CLI/.NET,model,"",the conference page runs title and subtitle together
+2011__haynold,speaker,Haynold,model,"",stray colon after the name
+2011__horner,title,Rack: A Web Server Interface for R,model,"",the conference page runs title and subtitle together
+2011__nelson,title,Beyond Vignettes: Dexy for Documenting R and More,model,"",the conference page runs title and subtitle together
+2011__pfaff,title,Interfacing NEOS from R: The rneos Package,model,"",the conference page runs title and subtitle together
+2011__rowe,title,A Beautiful Paradigm: Functional Programming in Finance,model,"",the conference page runs title and subtitle together
+2012__armstrong,title,Deathstar: Seamless Distributed Computing for R,model,"",the conference page runs title and subtitle together
+2012__armstrong_2,title,CppBugs: Native MCMC for R,model,"",the conference page runs title and subtitle together
+2012__blair_hull,title,Examining the Revolution: How Technology is Changing the Trading Landscape,model,"",the conference page runs title and subtitle together
+2012__gesmann_2,title,An Interactive Overview of Lloyd's Using R and the googleVis Package,model,"",the page's own '(pdf )' link text was part of the title
+2012__king,title,"Liquid Gold, Illiquid Assets: Hedging Event Risk in Fixed Income Securities — British Petroleum Bonds in the Spring/Summer of 2010",model,"",the conference page runs title and subtitle together
+2012__pfaff,title,Diversification Reconsidered: Minimum Tail Dependence,model,"",the conference page runs title and subtitle together
+2012__ryan,title,"Market Scale Data: An Author-led Tour of xts, xtime, mmap, indexing, and More",model,"",the conference page runs title and subtitle together
+2012__theussl,title,ROI: The R Optimization Infrastructure Package,model,"",the conference page runs title and subtitle together
+2013__bernhard_pfaff,title,Portfolio Selection with Probabilistic Utility: Revisited,model,"",the conference page runs title and subtitle together
+2013__dirk_eddelbuettel_2,title,RcppArmadillo: Accelerating R with High-Performance C++ Linear Algebra,model,"",the conference page runs title and subtitle together
+2013__doug_martin,title,Robust Covariances And Distances: Common Risk Factor Versus Idiosyncratic Outliers,model,"",the conference page runs title and subtitle together
+2013__jeffrey_ryan,title,Options Trading with R: An Introduction to the greeks Package,model,"",the conference page runs title and subtitle together
+2013__maria_belianina,title,OneTick and R: Handling High and Low Frequency Data,model,"",the conference page runs title and subtitle together
+2013__mathieu_lestel,title,Ex post risk analysis: How the GSoC contributed to PerformanceAnalytics,model,"",the conference page runs title and subtitle together
+2013__sanjiv_das,title,R in Academic Finance: From Theory to Practice (with Applications),model,"",glued in the source page; closing parenthesis missing there
+2013__tammer_kamel,title,Quandl: A new source of financial data for R users,model,"",the conference page runs title and subtitle together
+2013__thomas_harte,title,Pricing FX Forwards: Tricks of the Trade,model,"",the conference page runs title and subtitle together
+2013__winston_chang,title,Shiny: Building interactive web applications with R,model,"",the conference page runs title and subtitle together
+2014__alexios_ghalanos,title,"Twinkle, twinkle little STAR: Smooth Transition AR Models in R",model,"",the conference page runs title and subtitle together
+2014__bernhard_pfaff,title,The R package cccp: Solving Cone Constrained Convex Programs,model,"",the conference page runs title and subtitle together
+2014__casey_king,title,Anti-Money Laundering and Suspicious Activity Reporting: A New Hope,model,"",the conference page runs title and subtitle together
+2014__chirag_anand,title,eventstudies: An R Package for Conducting Event Studies,model,"",the conference page runs title and subtitle together
+2014__gregor_kastner,title,stochvol: Dealing with Stochastic Volatility in Time Series,model,"",the conference page runs title and subtitle together
+2014__john_burkett,title,"Portfolio Optimization: Utility, Computaton, Equities Applications",model,"",the conference page runs title and subtitle together
+2014__matthew_barry,title,Package pbo: Probability of Backtest Overfitting,model,"",the conference page runs title and subtitle together
+2014__matthew_dixon,title,gpusvcalibration: Fast Stochastic Volatility Model Calibration using GPUs,model,"",the conference page runs title and subtitle together
+2014__tobias_setz,title,BCP Stability Analytics: New Directions in Tactical Asset Management,model,"",the conference page runs title and subtitle together
+2015__bernhard_pfaff,title,The sequel of cccp: Solving cone constrained convex programs,model,"",the conference page runs title and subtitle together
+2015__dirk_eddelbuettel_2,title,Rblpapi: Connecting R to the data service that shall not be named,model,"",the conference page runs title and subtitle together
+2015__doug_martin,title,Nonparametric vs Parametric Shortfall: What are the Differences?,model,"",the conference page runs title and subtitle together
+2015__john_burkett,title,"Portfolio Optimization: Price Predictability, Utility Functions, Computational Methods, and Applications",model,"",the conference page runs title and subtitle together
+2015__marius_hofert,title,Parallel and other simulations in R made easy: An end-to-end study,model,"",the conference page runs title and subtitle together
+2015__ross_bennett,title,PortfolioAnalytics: Advanced Moment Estimation & Optimization,model,"",the conference page runs title and subtitle together
+2015__sanjiv_das_2,title,Matrix Metrics: Network-Based Systemic Risk Scoring,model,"",the conference page runs title and subtitle together
+2016__dirk_eddelbuettel_2,title,Rblapi Revisited: One Year Later,model,"",the conference page runs title and subtitle together
+2016__ilya_kipnis,title,Hypothesis Driven Development: An Understandable Example,model,"",the conference page runs title and subtitle together
+2016__marjan_wauters,title,Smart beta and portfolio insurance: A happy marriage?,model,"",the conference page runs title and subtitle together
+2016__matt_dziubinski,title,Getting the most out of Rcpp: High-Performance C++ in Practice,model,"",the conference page runs title and subtitle together
+2016__michael_kane,title,glmnetlib: A Low-level Library for Regularized Regression,model,"",the conference page runs title and subtitle together
+2016__tarek_eldin,title,Random Pricing Errors and Systematic Returns: The Flaw in Fundamental Prices,model,"",the conference page runs title and subtitle together
+2017__bernhard_pfaff,title,R package mcrp: Multiple criteria risk contribution optimization,model,"",the conference page runs title and subtitle together
+2017__dirk_eddelbuettel,title,Rcpp: From Simple Examples to Machine learning,model,"",the conference page runs title and subtitle together
+2017__jonas_rende,title,partialCI: An R package for the analysis of partially cointegrated time series,model,"",the conference page runs title and subtitle together
+2017__keven_bluteau,title,Forecasting Performance of Markov-Switching GARCH Models: A Large-Scale Empirical Study,model,"",the conference page runs title and subtitle together
+2017__marcelo_perlin,title,GetHFData: An R package for downloading and aggregating high frequency trading data from Bovespa,model,"",the conference page runs title and subtitle together
+2017__matteo_crimella,title,Operational Risk Stress Testing: An Empirical Comparison of Machine Learning Algorithms and Time Series Forecasting Methods,model,"",the conference page runs title and subtitle together
+2017__robert_krzyzanowski,title,Syberia: A development framework for R,model,"",the conference page runs title and subtitle together
+2017__robert_mcdonald,title,Ratings and Asset Allocation: An Experimental Analysis,model,"",the conference page runs title and subtitle together
+2017__seoyoung_kim,title,Zero-Revelation RegTech: Detecting Risk through Linguistic Analysis of Corporate Emails and News,model,"",the conference page runs title and subtitle together
+2017__thomas_harte,title,The PE package: Modeling private equity in the 21st century,model,"",the conference page runs title and subtitle together
+2017__yuting_tan,title,"Return Volatility, Market Microstructure Noise, and Institutional Investors: Evidence from High Frequency Market",model,"",the conference page runs title and subtitle together
+2018__bernhard_pfaff,title,The R Package rbtc: Implementation of the Core Bitcoin's API,model,"",the conference page runs title and subtitle together
+2018__daniel_mckellar,title,Global Financial Communities: Geography and Industry Effects,model,"",the conference page runs title and subtitle together
+2018__david_ardia,title,Questioning the News about Economic Growth: Sparse Forecasting Using Thousands of News-based Sentiment Values,model,"",the conference page runs title and subtitle together
+2018__dirk_eddelbuettel,title,Rcpp: From Simple Examples to Machine Learning,model,"",the conference page runs title and subtitle together
+2018__glenn_schultz,title,Fixed Income Analytics at Scale: Using R and Bond Lab to Improve the UST Securities Market,model,"",the conference page runs title and subtitle together
+2018__justin_shea,title,Economic Time Series Filtering: An Alternative Approach,model,"",the conference page runs title and subtitle together
+2018__keven_bluteau,title,Abnormal Tone and Abnormal Returns: An Event Study Analysis,model,"",the conference page runs title and subtitle together
+2018__norm_matloff,title,Statistical Cinderella: Parallel Computation for the Rest of Us,model,"",the conference page runs title and subtitle together
+2018__pedro_albuquergue,title,Conditional Autoregressive Value-at-Risk: all flavors of CAViaR,model,"",the conference page runs title and subtitle together
+2018__petra_bakosova,title,"Seasonal Effect, Trends and Pre-Announcement Drifts: From Anomalies to Trades",model,"",the conference page runs title and subtitle together
+2018__thomas_harte,title,Trading the Untradable: Pricing Derivatives When Prices Are Not Observable,model,"",the conference page runs title and subtitle together
+2018__william_foote,title,Adventures in Extreme Finance: The Market Risk of Heavy Metal,model,"",the conference page runs title and subtitle together

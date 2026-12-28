@@ -1,13 +1,13 @@
 ---
 type: Topic
 title: "Topic: volatility modeling"
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 status: archived
 key: volatility modeling
 kind: topic
 n_talks: 8
 tags: [osqf, topic, volatility_modeling]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -20,7 +20,7 @@ verified:
 
 ## Talks
 - 2010 — Pfaff — [Risk Modeling with R](../notes/2010__pfaff.md)
-- 2011 — Bollinger — [Yesterday, Today and TomorrowA Trip Through Computational Finance](../notes/2011__bollinger.md)
+- 2011 — Bollinger — [Yesterday, Today and Tomorrow: A Trip Through Computational Finance](../notes/2011__bollinger.md)
 - 2013 — Ruey Tsay — [Multivariate Processes in R](../notes/2013__ruey_tsay.md)
 - 2014 — Eric Zivot — [Modeling Financial Time Series with R](../notes/2014__eric_zivot.md)
 - 2017 — Leopoldo Catania — [Generalized Autoregressive Score Models in RThe GAS Package](../notes/2017__leopoldo_catania.md)

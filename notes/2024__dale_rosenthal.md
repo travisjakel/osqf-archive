@@ -2,7 +2,7 @@
 type: Talk
 title: Liquid Foreign Exchange Factors
 description: Exploring common factors in liquid foreign exchange markets and their hedging implications
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2024
 date: ~
 speaker: Dale Rosenthal
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2024/2024__dale_rosenthal.pdf"
 slug: 2024__dale_rosenthal
 status: archived
 tags: [osqf, 2024, dale_rosenthal, principal_component_analysis_pca]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -74,6 +74,11 @@ _2024 · Dale Rosenthal (Parametric/Morgan Stanley)_
 ## References cited
 - BIS 2022 Triennial
 
+## Papers the slides cite
+*Each reference on the slides was looked up in Crossref and arXiv and matched by a fixed rule. On a checked sample about 9 in 10 matches were the paper the slide names; the check was a language model's reading, not a person's.*
+
+- Liquid Factor Models. Dale W. R. Rosenthal (2024). <https://doi.org/10.2139/ssrn.4825468>
+
 ## See also
 - [`years/2024.md`](../years/2024.md)
 - [`speakers/dale_rosenthal.md`](../speakers/dale_rosenthal.md)
@@ -81,4 +86,6 @@ _2024 · Dale Rosenthal (Parametric/Morgan Stanley)_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (4/4)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202024__dale_rosenthal&talk=2024__dale_rosenthal).
 

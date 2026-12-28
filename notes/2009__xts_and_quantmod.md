@@ -1,12 +1,12 @@
 ---
 type: Talk
-title: Jeffrey Ryan
+title: xts/quantmod
 description: Leveraging R with xts and quantmod for quantitative trading
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2009
 date: ~
-speaker: xts/quantmod
-speaker_slug: xts_and_quantmod
+speaker: Jeffrey Ryan
+speaker_slug: jeffrey_ryan
 talk_type: ~
 time_slot: ~
 file_format: pdf
@@ -14,17 +14,17 @@ file_url: "https://rinfinance.s3.amazonaws.com/past.rinfinance.com/agenda/2009/x
 file_local: "./_cache/files/2009/2009__xts_and_quantmod.pdf"
 slug: 2009__xts_and_quantmod
 status: archived
-tags: [osqf, 2009, xts_and_quantmod]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+tags: [osqf, 2009, jeffrey_ryan]
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
     checked: [links]
 ---
 
-# Jeffrey Ryan
+# xts/quantmod
 
-_2009 · xts/quantmod (Insight Algo)_
+_2009 · Jeffrey Ryan (Insight Algo)_
 
 **Headline:** Leveraging R with xts and quantmod for quantitative trading
 
@@ -73,8 +73,10 @@ user  system elapsed
 
 ## See also
 - [`years/2009.md`](../years/2009.md)
-- [`speakers/xts_and_quantmod.md`](../speakers/xts_and_quantmod.md)
+- [`speakers/jeffrey_ryan.md`](../speakers/jeffrey_ryan.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202009__xts_and_quantmod&talk=2009__xts_and_quantmod).
 

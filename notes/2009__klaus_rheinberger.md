@@ -2,7 +2,7 @@
 type: Talk
 title: VEC and GVAR Models using R
 description: "The talk critiques the Basel Committee's separate treatment of market and credit risk, demonstrating how integrated risk analysis using VEC/GVAR models reveals significant underestimation of risk in foreign currency loan portfolios."
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2009
 date: ~
 speaker: Klaus Rheinberger
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2009/2009__klaus_rheinberger.pdf"
 slug: 2009__klaus_rheinberger
 status: archived
 tags: [osqf, 2009, klaus_rheinberger]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -68,10 +68,17 @@ _2009 · Klaus Rheinberger (Oesterreichische Nationalbank, Austria / PPE Researc
 ## References cited
 - Breuer, Jandacka, Rheinberger, Summer: Does Adding Up of Economic Capital for Market- and Credit Risk amount to Conservative Risk Assessment?, Journal of Banking and Finance, in print, 2009
 
+## Papers the slides cite
+*Each reference on the slides was looked up in Crossref and arXiv and matched by a fixed rule. On a checked sample about 9 in 10 matches were the paper the slide names; the check was a language model's reading, not a person's.*
+
+- Does adding up of economic capital for market- and credit risk amount to conservative risk assessment? Thomas Breuer, Martin Jandačka, Klaus Rheinberger et al. (2010), *Journal of Banking & Finance*. <https://doi.org/10.1016/j.jbankfin.2009.03.013>
+
 ## See also
 - [`years/2009.md`](../years/2009.md)
 - [`speakers/klaus_rheinberger.md`](../speakers/klaus_rheinberger.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202009__klaus_rheinberger&talk=2009__klaus_rheinberger).
 

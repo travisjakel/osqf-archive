@@ -2,7 +2,7 @@
 type: Talk
 title: Correlated Idiosyncratic Volatility Shocks
 description: The paper documents correlated volatility shocks as a source of comovement in idiosyncratic volatility and introduces the Dynamic Factor Correlation (DFC) model.
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2018
 date: ~
 speaker: Xiao Qiao
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2018/2018__xiao_qiao.pdf"
 slug: 2018__xiao_qiao
 status: archived
 tags: [osqf, 2018, xiao_qiao, volatility_modeling]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -84,4 +84,6 @@ _2018 · Xiao Qiao (SummerHaven Investment Management, LLC)_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202018__xiao_qiao&talk=2018__xiao_qiao).
 

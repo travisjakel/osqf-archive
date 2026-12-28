@@ -2,7 +2,7 @@
 type: Talk
 title: Comparing Fitted Factor Models with the fit.models Package
 description: The talk presents the fit.models R package for comparing robust and maximum likelihood fitted factor models in financial time series analysis.
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2016
 date: ~
 speaker: Kjell Konis
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2016/2016__kjell_konis.pdf"
 slug: 2016__kjell_konis
 status: archived
 tags: [osqf, 2016, kjell_konis, factor_models, robust_regression]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -77,6 +77,11 @@ _2016 · Kjell Konis (University of Washington, Dept. Applied Mathematics)_
 ## References cited
 - Eric Zivot and Jiahui Wang (2006). Modeling Financial Time Series with S-PLUS. Chapter 15.
 
+## Papers the slides cite
+*Each reference on the slides was looked up in Crossref and arXiv and matched by a fixed rule. On a checked sample about 9 in 10 matches were the paper the slide names; the check was a language model's reading, not a person's.*
+
+- Modeling Financial Time Series with S-PLUS®. Eric Zivot, Jiahui Wang (2006). <https://doi.org/10.1007/978-0-387-32348-0>
+
 ## See also
 - [`years/2016.md`](../years/2016.md)
 - [`speakers/kjell_konis.md`](../speakers/kjell_konis.md)
@@ -85,4 +90,6 @@ _2016 · Kjell Konis (University of Washington, Dept. Applied Mathematics)_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=50% (2/4), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202016__kjell_konis&talk=2016__kjell_konis).
 

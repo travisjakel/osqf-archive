@@ -2,7 +2,7 @@
 type: Talk
 title: Inefficiency of Modified VaR and ES
 description: "Analysis of the inefficiency of modified VaR and ES compared to standard parametric models, highlighting higher variance due to non-MLE estimation"
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2015
 date: ~
 speaker: Rohit Arora
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2015/2015__rohit_arora.pdf"
 slug: 2015__rohit_arora
 status: archived
 tags: [osqf, 2015, rohit_arora, risk_management]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -69,6 +69,11 @@ _2015 · Rohit Arora_
 - Serfling (1980)
 - Zangari (1996)
 
+## Papers the slides cite
+*Each reference on the slides was looked up in Crossref and arXiv and matched by a fixed rule. On a checked sample about 9 in 10 matches were the paper the slide names; the check was a language model's reading, not a person's.*
+
+- Estimation and decomposition of downside risk for portfolios with non-normal returns. Kris Boudt, Brian Peterson, Christophe Croux (2008), *The Journal of Risk*. <https://doi.org/10.21314/jor.2008.188> (free copy: <https://lirias.kuleuven.be/retrieve/059ab980-ab17-449a-aaa0-5a4edfd6cb9a>)
+
 ## See also
 - [`years/2015.md`](../years/2015.md)
 - [`speakers/rohit_arora.md`](../speakers/rohit_arora.md)
@@ -76,4 +81,6 @@ _2015 · Rohit Arora_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=33% (1/3), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202015__rohit_arora&talk=2015__rohit_arora).
 

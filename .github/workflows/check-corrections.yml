@@ -1,0 +1,15 @@
+name: Check corrections
+on:
+  pull_request:
+    paths: ["corrections/**"]
+  push:
+    branches: [main]
+    paths: ["corrections/**"]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: python3 corrections/check.py

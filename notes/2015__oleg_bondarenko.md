@@ -2,7 +2,7 @@
 type: Talk
 title: High-Frequency Trading Invariants for Equity Index Futures
 description: "The study examines intraday trading invariants in the E-Mini S&P 500 futures market, analyzing patterns across different trading regimes and market conditions."
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2015
 date: ~
 speaker: Oleg Bondarenko
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2015/2015__oleg_bondarenko.pdf"
 slug: 2015__oleg_bondarenko
 status: archived
 tags: [osqf, 2015, oleg_bondarenko]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -83,4 +83,6 @@ _2015 · Oleg Bondarenko (University of Illinois at Chicago)_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=33% (1/3), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202015__oleg_bondarenko&talk=2015__oleg_bondarenko).
 

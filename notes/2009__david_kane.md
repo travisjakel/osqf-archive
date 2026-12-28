@@ -2,7 +2,7 @@
 type: Talk
 title: Matching Portfolios
 description: Using matching portfolios based on the Rubin Causal Model to measure investment performance and outperformance.
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2009
 date: ~
 speaker: David Kane
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2009/2009__david_kane.pdf"
 slug: 2009__david_kane
 status: archived
 tags: [osqf, 2009, david_kane, performance_measurement]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -73,4 +73,6 @@ _2009 · David Kane_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=33% (1/3), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202009__david_kane&talk=2009__david_kane).
 

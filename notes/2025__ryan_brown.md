@@ -2,7 +2,7 @@
 type: Talk
 title: "Supplementing Covariance Matrices: An Application to Thematic Investing"
 description: Using investment themes as missing risk factors to enhance thematic portfolio risk models
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2025
 date: ~
 speaker: Ryan Brown
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2025/2025__ryan_brown.pptx"
 slug: 2025__ryan_brown
 status: archived
 tags: [osqf, 2025, ryan_brown, thematic_investing, regression_analysis]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -81,4 +81,6 @@ _2025 · Ryan Brown (OSQF / R-in-Finance)_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202025__ryan_brown&talk=2025__ryan_brown).
 

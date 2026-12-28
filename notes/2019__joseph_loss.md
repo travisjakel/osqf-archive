@@ -2,7 +2,7 @@
 type: Talk
 title: Options Pricing in Levy Models
 description: Presentation on options pricing using discrete Levy models with focus on Normal Inverse Gaussian algorithms and inverse-transform methods
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2019
 date: ~
 speaker: Joseph Loss
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2019/2019__joseph_loss.pptx"
 slug: 2019__joseph_loss
 status: archived
 tags: [osqf, 2019, joseph_loss, options_pricing]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -65,6 +65,11 @@ _2019 · Joseph Loss (University of Illinois)_
 ## References cited
 - Liming Feng, et al. “Simulating Lévy Processes from Their Characteristic Functions and Financial Applications.”University of Illinois, 30 July 2011
 
+## Papers the slides cite
+*Each reference on the slides was looked up in Crossref and arXiv and matched by a fixed rule. On a checked sample about 9 in 10 matches were the paper the slide names; the check was a language model's reading, not a person's.*
+
+- Simulating Lévy Processes from Their Characteristic Functions and Financial Applications. Zisheng Chen, Liming Feng, Xiong Lin (2012), *ACM Transactions on Modeling and Computer Simulation*. <https://doi.org/10.1145/2331140.2331142> (free copy: <https://dl.acm.org/action/downloadSupplement?doi=10.1145%2F2331140.2331142&file=a14-chen_appendix.pdf>)
+
 ## See also
 - [`years/2019.md`](../years/2019.md)
 - [`speakers/joseph_loss.md`](../speakers/joseph_loss.md)
@@ -72,4 +77,6 @@ _2019 · Joseph Loss (University of Illinois)_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202019__joseph_loss&talk=2019__joseph_loss).
 

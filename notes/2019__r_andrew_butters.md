@@ -2,7 +2,7 @@
 type: Talk
 title: State Space Modeling for Mixed Frequency Time Series Applications
 description: Using state space models to handle mixed frequency time series data in econometric analysis
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2019
 date: ~
 speaker: R. Andrew Butters
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2019/2019__r_andrew_butters.pdf"
 slug: 2019__r_andrew_butters
 status: archived
 tags: [osqf, 2019, r_andrew_butters, state_space_models]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -85,4 +85,6 @@ _2019 · R. Andrew Butters (Indiana University)_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (4/4), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202019__r_andrew_butters&talk=2019__r_andrew_butters).
 

@@ -2,7 +2,7 @@
 type: Talk
 title: Assessing the impact of extreme specific news events on forward returns
 description: A framework for identifying and assessing the impact of extreme specific news events on forward returns
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2022
 date: ~
 speaker: Kyle Balkissoon
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2022/2022__kyle_balkissoon.pdf"
 slug: 2022__kyle_balkissoon
 status: archived
 tags: [osqf, 2022, kyle_balkissoon]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -86,4 +86,6 @@ _2022 · Kyle Balkissoon (Stance Capital)_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=50% (2/4), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202022__kyle_balkissoon&talk=2022__kyle_balkissoon).
 

@@ -2,7 +2,7 @@
 type: Talk
 title: Predicting Cryptocurrencies Time-Series
 description: "The talk presents a method for predicting cryptocurrency time series using the eDMA R package, comparing models like DMA and DMS to improve forecasting accuracy."
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2018
 date: ~
 speaker: Leopoldo Catania
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2018/2018__leopoldo_catania.pdf"
 slug: 2018__leopoldo_catania
 status: archived
 tags: [osqf, 2018, leopoldo_catania]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -91,10 +91,21 @@ _2018 · Leopoldo Catania (Aarhus BSS and CREATES)_
 - West and Harrison (1999)
 - Stock and Watson (1999)
 
+## Papers the slides cite
+*Each reference on the slides was looked up in Crossref and arXiv and matched by a fixed rule. On a checked sample about 9 in 10 matches were the paper the slide names; the check was a language model's reading, not a person's.*
+
+- RcppArmadillo: Accelerating R with high-performance C++ linear algebra. Dirk Eddelbuettel, Conrad Sanderson (2014), *Computational Statistics & Data Analysis*. <https://doi.org/10.1016/j.csda.2013.02.005> (free copy: <https://eprints.qut.edu.au/57210/1/eddelbuettel_rcpp_armadillo_csda_2013.pdf>)
+- Forecasting inflation. James H Stock, Mark W Watson (1999), *Journal of Monetary Economics*. <https://doi.org/10.1016/s0304-3932(99)00027-6>
+- Online Prediction Under Model Uncertainty via Dynamic Model Averaging: Application to a Cold Rolling Mill. Adrian E. Raftery, Miroslav Kárný, Pavel Ettler (2010), *Technometrics*. <https://doi.org/10.1198/tech.2009.08104> (free copy: <https://library.utia.cas.cz/separaty/2010/AS/karny-0342595.pdf>)
+- Rcpp: Seamless R and C++ Integration. Dirk Eddelbuettel, Romain François (2011), *Journal of Statistical Software*. <https://doi.org/10.18637/jss.v040.i08>
+- Dynamic Model Averaging for Practitioners in Economics and Finance: The eDMA Package. Leopoldo Catania, Nima Nonejad (2018), *Journal of Statistical Software*. <https://doi.org/10.18637/jss.v084.i11>
+
 ## See also
 - [`years/2018.md`](../years/2018.md)
 - [`speakers/leopoldo_catania.md`](../speakers/leopoldo_catania.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202018__leopoldo_catania&talk=2018__leopoldo_catania).
 

@@ -2,7 +2,7 @@
 type: Talk
 title: Price Discovery Share-An Order Invariant Measure of Price Discovery with Application to Exchange-Traded Funds
 description: "Introduces a new order-invariant price discovery measure (PDS) for ETFs, showing it outperforms Hasbrouck's IS in simulations and reveals SPY's dominant role in price discovery over IVV, especially during market stress."
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2015
 date: ~
 speaker: Eric Zivot
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2015/2015__eric_zivot.pptx"
 slug: 2015__eric_zivot
 status: archived
 tags: [osqf, 2015, eric_zivot]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -76,4 +76,6 @@ _2015 · Eric Zivot (University of Washington)_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202015__eric_zivot&talk=2015__eric_zivot).
 

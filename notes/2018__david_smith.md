@@ -2,7 +2,7 @@
 type: Talk
 title: Speeding up R with Parallel Programming in the Cloud
 description: This talk demonstrates how to accelerate R code using parallel programming frameworks and cloud computing resources like Azure Batch.
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2018
 date: ~
 speaker: David Smith
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2018/2018__david_smith.pptx"
 slug: 2018__david_smith
 status: archived
 tags: [osqf, 2018, david_smith]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -79,4 +79,6 @@ _2018 · David Smith_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202018__david_smith&talk=2018__david_smith).
 

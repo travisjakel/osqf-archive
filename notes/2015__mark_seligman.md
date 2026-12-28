@@ -2,7 +2,7 @@
 type: Talk
 title: The Arborist a High-Performance Random Forest Implementation
 description: The Arborist is a high-performance random forest implementation optimized for various hardware and data types.
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2015
 date: ~
 speaker: Mark Seligman
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2015/2015__mark_seligman.pdf"
 slug: 2015__mark_seligman
 status: archived
 tags: [osqf, 2015, mark_seligman]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -84,4 +84,6 @@ _2015 · Mark Seligman (Suiji)_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=75% (3/4), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202015__mark_seligman&talk=2015__mark_seligman).
 

@@ -1,13 +1,13 @@
 ---
 type: Topic
 title: "Topic: options pricing"
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 status: archived
 key: options pricing
 kind: topic
 n_talks: 7
 tags: [osqf, topic, options_pricing]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -19,7 +19,7 @@ verified:
 7 talk(s) discuss this topic.
 
 ## Talks
-- 2013 — Jeffrey Ryan — [Options Trading with RAn Introduction to the greeks Package](../notes/2013__jeffrey_ryan.md)
+- 2013 — Jeffrey Ryan — [Options Trading with R: An Introduction to the greeks Package](../notes/2013__jeffrey_ryan.md)
 - 2013 — Kam Hamidieh — [Recovering Risk Neutral Density from Traded Options Using R](../notes/2013__kam_hamidieh.md)
 - 2014 — Rohini Grover — [The Imprecision of Volatility Indexes](../notes/2014__rohini_grover.md)
 - 2016 — Klaus Spanderen — [Calibration of the Heston Local Stochastic Volatility Model](../notes/2016__klaus_spanderen.md)

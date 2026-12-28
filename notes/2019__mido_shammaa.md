@@ -2,7 +2,7 @@
 type: Talk
 title: Refactoring Factor Analytics
 description: The FactorAnalytics R package refactors fundamental factor models with improved standardization and scalability.
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2019
 date: ~
 speaker: Mido Shammaa
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2019/2019__mido_shammaa.pdf"
 slug: 2019__mido_shammaa
 status: archived
 tags: [osqf, 2019, mido_shammaa]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -73,10 +73,17 @@ _2019 · Mido Shammaa (Charles Schwab & Co.)_
 ## References cited
 - Ding, Zhuanxin & Martin, R. Douglas, 2017. "The fundamental law of active management: Redux," Journal of Empirical Finance
 
+## Papers the slides cite
+*Each reference on the slides was looked up in Crossref and arXiv and matched by a fixed rule. On a checked sample about 9 in 10 matches were the paper the slide names; the check was a language model's reading, not a person's.*
+
+- The fundamental law of active management: Redux. Zhuanxin Ding, R. Douglas Martin (2017), *Journal of Empirical Finance*. <https://doi.org/10.1016/j.jempfin.2017.05.005> (free copy: <https://www.sciencedirect.com/science/article/pii/S0927539817300543/pdf>)
+
 ## See also
 - [`years/2019.md`](../years/2019.md)
 - [`speakers/mido_shammaa.md`](../speakers/mido_shammaa.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=50% (2/4), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202019__mido_shammaa&talk=2019__mido_shammaa).
 

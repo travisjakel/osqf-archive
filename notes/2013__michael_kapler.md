@@ -2,7 +2,7 @@
 type: Talk
 title: Portfolio Allocation with Cluster Risk Parity
 description: Cluster Risk Parity (CRP) is a heuristic portfolio allocation method using dynamic clustering and risk parity to maximize diversification.
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2013
 date: ~
 speaker: Michael Kapler
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2013/2013__michael_kapler.pdf"
 slug: 2013__michael_kapler
 status: archived
 tags: [osqf, 2013, michael_kapler]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -76,4 +76,6 @@ _2013 · Michael Kapler_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202013__michael_kapler&talk=2013__michael_kapler).
 

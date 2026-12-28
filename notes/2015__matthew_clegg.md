@@ -2,7 +2,7 @@
 type: Talk
 title: The partialAR Package for Modeling Time Series with both Permanent and Transient Components
 description: "The partialAR package models time series with both permanent and transient components, enabling cointegration analysis in financial data."
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2015
 date: ~
 speaker: Matthew Clegg
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2015/2015__matthew_clegg.pdf"
 slug: 2015__matthew_clegg
 status: archived
 tags: [osqf, 2015, matthew_clegg, time_series_modeling]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -76,6 +76,13 @@ M[t] = 0.6396 M[t-1] + eps_M,t...
 - Poterba and Summers [1988]
 - Clegg (2015) SSRN:2556957
 
+## Papers the slides cite
+*Each reference on the slides was looked up in Crossref and arXiv and matched by a fixed rule. On a checked sample about 9 in 10 matches were the paper the slide names; the check was a language model's reading, not a person's.*
+
+- Modeling Time Series with Both Permanent and Transient Components Using the Partially Autoregressive Model. Matthew Clegg (2015). <https://doi.org/10.2139/ssrn.2556957>
+- Mean reversion in stock prices. James M. Poterba, Lawrence H. Summers (1988), *Journal of Financial Economics*. <https://doi.org/10.1016/0304-405x(88)90021-9>
+- Does the Stock Market Rationally Reflect Fundamental Values? Lawrence H. Summers (1986), *The Journal of Finance*. <https://doi.org/10.1111/j.1540-6261.1986.tb04519.x>
+
 ## See also
 - [`years/2015.md`](../years/2015.md)
 - [`speakers/matthew_clegg.md`](../speakers/matthew_clegg.md)
@@ -83,4 +90,6 @@ M[t] = 0.6396 M[t-1] + eps_M,t...
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202015__matthew_clegg&talk=2015__matthew_clegg).
 

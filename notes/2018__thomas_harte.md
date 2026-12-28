@@ -1,8 +1,8 @@
 ---
 type: Talk
-title: Trading the UntradablePricing Derivatives When Prices Are Not Observable
+title: "Trading the Untradable: Pricing Derivatives When Prices Are Not Observable"
 description: Pricing derivatives on untradable assets like private equity funds using extended Black-Scholes models and factor decomposition
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2018
 date: ~
 speaker: Thomas Harte
@@ -15,14 +15,14 @@ file_local: "./_cache/files/2018/2018__thomas_harte.pdf"
 slug: 2018__thomas_harte
 status: archived
 tags: [osqf, 2018, thomas_harte]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
     checked: [links]
 ---
 
-# Trading the UntradablePricing Derivatives When Prices Are Not Observable
+# Trading the Untradable: Pricing Derivatives When Prices Are Not Observable
 
 _2018 · Thomas Harte (University of Passau, Germany)_
 
@@ -71,10 +71,19 @@ _2018 · Thomas Harte (University of Passau, Germany)_
 ## References cited
 - see [1], [2], [3]
 
+## Papers the slides cite
+*Each reference on the slides was looked up in Crossref and arXiv and matched by a fixed rule. On a checked sample about 9 in 10 matches were the paper the slide names; the check was a language model's reading, not a person's.*
+
+- Estimating Private Equity Returns from Limited Partner Cash Flows. Andrew Ang, Bingxu Chen, William N. Goetzmann et al. (2013). <https://doi.org/10.2139/ssrn.2356553> (free copy: <https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/jofi.12688>)
+- The Alpha and Beta of Private Equity Investments. Axel Buchner (2015). <https://doi.org/10.2139/ssrn.2549705>
+- The Valuation of Uncertain Income Streams and the Pricing of Options. Mark Rubinstein (1976), *The Bell Journal of Economics*. <https://doi.org/10.2307/3003264>
+
 ## See also
 - [`years/2018.md`](../years/2018.md)
 - [`speakers/thomas_harte.md`](../speakers/thomas_harte.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202018__thomas_harte&talk=2018__thomas_harte).
 

@@ -1,13 +1,13 @@
 ---
 type: Method
 title: "Method: linear regression"
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 status: archived
 key: linear regression
 kind: method
 n_talks: 5
 tags: [osqf, method, linear_regression]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -19,7 +19,7 @@ verified:
 5 talk(s) discuss this method.
 
 ## Talks
-- 2011 — Haynold: — [RserveCLIAn Rserve Client Implementation for CLI/.NET](../notes/2011__haynold.md)
+- 2011 — Haynold — [RserveCLI: An Rserve Client Implementation for CLI/.NET](../notes/2011__haynold.md)
 - 2016 — Jason Foster — [Multi-Asset Principal Component Regression using RcppParallel](../notes/2016__jason_foster.md)
 - 2017 — Thomas Zakrzewski — [Using R for Regulatory Stress Testing Modeling](../notes/2017__thomas_zakrzewski.md)
 - 2022 — Chris Thomas — [Pricing Copper Better Than Bloomberg: Better than KOSPI Levels?](../notes/2022__chris_thomas.md)

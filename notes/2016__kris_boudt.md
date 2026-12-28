@@ -2,7 +2,7 @@
 type: Talk
 title: Block rearranging elements within matrix columns to minimize the variability of the row sums
 description: Solving the partitioning problem by rearranging matrix columns to minimize row sum variability
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2016
 date: ~
 speaker: Kris Boudt
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2016/2016__kris_boudt.pdf"
 slug: 2016__kris_boudt
 status: archived
 tags: [osqf, 2016, kris_boudt]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -68,10 +68,17 @@ _2016 · Kris Boudt (Vrije Universiteit Brussel, Amsterdam)_
 ## References cited
 - http://ssrn.com/abstract=2634669
 
+## Papers the slides cite
+*Each reference on the slides was looked up in Crossref and arXiv and matched by a fixed rule. On a checked sample about 9 in 10 matches were the paper the slide names; the check was a language model's reading, not a person's.*
+
+- Block Rearranging Elements within Matrix Columns to Minimize the Variability of the Row Sums. Kris Boudt, Steven Vanduffel, Kristof Verbeken (2015), *SSRN Electronic Journal*. <https://doi.org/10.2139/ssrn.2634669> (free copy: <https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=2634669>)
+
 ## See also
 - [`years/2016.md`](../years/2016.md)
 - [`speakers/kris_boudt.md`](../speakers/kris_boudt.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=33% (1/3), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202016__kris_boudt&talk=2016__kris_boudt).
 

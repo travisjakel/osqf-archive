@@ -2,7 +2,7 @@
 type: Talk
 title: Importance of Calendar Patterns
 description: "Discussion of calendar patterns (e.g., end-of-month, Halloween effect) and their impact on financial data, with introduction of the rtsviz.calpat R package for visualization."
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2019
 date: ~
 speaker: Michael Kapler
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2019/2019__michael_kapler.pdf"
 slug: 2019__michael_kapler
 status: archived
 tags: [osqf, 2019, michael_kapler]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -74,4 +74,6 @@ _2019 · Michael Kapler_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (4/4)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202019__michael_kapler&talk=2019__michael_kapler).
 

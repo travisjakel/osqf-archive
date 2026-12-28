@@ -2,7 +2,7 @@
 type: Talk
 title: Divide and Recombine for the Analysis of Large Complex Data with R
 description: "Divide & Recombine (D&R) framework for analyzing large complex data using R front-end with Hadoop back-end, enabling parallel computation and statistical analysis at data granularity level."
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2014
 date: ~
 speaker: Bill Cleveland
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2014/2014__bill_cleveland.pdf"
 slug: 2014__bill_cleveland
 status: archived
 tags: [osqf, 2014, bill_cleveland, big_data_analysis, logistic_regression]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -91,4 +91,6 @@ _2014 · Bill Cleveland (Purdue University, Pacific Northwest National Laborator
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (5/5), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202014__bill_cleveland&talk=2014__bill_cleveland).
 

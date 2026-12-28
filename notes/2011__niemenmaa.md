@@ -2,7 +2,7 @@
 type: Talk
 title: Benchmarking Parallel Loops Without Data Dependency in R
 description: Benchmarking parallel loops in R and predicting index returns using technical indicators
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2011
 date: ~
 speaker: Niemenmaa
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2011/2011__niemenmaa.ppt"
 slug: 2011__niemenmaa
 status: archived
 tags: [osqf, 2011, niemenmaa, parallel_computing_r]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -73,6 +73,12 @@ _2011 · Niemenmaa (Aalto University School of Economics (Formerly known as Hels
 - Creamer and Freund, 2010, 'Automated Trading With Boosting And Expert Weighting'
 - Rossi and Timmermann, 2010, 'What is the Shape of the Risk-Return Relation?'
 
+## Papers the slides cite
+*Each reference on the slides was looked up in Crossref and arXiv and matched by a fixed rule. On a checked sample about 9 in 10 matches were the paper the slide names; the check was a language model's reading, not a person's.*
+
+- Automated trading with boosting and expert weighting. Germán Creamer, Yoav Freund (2010), *Quantitative Finance*. <https://doi.org/10.1080/14697680903104113>
+- What is the Shape of the Risk-Return Relation? Alberto G. P. Rossi, Allan Timmermann (2009). <https://doi.org/10.2139/ssrn.1364750>
+
 ## See also
 - [`years/2011.md`](../years/2011.md)
 - [`speakers/niemenmaa.md`](../speakers/niemenmaa.md)
@@ -80,4 +86,6 @@ _2011 · Niemenmaa (Aalto University School of Economics (Formerly known as Hels
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=75% (3/4), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202011__niemenmaa&talk=2011__niemenmaa).
 

@@ -1,23 +1,23 @@
 ---
 type: Speaker
-title: "Speaker: Haynold:"
-timestamp: "2026-11-10T00:00:00Z"
+title: "Speaker: Haynold"
+timestamp: "2026-12-28T00:00:00Z"
 status: archived
-speaker: "Haynold:"
+speaker: Haynold
 speaker_slug: haynold
 n_talks: 1
 tags: [osqf, speaker, haynold]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
     checked: [links]
 ---
 
-# Speaker: Haynold:
+# Speaker: Haynold
 
 1 talk(s) at OSQF.
 
 ## Talks
-- 2011 — [RserveCLIAn Rserve Client Implementation for CLI/.NET](../notes/2011__haynold.md)
+- 2011 — [RserveCLI: An Rserve Client Implementation for CLI/.NET](../notes/2011__haynold.md)
 

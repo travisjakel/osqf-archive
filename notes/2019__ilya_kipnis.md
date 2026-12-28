@@ -2,7 +2,7 @@
 type: Talk
 title: "KDA Asset Allocation: An Ensemble Tactical Asset Allocation Strategy"
 description: "KDA Asset Allocation presents an ensemble tactical asset allocation strategy combining momentum filters, canary universe selection, and min-variance optimization across 10 global asset classes."
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2019
 date: ~
 speaker: Ilya Kipnis
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2019/2019__ilya_kipnis.pptx"
 slug: 2019__ilya_kipnis
 status: archived
 tags: [osqf, 2019, ilya_kipnis, tactical_asset_allocation]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -78,4 +78,6 @@ _2019 · Ilya Kipnis_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=33% (1/3), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202019__ilya_kipnis&talk=2019__ilya_kipnis).
 

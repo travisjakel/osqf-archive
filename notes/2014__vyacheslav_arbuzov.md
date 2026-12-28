@@ -2,7 +2,7 @@
 type: Talk
 title: "Microstructure of Fin. Markets. HFT, Regulation and Structural Changes"
 description: "Analysis of HFT regulation impacts, order book dynamics, and structural market changes using Russian and EU market data."
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2014
 date: ~
 speaker: Vyacheslav Arbuzov
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2014/2014__vyacheslav_arbuzov.pdf"
 slug: 2014__vyacheslav_arbuzov
 status: archived
 tags: [osqf, 2014, vyacheslav_arbuzov, high_frequency_trading_hft]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -74,6 +74,11 @@ _2014 · Vyacheslav Arbuzov (Perm State National Research University, Master in 
 - Mike S., Farmer J.D. (2008) An empirical behavioral model...
 - Kjell Jørgensen et al. (2014) Throttling hyperactive robots...
 
+## Papers the slides cite
+*Each reference on the slides was looked up in Crossref and arXiv and matched by a fixed rule. On a checked sample about 9 in 10 matches were the paper the slide names; the check was a language model's reading, not a person's.*
+
+- An empirical behavioral model of liquidity and volatility. Szabolcs Mike, J. Doyne Farmer (2008), *Journal of Economic Dynamics and Control*. <https://doi.org/10.1016/j.jedc.2007.01.025> (free copy: <https://arxiv.org/pdf/0709.0159>)
+
 ## See also
 - [`years/2014.md`](../years/2014.md)
 - [`speakers/vyacheslav_arbuzov.md`](../speakers/vyacheslav_arbuzov.md)
@@ -81,4 +86,6 @@ _2014 · Vyacheslav Arbuzov (Perm State National Research University, Master in 
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=0% (0/3), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202014__vyacheslav_arbuzov&talk=2014__vyacheslav_arbuzov).
 

@@ -2,7 +2,7 @@
 type: Talk
 title: Can you do better than cap-weighted equity benchmarks
 description: The talk explores alternative index constructions that outperform cap-weighted equity benchmarks using minimum variance and CVaR optimization techniques.
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2011
 date: ~
 speaker: Yollin
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2011/2011__yollin.pdf"
 slug: 2011__yollin
 status: archived
 tags: [osqf, 2011, yollin, mean_variance_portfolio_optimization]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -76,6 +76,12 @@ _2011 · Yollin (Principal Consultant, r-programming.org; Visiting Lecturer, Uni
 - Haugen and Baker, Journal of Portfolio Management, 'The efficient market inefficiency of capitalization-weighted stock portfolios', Spring 1991
 - Zivot, 'Modeling Financial Time Series with S-PLUS, 2nd Edition', 2005
 
+## Papers the slides cite
+*Each reference on the slides was looked up in Crossref and arXiv and matched by a fixed rule. On a checked sample about 9 in 10 matches were the paper the slide names; the check was a language model's reading, not a person's.*
+
+- The efficient market inefficiency of capitalization–weighted stock portfolios. Robert A. Haugen, Nardin L. Baker (1991), *The Journal of Portfolio Management*. <https://doi.org/10.3905/jpm.1991.409335>
+- Modeling Financial Time Series with S-PLUS®. Eric Zivot, Jiahui Wang (2006). <https://doi.org/10.1007/978-0-387-32348-0>
+
 ## See also
 - [`years/2011.md`](../years/2011.md)
 - [`speakers/yollin.md`](../speakers/yollin.md)
@@ -83,4 +89,6 @@ _2011 · Yollin (Principal Consultant, r-programming.org; Visiting Lecturer, Uni
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=33% (1/3), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202011__yollin&talk=2011__yollin).
 

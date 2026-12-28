@@ -1,8 +1,8 @@
 ---
 type: Talk
-title: Zero-Revelation RegTechDetecting Risk through Linguistic Analysis of Corporate Emails and News
+title: "Zero-Revelation RegTech: Detecting Risk through Linguistic Analysis of Corporate Emails and News"
 description: Analyzing corporate email sentiment and length to predict stock returns and detect financial risks.
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2017
 date: ~
 speaker: Seoyoung Kim
@@ -15,14 +15,14 @@ file_local: "./_cache/files/2017/2017__seoyoung_kim.pdf"
 slug: 2017__seoyoung_kim
 status: archived
 tags: [osqf, 2017, seoyoung_kim]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
     checked: [links]
 ---
 
-# Zero-Revelation RegTechDetecting Risk through Linguistic Analysis of Corporate Emails and News
+# Zero-Revelation RegTech: Detecting Risk through Linguistic Analysis of Corporate Emails and News
 
 _2017 · Seoyoung Kim (Santa Clara University (SCU))_
 
@@ -76,4 +76,6 @@ _2017 · Seoyoung Kim (Santa Clara University (SCU))_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=0% (0/4), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202017__seoyoung_kim&talk=2017__seoyoung_kim).
 

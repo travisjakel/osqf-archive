@@ -2,7 +2,7 @@
 type: Talk
 title: Implementation of Value Strategies using R
 description: "Implementation of value investment strategies using R and PostgreSQL, including Greenblatt's and O'Schaughnessy's approaches."
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2016
 date: ~
 speaker: Mark Bennett
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2016/2016__mark_bennett_2.pdf"
 slug: 2016__mark_bennett_2
 status: archived
 tags: [osqf, 2016, mark_bennett]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -76,10 +76,17 @@ _2016 · Mark Bennett (University of Iowa, Department of Statistics and Actuaria
 - Conway (PL/R website)
 - Eddelbuettel et al. (RPostgreSQL)
 
+## Papers the slides cite
+*Each reference on the slides was looked up in Crossref and arXiv and matched by a fixed rule. On a checked sample about 9 in 10 matches were the paper the slide names; the check was a language model's reading, not a person's.*
+
+- Financial Analytics with R. Mark J. Bennett, Dirk L. Hugen (2016). <https://doi.org/10.1017/cbo9781316584460>
+
 ## See also
 - [`years/2016.md`](../years/2016.md)
 - [`speakers/mark_bennett.md`](../speakers/mark_bennett.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=0% (0/3), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202016__mark_bennett_2&talk=2016__mark_bennett_2).
 

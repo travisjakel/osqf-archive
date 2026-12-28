@@ -2,7 +2,7 @@
 type: Talk
 title: "Bankruptcy court competition: Pro-debtor bias and Forum Shopping"
 description: Analysis of pro-debtor bias in bankruptcy courts and firm strategies of forum shopping
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2022
 date: ~
 speaker: Shilin Zhang
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2022/2022__shilin_zhang.pptx"
 slug: 2022__shilin_zhang
 status: archived
 tags: [osqf, 2022, shilin_zhang]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -79,4 +79,6 @@ _2022 · Shilin Zhang (Ghent University)_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (4/4), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202022__shilin_zhang&talk=2022__shilin_zhang).
 

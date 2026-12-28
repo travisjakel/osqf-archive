@@ -29,8 +29,9 @@ describe the talks the archive indexes.
 - **Code** (R pipeline, Python services, MCP server): Apache License 2.0, see
   `LICENSE`. Releases up to and including v0.1 were published under the MIT
   License, and copies obtained under it stay under it.
-- **Derived notes, rollup pages and indexes** (`notes/`, `wiki/`, and the
-  `notes.duckdb` release asset): CC BY 4.0, see `LICENSE-DATA`. The licence
+- **Derived notes, rollup pages and indexes** (`notes/`, `wiki/`,
+  `corrections/`, and the `notes.duckdb` release asset): CC BY 4.0, see
+  `LICENSE-DATA`. The licence
   covers the maintainer's own contribution, to the extent the maintainer holds
   rights in it: the selection and arrangement of talks, the note structure and schema,
   tags, rollups and summaries. It does **not** cover:

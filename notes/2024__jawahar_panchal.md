@@ -2,7 +2,7 @@
 type: Talk
 title: "Placeholder: Quantum Computing + R"
 description: "qicR: Integrating Quantum Computing with R for Quantum Information, Machine Learning, and AI Applications"
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2024
 date: ~
 speaker: Jawahar Panchal
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2024/2024__jawahar_panchal.pdf"
 slug: 2024__jawahar_panchal
 status: archived
 tags: [osqf, 2024, jawahar_panchal]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -116,10 +116,18 @@ _2024 · Jawahar Panchal_
 - Wong, Thomas G. (2022)
 - Krantz, Philip et al. (2019)
 
+## Papers the slides cite
+*Each reference on the slides was looked up in Crossref and arXiv and matched by a fixed rule. On a checked sample about 9 in 10 matches were the paper the slide names; the check was a language model's reading, not a person's.*
+
+- Quantum Algorithms for Nearest-Neighbor Methods for Supervised and Unsupervised Learning. Nathan Wiebe, Ashish Kapoor, Krysta Svore (2014), *arXiv; Quantum Information & Computation 15(3 & 4): 0318-0358 (2015)*. <https://arxiv.org/abs/1401.2142> (free copy: <https://arxiv.org/abs/1401.2142>)
+- Prospects and challenges of quantum finance. Adam Bouland, Wim van Dam, Hamed Joorati et al. (2020), *arXiv*. <https://arxiv.org/abs/2011.06492> (free copy: <https://arxiv.org/abs/2011.06492>)
+
 ## See also
 - [`years/2024.md`](../years/2024.md)
 - [`speakers/jawahar_panchal.md`](../speakers/jawahar_panchal.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202024__jawahar_panchal&talk=2024__jawahar_panchal).
 

@@ -2,7 +2,7 @@
 type: Talk
 title: Portfolio Selection with Support Vector Regression
 description: Using Support Vector Regression (SVR) with kernel selection to optimize stock portfolio returns while managing risk.
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2016
 date: ~
 speaker: Pedro Alexander
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2016/2016__pedro_alexander.ppt"
 slug: 2016__pedro_alexander
 status: archived
 tags: [osqf, 2016, pedro_alexander, portfolio_optimization]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -93,4 +93,6 @@ _2016 · Pedro Alexander (University of Brasília, Brazil)_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=50% (2/4), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202016__pedro_alexander&talk=2016__pedro_alexander).
 

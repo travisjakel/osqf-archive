@@ -2,7 +2,7 @@
 type: Talk
 title: The derivmkts package
 description: "The derivmkts R package provides functions for option pricing, binomial models, and financial simulations."
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2016
 date: ~
 speaker: Robert McDonald
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2016/2016__robert_mcdonald.pdf"
 slug: 2016__robert_mcdonald
 status: archived
 tags: [osqf, 2016, robert_mcdonald, option_pricing]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -82,4 +82,6 @@ _2016 · Robert McDonald (Kellogg School of Management, Northwestern University)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=75% (3/4)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202016__robert_mcdonald&talk=2016__robert_mcdonald).
 

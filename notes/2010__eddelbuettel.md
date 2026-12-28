@@ -1,8 +1,8 @@
 ---
 type: Talk
-title: Rcpp / RinsideExtending and Embedding R with C
+title: "Rcpp / Rinside: Extending and Embedding R with C"
 description: Tutorial on extending and embedding R with C++ using Rcpp and RInside for high-performance computing
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2010
 date: ~
 speaker: Eddelbuettel
@@ -15,14 +15,14 @@ file_local: "./_cache/files/2010/2010__eddelbuettel.pdf"
 slug: 2010__eddelbuettel
 status: archived
 tags: [osqf, 2010, eddelbuettel]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
     checked: [links]
 ---
 
-# Rcpp / RinsideExtending and Embedding R with C
+# Rcpp / Rinside: Extending and Embedding R with C
 
 _2010 · Eddelbuettel (Debian & R)_
 
@@ -76,10 +76,17 @@ _2010 · Eddelbuettel (Debian & R)_
 ## References cited
 - Chambers (2008) Software for Data Analysis: Programming with R
 
+## Papers the slides cite
+*Each reference on the slides was looked up in Crossref and arXiv and matched by a fixed rule. On a checked sample about 9 in 10 matches were the paper the slide names; the check was a language model's reading, not a person's.*
+
+- Software for Data Analysis. John Chambers (2008), *Statistics and Computing*. <https://doi.org/10.1007/978-0-387-75936-4>
+
 ## See also
 - [`years/2010.md`](../years/2010.md)
 - [`speakers/eddelbuettel.md`](../speakers/eddelbuettel.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=33% (1/3), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202010__eddelbuettel&talk=2010__eddelbuettel).
 

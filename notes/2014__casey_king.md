@@ -1,8 +1,8 @@
 ---
 type: Talk
-title: Anti-Money Laundering and Suspicious Activity ReportingA New Hope
+title: "Anti-Money Laundering and Suspicious Activity Reporting: A New Hope"
 description: Using crowd-sourced message board analysis to detect suspicious activity in penny stocks and securities markets for AML purposes
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2014
 date: ~
 speaker: Casey King
@@ -15,14 +15,14 @@ file_local: "./_cache/files/2014/2014__casey_king.pptx"
 slug: 2014__casey_king
 status: archived
 tags: [osqf, 2014, casey_king]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
     checked: [links]
 ---
 
-# Anti-Money Laundering and Suspicious Activity ReportingA New Hope
+# Anti-Money Laundering and Suspicious Activity Reporting: A New Hope
 
 _2014 · Casey King (Phronesis, LLC / Yale University)_
 
@@ -85,4 +85,6 @@ _2014 · Casey King (Phronesis, LLC / Yale University)_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202014__casey_king&talk=2014__casey_king).
 

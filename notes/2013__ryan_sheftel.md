@@ -2,7 +2,7 @@
 type: Talk
 title: R on the Trading Desk
 description: The talk discusses the adoption of R in trading desks for handling big data and improving collaboration between quants and traders.
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2013
 date: ~
 speaker: Ryan Sheftel
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2013/2013__ryan_sheftel.pdf"
 slug: 2013__ryan_sheftel
 status: archived
 tags: [osqf, 2013, ryan_sheftel]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -85,4 +85,6 @@ _2013 · Ryan Sheftel_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=33% (1/3), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202013__ryan_sheftel&talk=2013__ryan_sheftel).
 

@@ -2,7 +2,7 @@
 type: Talk
 title: Factor Drivers of the UK Residential Property Cycle
 description: "The talk explores systematic factors driving UK residential property price cycles, focusing on a propagating wave of unrewarded risk."
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2024
 date: ~
 speaker: Giles Heywood
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2024/2024__giles_heywood.pptx"
 slug: 2024__giles_heywood
 status: archived
 tags: [osqf, 2024, giles_heywood]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -91,10 +91,22 @@ _2024 · Giles Heywood_
 - OECD et al. (2013)
 - Chi, B., Dennett, A., Oléron-Evans, T., & Morphet, R. (2021)
 
+## Papers the slides cite
+*Each reference on the slides was looked up in Crossref and arXiv and matched by a fixed rule. On a checked sample about 9 in 10 matches were the paper the slide names; the check was a language model's reading, not a person's.*
+
+- A Regression Method for Real Estate Price Index Construction. Martin J. Bailey, Richard F. Muth, Hugh O. Nourse (1963), *Journal of the American Statistical Association*. <https://doi.org/10.1080/01621459.1963.10480679>
+- A new attribute-linked residential property price dataset for England and Wales, 2011–2019. Bin Chi, Adam Dennett, Thomas Oléron-Evans et al. (2021), *UCL Open Environment*. <https://doi.org/10.14324/111.444/ucloe.000019> (free copy: <https://ucl.scienceopen.com/document_file/cd1d29cd-2201-48c1-a5ec-26f35d24f158/ScienceOpen/ucloe-02-019-correct.pdf>)
+- Regional House Prices and the Ripple Effect: A New Interpretation. Geoffrey Meen (1999), *Housing Studies*. <https://doi.org/10.1080/02673039982524>
+- Repeat Sales House Price Index Methodology. Chaitra Nagaraja, Lawrence Brown, Susan Wachter (2014), *Journal of Real Estate Literature*. <https://doi.org/10.1080/10835547.2014.12090375> (free copy: <https://doi.org/10.2139/ssrn.2458491>)
+- Handbook on Residential Property Price Indices. Oecd, Eurostat, International Labour Organization et al. (2013). <https://doi.org/10.1787/9789264197183-en>
+- Long Swings in Urban Development. Manuel Gottlieb (1976). <https://www.nber.org/books-and-chapters/long-swings-urban-development>
+
 ## See also
 - [`years/2024.md`](../years/2024.md)
 - [`speakers/giles_heywood.md`](../speakers/giles_heywood.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (5/5), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202024__giles_heywood&talk=2024__giles_heywood).
 

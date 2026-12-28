@@ -2,7 +2,7 @@
 type: Talk
 title: Asset Allocation with Higher Order Moments and Factor Models
 description: Asset allocation using higher-order moments and factor models to address non-normal returns and the curse of dimensionality in portfolio optimization.
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2014
 date: ~
 speaker: Kris Boudt
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2014/2014__kris_boudt.pdf"
 slug: 2014__kris_boudt
 status: archived
 tags: [osqf, 2014, kris_boudt, asset_allocation]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -77,6 +77,15 @@ _2014 · Kris Boudt (VU Brussel, Amsterdam)_
 - Boudt, Peterson, and Croux (2008)
 - Zivot (2011)
 
+## Papers the slides cite
+*Each reference on the slides was looked up in Crossref and arXiv and matched by a fixed rule. On a checked sample about 9 in 10 matches were the paper the slide names; the check was a language model's reading, not a person's.*
+
+- Estimation and decomposition of downside risk for portfolios with non-normal returns. Kris Boudt, Brian Peterson, Christophe Croux (2008), *The Journal of Risk*. <https://doi.org/10.21314/jor.2008.188> (free copy: <https://lirias.kuleuven.be/retrieve/059ab980-ab17-449a-aaa0-5a4edfd6cb9a>)
+- Improved Estimates of Higher-Order Comoments and Implications for Portfolio Selection. Lionel Martellini, Volker Ziemann (2009), *Review of Financial Studies*. <https://doi.org/10.1093/rfs/hhp099>
+- Asset allocation with conditional value-at-risk budgets. Kris Boudt, Peter Carl, Brian Peterson (2013), *The Journal of Risk*. <https://doi.org/10.21314/jor.2013.258> (free copy: <https://lirias.kuleuven.be/retrieve/e1974a30-e0cf-459e-bdfd-4d8df7c4f53d>)
+- Asset allocation with risk factors. Kris Boudt, Benedict Peeters (2013), *Quantitative Finance Letters*. <https://doi.org/10.1080/21649502.2013.865067> (free copy: <https://www.tandfonline.com/doi/pdf/10.1080/21649502.2013.865067?needAccess=true>)
+- Asset Allocation with Higher Order Moments and Factor Models. Kris Boudt, Wanbo Lu, Benedict Peeters (2014), *SSRN Electronic Journal*. <https://doi.org/10.2139/ssrn.2409603>
+
 ## See also
 - [`years/2014.md`](../years/2014.md)
 - [`speakers/kris_boudt.md`](../speakers/kris_boudt.md)
@@ -84,4 +93,6 @@ _2014 · Kris Boudt (VU Brussel, Amsterdam)_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202014__kris_boudt&talk=2014__kris_boudt).
 

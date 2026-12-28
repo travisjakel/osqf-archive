@@ -2,7 +2,7 @@
 type: Talk
 title: Regime Switches in Volatility and Correlation of Financial Institutions
 description: The talk presents regime-switching models for volatility and correlation in financial institutions using score-based dynamics and macro-financial variables.
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2013
 date: ~
 speaker: Kris Boudt
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2013/2013__kris_boudt.pdf"
 slug: 2013__kris_boudt
 status: archived
 tags: [osqf, 2013, kris_boudt, regime_switching_models]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -78,6 +78,15 @@ _2013 · Kris Boudt_
 - Harvey and Chakravarty (2008)
 - Danielsson and Shin (2003)
 
+## Papers the slides cite
+*Each reference on the slides was looked up in Crossref and arXiv and matched by a fixed rule. On a checked sample about 9 in 10 matches were the paper the slide names; the check was a language model's reading, not a person's.*
+
+- Liquidity and leverage. Tobias Adrian, Hyun Song Shin (2010), *Journal of Financial Intermediation*. <https://doi.org/10.1016/j.jfi.2008.12.002> (free copy: <https://doi.org/10.2139/ssrn.1139857>)
+- GENERALIZED AUTOREGRESSIVE SCORE MODELS WITH APPLICATIONS. Drew Creal, Siem Jan Koopman, André Lucas (2012), *Journal of Applied Econometrics*. <https://doi.org/10.1002/jae.1279> (free copy: <https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/jae.1279>)
+- Dynamic Equicorrelation. Robert Engle, Bryan Kelly (2012), *Journal of Business & Economic Statistics*. <https://doi.org/10.1080/07350015.2011.652048> (free copy: <https://archive.nyu.edu/bitstream/2451/27884/2/wpa08038.pdf>)
+- A New Approach to Markov-Switching GARCH Models. M. Haas (2004), *Journal of Financial Econometrics*. <https://doi.org/10.1093/jjfinec/nbh020>
+- Regime switching for dynamic correlations. Denis Pelletier (2006), *Journal of Econometrics*. <https://doi.org/10.1016/j.jeconom.2005.01.013>
+
 ## See also
 - [`years/2013.md`](../years/2013.md)
 - [`speakers/kris_boudt.md`](../speakers/kris_boudt.md)
@@ -85,4 +94,6 @@ _2013 · Kris Boudt_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=33% (1/3), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202013__kris_boudt&talk=2013__kris_boudt).
 

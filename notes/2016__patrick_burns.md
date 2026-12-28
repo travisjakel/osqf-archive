@@ -2,7 +2,7 @@
 type: Talk
 title: Some Linguistics of Quantitative Finance
 description: "Patrick Burns explores linguistic concepts in quantitative finance, focusing on the Sapir-Whorf hypothesis, risk parity, and agent-based modeling in R."
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2016
 date: ~
 speaker: Patrick Burns
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2016/2016__patrick_burns.pdf"
 slug: 2016__patrick_burns
 status: archived
 tags: [osqf, 2016, patrick_burns, agent_based_modeling]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -83,4 +83,6 @@ _2016 · Patrick Burns_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=75% (3/4)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202016__patrick_burns&talk=2016__patrick_burns).
 

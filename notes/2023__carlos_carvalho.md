@@ -2,7 +2,7 @@
 type: Talk
 title: Bayesian Time Series
 description: "Predicting the cross section of firm returns using characteristics and Bayesian machine learning methods like BART, with a focus on variable selection and interpreting nonlinearities."
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2023
 date: ~
 speaker: Carlos Carvalho
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2023/2023__carlos_carvalho.pdf"
 slug: 2023__carlos_carvalho
 status: archived
 tags: [osqf, 2023, carlos_carvalho, predictive_modeling, bayesian_additive_regression_trees_bart]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -86,4 +86,6 @@ _2023 · Carlos Carvalho (Texas, ASU, Dartmouth, Stanford)_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (4/4), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202023__carlos_carvalho&talk=2023__carlos_carvalho).
 

@@ -2,7 +2,7 @@
 type: Talk
 title: Data Management Challenges for Quantitative Research
 description: Data management challenges in quantitative research and solutions using OneTick and R for market data processing.
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2010
 date: ~
 speaker: Belianina
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2010/2010__belianina.pdf"
 slug: 2010__belianina
 status: archived
 tags: [osqf, 2010, belianina]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -85,4 +85,6 @@ Integration Method 2: ONETICK QUERY R FUNCTIONS
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=75% (3/4), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202010__belianina&talk=2010__belianina).
 

@@ -2,7 +2,7 @@
 type: Talk
 title: Q-Gaussian Probability of Defaults Model
 description: "Application of Q-Gaussian distributions to model corporate default probabilities, improving upon traditional Merton models"
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2018
 date: ~
 speaker: Thomas Zakrzewski
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2018/2018__thomas_zakrzewski.pdf"
 slug: 2018__thomas_zakrzewski
 status: archived
 tags: [osqf, 2018, thomas_zakrzewski, credit_risk_modeling]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -82,4 +82,6 @@ _2018 · Thomas Zakrzewski (S&P Global Market Intelligence)_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=50% (2/4)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202018__thomas_zakrzewski&talk=2018__thomas_zakrzewski).
 

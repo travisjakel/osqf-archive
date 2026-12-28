@@ -2,7 +2,7 @@
 type: Talk
 title: Understanding moving averages strategies with the help of toy models using R
 description: Mathematical analysis of moving average strategies using toy models in R to evaluate performance in stationary vs non-stationary markets
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2013
 date: ~
 speaker: Christian Silva
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2013/2013__christian_silva.pdf"
 slug: 2013__christian_silva
 status: archived
 tags: [osqf, 2013, christian_silva]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -74,4 +74,6 @@ _2013 · Christian Silva (Ivory Capital Mgmt.)_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202013__christian_silva&talk=2013__christian_silva).
 

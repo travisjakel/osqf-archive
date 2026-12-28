@@ -2,7 +2,7 @@
 type: Talk
 title: 7 Steps to Systematic Investing
 description: "A tutorial on systematic investing covering data collection, model development, backtesting, risk management, deployment, and ongoing maintenance"
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2025
 date: ~
 speaker: Jeff Ryan and Justin Shea
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2025/2025__jeff_ryan_and_justin_shea.pdf"
 slug: 2025__jeff_ryan_and_justin_shea
 status: archived
 tags: [osqf, 2025, jeff_ryan_and_justin_shea]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -98,4 +98,6 @@ _2025 · Jeff Ryan and Justin Shea_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=0% (0/7), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202025__jeff_ryan_and_justin_shea&talk=2025__jeff_ryan_and_justin_shea).
 

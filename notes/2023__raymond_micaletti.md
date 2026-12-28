@@ -2,7 +2,7 @@
 type: Talk
 title: The Complementarity of Trend Following and Relative Sentiment
 description: "The talk investigates how trend following and relative sentiment strategies complement each other, showing that their combination improves performance during market drawdowns and uptrends."
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2023
 date: ~
 speaker: Raymond Micaletti
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2023/2023__raymond_micaletti.pdf"
 slug: 2023__raymond_micaletti
 status: archived
 tags: [osqf, 2023, raymond_micaletti, trend_following]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -79,6 +79,13 @@ _2023 · Raymond Micaletti (Relative Sentiment Technologies, LLC)_
 - Micaletti (2022) SSRN: https://ssrn.com/abstract=4235609
 - Hsu and Kalesnik (2014) 'Finding Smart Beta in the Factor Zoo'
 
+## Papers the slides cite
+*Each reference on the slides was looked up in Crossref and arXiv and matched by a fixed rule. On a checked sample about 9 in 10 matches were the paper the slide names; the check was a language model's reading, not a person's.*
+
+- The Complementarity of Trend Following and Relative Sentiment. Raymond Micaletti (2022), *SSRN Electronic Journal*. <https://doi.org/10.2139/ssrn.4235609>
+- Relative Sentiment and Machine Learning for Tactical Asset Allocation. Raymond Micaletti (2019). <https://doi.org/10.2139/ssrn.3475258>
+- Want Smart Beta? Follow the Smart Money: Market and Factor Timing Using Relative Sentiment. Raymond Micaletti (2018). <https://doi.org/10.2139/ssrn.3164081>
+
 ## See also
 - [`years/2023.md`](../years/2023.md)
 - [`speakers/raymond_micaletti.md`](../speakers/raymond_micaletti.md)
@@ -86,4 +93,6 @@ _2023 · Raymond Micaletti (Relative Sentiment Technologies, LLC)_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202023__raymond_micaletti&talk=2023__raymond_micaletti).
 

@@ -176,6 +176,23 @@ tag_rows <- list()
 # when a re-extraction (e.g. the OCR pass) changes a note's section set.
 valid_ids <- character()
 
+# "Papers the slides cite" and "Published from this talk" (papers_cited_lib.R) are indexed one
+# paper to a chunk: the heading and that paper's line, sections "...", "... (2)", ... The method
+# note above the list stays out, being the same sentence on every page that has one.
+# Measured 2026-12-28 (_cache/db_r9/eval_papers_index.R, crowding.R): for 40 cited titles the
+# citing talk is in the top 10 for 40 and first for 35, against 35 and 23 with about three
+# papers to a chunk; the 25 known-item queries keep every rank, and the top 8 for 70 broad
+# queries still name 5.9 different talks (6.0). A chunk of its own also means that a correction
+# to one paper leaves the others' vectors alone.
+split_papers_chunk <- function(ch) {
+  if (!ch$section %in% c("Papers the slides cite", "Published from this talk")) return(list(ch))
+  ln <- strsplit(ch$text, "\n", fixed = TRUE)[[1]]
+  items <- ln[startsWith(ln, "- ")]
+  lapply(seq_along(items), function(i) list(
+    section = if (i == 1L) ch$section else sprintf("%s (%d)", ch$section, i),
+    text = paste(ln[1], items[i], sep = "\n")))
+}
+
 for (f in md_files) {
   lines <- readLines(f, warn = FALSE, encoding = "UTF-8")
   fm <- parse_frontmatter(lines)
@@ -203,6 +220,7 @@ for (f in md_files) {
   }
 
   chunks <- chunk_by_h2(lines, fm$.body_start)
+  chunks <- unlist(lapply(chunks, split_papers_chunk), recursive = FALSE)
   # One header-only Card chunk per note (lib/wiki_card.R): title, people, venue, year,
   # description -- what a find-that-talk question matches on (osqf known-item MRR
   # 0.813 -> 0.900 after Voyage, 2026-10-23).

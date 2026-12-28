@@ -2,7 +2,7 @@
 type: Talk
 title: Fundamental Factor Model DataBrowser using Tableau and R
 description: Demonstration of integrating Tableau and R for interactive visualization of the Carhart Four Factor model in fundamental factor analysis
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2015
 date: ~
 speaker: Guy Yollin
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2015/2015__guy_yollin.pptx"
 slug: 2015__guy_yollin
 status: archived
 tags: [osqf, 2015, guy_yollin, factor_models]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -84,4 +84,6 @@ _2015 · Guy Yollin_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=25% (1/4), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202015__guy_yollin&talk=2015__guy_yollin).
 

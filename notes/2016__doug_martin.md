@@ -2,7 +2,7 @@
 type: Talk
 title: Information Ratio Maximizing Fundamental Factor Models
 description: "This talk presents a revised Fundamental Law of Active Management that improves IR estimation by accounting for IC variability, validated across eight factors and 2000+ stocks."
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2016
 date: ~
 speaker: Doug Martin
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2016/2016__doug_martin.pdf"
 slug: 2016__doug_martin
 status: archived
 tags: [osqf, 2016, doug_martin]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -74,10 +74,17 @@ _2016 · Doug Martin (University of Washington)_
 - Grinold (1989, 2000)
 - Ding and Martin (2015) ssrn.com/abstract=2730434
 
+## Papers the slides cite
+*Each reference on the slides was looked up in Crossref and arXiv and matched by a fixed rule. On a checked sample about 9 in 10 matches were the paper the slide names; the check was a language model's reading, not a person's.*
+
+- The Fundamental Law of Active Management: Redux. Zhuanxin Ding, Doug Martin (2015), *SSRN Electronic Journal*. <https://doi.org/10.2139/ssrn.2730434> (free copy: <https://www.sciencedirect.com/science/article/pii/S0927539817300543/pdf>)
+
 ## See also
 - [`years/2016.md`](../years/2016.md)
 - [`speakers/doug_martin.md`](../speakers/doug_martin.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=33% (1/3), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202016__doug_martin&talk=2016__doug_martin).
 

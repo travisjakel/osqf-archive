@@ -2,7 +2,7 @@
 type: Talk
 title: Some Performance Improvements for the R Engine
 description: "This talk discusses performance improvements in R, focusing on byte code compilation, reducing value duplication, large vector support, parallelization, and profiling tools."
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2014
 date: ~
 speaker: Luke Tierney
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2014/2014__luke_tierney.pdf"
 slug: 2014__luke_tierney
 status: archived
 tags: [osqf, 2014, luke_tierney]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -82,4 +82,6 @@ _2014 · Luke Tierney (University of Iowa)_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=50% (2/4), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202014__luke_tierney&talk=2014__luke_tierney).
 

@@ -2,7 +2,7 @@
 type: Talk
 title: "Realizing the Future with C, Java, and RA Multi-Language High-Frequency Volatility Modeling Environment"
 description: "A multi-language environment combining R, C, and Java for high-frequency volatility modeling using HEAVY models and realized measures"
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2013
 date: ~
 speaker: Chris Blakely
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2013/2013__chris_blakely.pdf"
 slug: 2013__chris_blakely
 status: archived
 tags: [osqf, 2013, chris_blakely]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -80,4 +80,6 @@ _2013 · Chris Blakely_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=50% (2/4), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202013__chris_blakely&talk=2013__chris_blakely).
 

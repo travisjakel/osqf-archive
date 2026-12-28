@@ -2,7 +2,7 @@
 type: Talk
 title: Collinearity Visualized
 description: Collinearity Visualized explains how geometric representations can clarify instability in multiple regression models when independent variables are highly correlated.
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2019
 date: ~
 speaker: Renato Staub
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2019/2019__renato_staub.pptx"
 slug: 2019__renato_staub
 status: archived
 tags: [osqf, 2019, renato_staub]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -70,10 +70,17 @@ _2019 · Renato Staub (William Blair & Company, LLC)_
 - Staub (2006) Multilayer modeling of a covariance matrix
 - Staub (2018) Collinearity Visualized
 
+## Papers the slides cite
+*Each reference on the slides was looked up in Crossref and arXiv and matched by a fixed rule. On a checked sample about 9 in 10 matches were the paper the slide names; the check was a language model's reading, not a person's.*
+
+- Multilayer Modeling of a Market Covariance Matrix. Renato Staub (2006), *The Journal of Portfolio Management*. <https://doi.org/10.3905/jpm.2006.628404>
+
 ## See also
 - [`years/2019.md`](../years/2019.md)
 - [`speakers/renato_staub.md`](../speakers/renato_staub.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=33% (1/3), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202019__renato_staub&talk=2019__renato_staub).
 

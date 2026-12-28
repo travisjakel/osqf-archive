@@ -2,7 +2,7 @@
 type: Talk
 title: A Nonparametric Estimate of the Risk-Neutral Density and Its Applications
 description: The talk presents a nonparametric method for estimating risk-neutral density and applies it to pricing variance swaps and identifying investment opportunities.
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2017
 date: ~
 speaker: Shuang Zhou
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2017/2017__shuang_zhou.pdf"
 slug: 2017__shuang_zhou
 status: archived
 tags: [osqf, 2017, shuang_zhou]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -72,10 +72,20 @@ _2017 · Shuang Zhou (University of Illinois at Chicago)_
 - Carr, P., Lee, R., and Wu, L.: Variance swaps on time-changed lévy processes. Finance Stoch, 16:335-355, 2012.
 - Ghysels, E. and Wang, F.: Moment-implied densities: Properties and applications. Journal of Business & Economic Statistics, 32(1):88-111, January 2014.
 
+## Papers the slides cite
+*Each reference on the slides was looked up in Crossref and arXiv and matched by a fixed rule. On a checked sample about 9 in 10 matches were the paper the slide names; the check was a language model's reading, not a person's.*
+
+- Nonparametric Estimation of State‐Price Densities Implicit in Financial Asset Prices. Yacine Aït‐Sahalia, Andrew W. Lo (1998), *The Journal of Finance*. <https://doi.org/10.1111/0022-1082.215228>
+- Stock Return Characteristics, Skew Laws, and the Differential Pricing of Individual Equity Options. Gurdip Bakshi, Nikunj Kapadia, Dilip Madan (2003), *Review of Financial Studies*. <https://doi.org/10.1093/rfs/16.1.0101> (free copy: <https://doi.org/10.2139/ssrn.282451>)
+- Variance swaps on time-changed Lévy processes. Peter Carr, Roger Lee, Liuren Wu (2011), *Finance and Stochastics*. <https://doi.org/10.1007/s00780-011-0157-9>
+- Moment-Implied Densities: Properties and Applications. Eric Ghysels, Fangfang Wang (2014), *Journal of Business & Economic Statistics*. <https://doi.org/10.1080/07350015.2013.847842>
+
 ## See also
 - [`years/2017.md`](../years/2017.md)
 - [`speakers/shuang_zhou.md`](../speakers/shuang_zhou.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202017__shuang_zhou&talk=2017__shuang_zhou).
 

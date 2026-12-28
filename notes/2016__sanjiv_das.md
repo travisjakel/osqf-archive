@@ -2,7 +2,7 @@
 type: Talk
 title: An Index-Based Measure of Liquidity
 description: Development of an index-based measure of liquidity using ETF-NAV differences to address post-2008 liquidity measurement gaps
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2016
 date: ~
 speaker: Sanjiv Das
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2016/2016__sanjiv_das.pdf"
 slug: 2016__sanjiv_das
 status: archived
 tags: [osqf, 2016, sanjiv_das]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -70,4 +70,6 @@ _2016 · Sanjiv Das_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=0% (0/3), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202016__sanjiv_das&talk=2016__sanjiv_das).
 

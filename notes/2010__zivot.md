@@ -2,7 +2,7 @@
 type: Talk
 title: Simulation-based Estimation of Continuous Time Models
 description: Estimating continuous time diffusion models using indirect inference and simulation-based methods in R
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2010
 date: ~
 speaker: Zivot
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2010/2010__zivot.pdf"
 slug: 2010__zivot
 status: archived
 tags: [osqf, 2010, zivot]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -76,10 +76,23 @@ _2010 · Zivot (University of Washington)_
 - Lo (1988)
 - Phillips and Yu (2009)
 
+## Papers the slides cite
+*Each reference on the slides was looked up in Crossref and arXiv and matched by a fixed rule. On a checked sample about 9 in 10 matches were the paper the slide names; the check was a language model's reading, not a person's.*
+
+- Evidence on Simulation Inference for Near Unit-Root Processes with Implications for Term Structure Estimation. G. R. Duffee, R. H. Stanton (2007), *Journal of Financial Econometrics*. <https://doi.org/10.1093/jjfinec/nbm014> (free copy: <https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1157735>)
+- Which Moments to Match? A. Ronald Gallant, George Tauchen (1996), *Econometric Theory*. <https://doi.org/10.1017/s0266466600006976> (free copy: <https://doi.org/10.2139/ssrn.37760>)
+- Simulation-based Econometric Methods. Christian Gouriéroux, Alain Monfort (1997). <https://doi.org/10.1093/0198774753.001.0001>
+- Maximum Likelihood Estimation of Generalized Itô Processes with Discretely Sampled Data. Andrew W. Lo (1988), *Econometric Theory*. <https://doi.org/10.1017/s0266466600012044>
+- Maximum Likelihood and Gaussian Estimation of Continuous Time Models in Finance. Peter C. B. Phillips, Jun Yu (2009), *Handbook of Financial Time Series*. <https://doi.org/10.1007/978-3-540-71297-8_22>
+- Indirect inference. C. Gourieroux, A. Monfort, E. Renault (1993), *Journal of Applied Econometrics*. <https://doi.org/10.1002/jae.3950080507>
+- Estimating nonlinear time-series models using simulated vector autoregressions. A. A. Smith (1993), *Journal of Applied Econometrics*. <https://doi.org/10.1002/jae.3950080506>
+
 ## See also
 - [`years/2010.md`](../years/2010.md)
 - [`speakers/zivot.md`](../speakers/zivot.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202010__zivot&talk=2010__zivot).
 

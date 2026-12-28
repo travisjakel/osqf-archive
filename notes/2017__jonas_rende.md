@@ -1,8 +1,8 @@
 ---
 type: Talk
-title: partialCIAn R package for the analysis of partially cointegrated time series
+title: "partialCI: An R package for the analysis of partially cointegrated time series"
 description: "partialCI: An R Package for the Analysis of Partially Cointegrated Time Series"
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2017
 date: ~
 speaker: Jonas Rende
@@ -15,14 +15,14 @@ file_local: "./_cache/files/2017/2017__jonas_rende.pdf"
 slug: 2017__jonas_rende
 status: archived
 tags: [osqf, 2017, jonas_rende]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
     checked: [links]
 ---
 
-# partialCIAn R package for the analysis of partially cointegrated time series
+# partialCI: An R package for the analysis of partially cointegrated time series
 
 _2017 · Jonas Rende (University of Erlangen-Nürnberg, Germany)_
 
@@ -81,4 +81,6 @@ _2017 · Jonas Rende (University of Erlangen-Nürnberg, Germany)_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=33% (1/3), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202017__jonas_rende&talk=2017__jonas_rende).
 

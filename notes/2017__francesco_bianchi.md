@@ -2,7 +2,7 @@
 type: Talk
 title: Measuring Risk with Continuous Time Generalized Autoregressive Conditional Heteroscedasticity Models
 description: The talk presents COGARCH models for continuous-time risk measurement and portfolio optimization using high-frequency data.
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2017
 date: ~
 speaker: Francesco Bianchi
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2017/2017__francesco_bianchi.pdf"
 slug: 2017__francesco_bianchi
 status: archived
 tags: [osqf, 2017, francesco_bianchi, risk_modeling]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -76,6 +76,13 @@ _2017 · Francesco Bianchi (Università Cattolica del Sacro Cuore, Milan; MDOTM,
 - Bianchi, Francesco and Mercuri, Lorenzo and Rroji, Edit. Measuring Risk with COGARCH(p,q) Models. SSRN. (2016).
 - Brockwell, Peter and Chadraa, Erdenebaatar and Alexander Lindner. Continuous-time garch processes. Annals of Applied Probability. 2006.
 
+## Papers the slides cite
+*Each reference on the slides was looked up in Crossref and arXiv and matched by a fixed rule. On a checked sample about 9 in 10 matches were the paper the slide names; the check was a language model's reading, not a person's.*
+
+- Measuring Risk with COGARCH(p,q) Models. Francesco Bianchi, Lorenzo Mercuri, Edit Rroji (2016). <https://doi.org/10.2139/ssrn.2852858>
+- Continuous-time GARCH processes. Peter Brockwell, Erdenebaatar Chadraa, Alexander Lindner (2006), *The Annals of Applied Probability*. <https://doi.org/10.1214/105051606000000150> (free copy: <https://projecteuclid.org/journals/annals-of-applied-probability/volume-16/issue-2/Continuous-time-GARCH-processes/10.1214/105051606000000150.pdf>)
+- A continuous-time GARCH process driven by a Lévy process: stationarity and second-order behaviour. Claudia Klüppelberg, Alexander Lindner, Ross Maller (2004), *Journal of Applied Probability*. <https://doi.org/10.1239/jap/1091543413> (free copy: <https://doi.org/10.5282/ubm/epub.1794>)
+
 ## See also
 - [`years/2017.md`](../years/2017.md)
 - [`speakers/francesco_bianchi.md`](../speakers/francesco_bianchi.md)
@@ -83,4 +90,6 @@ _2017 · Francesco Bianchi (Università Cattolica del Sacro Cuore, Milan; MDOTM,
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202017__francesco_bianchi&talk=2017__francesco_bianchi).
 

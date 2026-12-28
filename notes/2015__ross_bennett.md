@@ -1,8 +1,8 @@
 ---
 type: Talk
-title: "PortfolioAnalyticsAdvanced Moment Estimation & Optimization"
+title: "PortfolioAnalytics: Advanced Moment Estimation & Optimization"
 description: PortfolioAnalytics tutorial on advanced moment estimation and optimization techniques for portfolio management
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2015
 date: ~
 speaker: Ross Bennett
@@ -15,14 +15,14 @@ file_local: "./_cache/files/2015/2015__ross_bennett.pdf"
 slug: 2015__ross_bennett
 status: archived
 tags: [osqf, 2015, ross_bennett, portfolio_optimization]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
     checked: [links]
 ---
 
-# PortfolioAnalyticsAdvanced Moment Estimation & Optimization
+# PortfolioAnalytics: Advanced Moment Estimation & Optimization
 
 _2015 · Ross Bennett_
 
@@ -86,6 +86,11 @@ _2015 · Ross Bennett_
 - Improved Forecasts of Higher-Order Co-moments
 - Higher Order Comoments of Multifactor Models
 
+## Papers the slides cite
+*Each reference on the slides was looked up in Crossref and arXiv and matched by a fixed rule. On a checked sample about 9 in 10 matches were the paper the slide names; the check was a language model's reading, not a person's.*
+
+- Portfolios from Sorts. Neil A. Chriss, Robert Almgren (2005). <https://doi.org/10.2139/ssrn.720041>
+
 ## See also
 - [`years/2015.md`](../years/2015.md)
 - [`speakers/ross_bennett.md`](../speakers/ross_bennett.md)
@@ -93,4 +98,6 @@ _2015 · Ross Bennett_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202015__ross_bennett&talk=2015__ross_bennett).
 

@@ -2,7 +2,7 @@
 type: Talk
 title: Risk Fast and Slow
 description: "Explores dual approaches to risk management: real-time data analysis and long-term regime identification."
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2017
 date: ~
 speaker: Dave DeMers
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2017/2017__dave_demers.pdf"
 slug: 2017__dave_demers
 status: archived
 tags: [osqf, 2017, dave_demers, risk_management]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -90,4 +90,6 @@ Is current activity significantly different from 'typical'
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=33% (1/3), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202017__dave_demers&talk=2017__dave_demers).
 

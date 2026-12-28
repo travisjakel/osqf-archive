@@ -1,8 +1,8 @@
 ---
 type: Talk
-title: Examining the RevolutionHow Technology is Changing the Trading Landscape
+title: "Examining the Revolution: How Technology is Changing the Trading Landscape"
 description: "Blair Hull discusses how technology, including HFT and market structure changes like Reg NMS, has transformed trading, highlighting issues like the Flash Crash and the role of speed."
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2012
 date: ~
 speaker: Blair Hull
@@ -15,14 +15,14 @@ file_local: "./_cache/files/2012/2012__blair_hull.pdf"
 slug: 2012__blair_hull
 status: archived
 tags: [osqf, 2012, blair_hull, high_frequency_trading_hft]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
     checked: [links]
 ---
 
-# Examining the RevolutionHow Technology is Changing the Trading Landscape
+# Examining the Revolution: How Technology is Changing the Trading Landscape
 
 _2012 · Blair Hull_
 
@@ -89,4 +89,6 @@ _2012 · Blair Hull_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202012__blair_hull&talk=2012__blair_hull).
 

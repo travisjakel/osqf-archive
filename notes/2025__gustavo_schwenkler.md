@@ -2,7 +2,7 @@
 type: Talk
 title: The Networks Of Firms Implied By The News
 description: Extracting firm networks from news articles to address data scarcity in economic networks.
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2025
 date: ~
 speaker: Gustavo Schwenkler
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2025/2025__gustavo_schwenkler.pdf"
 slug: 2025__gustavo_schwenkler
 status: archived
 tags: [osqf, 2025, gustavo_schwenkler]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -72,10 +72,18 @@ _2025 · Gustavo Schwenkler (Santa Clara University / Man Numeric)_
 - Acemoglu et al. (2012)
 - Herskovic (2018)
 
+## Papers the slides cite
+*Each reference on the slides was looked up in Crossref and arXiv and matched by a fixed rule. On a checked sample about 9 in 10 matches were the paper the slide names; the check was a language model's reading, not a person's.*
+
+- Networks in Production: Asset Pricing Implications. Bernard Herskovic (2018), *The Journal of Finance*. <https://doi.org/10.1111/jofi.12684> (free copy: <https://red-files-public.s3.amazonaws.com/meetpapers/2015/paper_378.pdf>)
+- The Network Origins of Aggregate Fluctuations. Daron Acemoglu, Vasco M. Carvalho, Asuman E. Ozdaglar et al. (2011). <https://doi.org/10.2139/ssrn.1947096> (free copy: <https://dspace.mit.edu/bitstream/1721.1/72578/1/Acemoglu_The%20Network.pdf>)
+
 ## See also
 - [`years/2025.md`](../years/2025.md)
 - [`speakers/gustavo_schwenkler.md`](../speakers/gustavo_schwenkler.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202025__gustavo_schwenkler&talk=2025__gustavo_schwenkler).
 

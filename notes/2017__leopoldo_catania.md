@@ -2,7 +2,7 @@
 type: Talk
 title: Generalized Autoregressive Score Models in RThe GAS Package
 description: Introduces the GAS R package for volatility modeling and Value-at-Risk prediction using Generalized Autoregressive Score models.
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2017
 date: ~
 speaker: Leopoldo Catania
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2017/2017__leopoldo_catania.pdf"
 slug: 2017__leopoldo_catania
 status: archived
 tags: [osqf, 2017, leopoldo_catania, volatility_modeling, gas_models]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -75,6 +75,13 @@ _2017 · Leopoldo Catania (University of Rome, Tor Vergata)_
 - Creal et al. (2013)
 - Harvey (2013)
 
+## Papers the slides cite
+*Each reference on the slides was looked up in Crossref and arXiv and matched by a fixed rule. On a checked sample about 9 in 10 matches were the paper the slide names; the check was a language model's reading, not a person's.*
+
+- Dynamic Models for Volatility and Heavy Tails. Andrew C. Harvey (2013). <https://doi.org/10.1017/cbo9781139540933>
+- Value-at-Risk Prediction in R with the GAS Package. David Ardia, Kris Boudt, Leopoldo Catania (2016), *SSRN Electronic Journal*. <https://doi.org/10.2139/ssrn.2871444> (free copy: <https://journal.r-project.org/archive/2018/RJ-2018-064/RJ-2018-064.pdf>)
+- GENERALIZED AUTOREGRESSIVE SCORE MODELS WITH APPLICATIONS. Drew Creal, Siem Jan Koopman, André Lucas (2012), *Journal of Applied Econometrics*. <https://doi.org/10.1002/jae.1279> (free copy: <https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/jae.1279>)
+
 ## See also
 - [`years/2017.md`](../years/2017.md)
 - [`speakers/leopoldo_catania.md`](../speakers/leopoldo_catania.md)
@@ -83,4 +90,6 @@ _2017 · Leopoldo Catania (University of Rome, Tor Vergata)_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202017__leopoldo_catania&talk=2017__leopoldo_catania).
 

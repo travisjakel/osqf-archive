@@ -1,8 +1,8 @@
 ---
 type: Talk
-title: DeathstarSeamless Distributed Computing for R
+title: "Deathstar: Seamless Distributed Computing for R"
 description: deathstar is a dead simple way to run lapply across EC2 nodes or local compute nodes using ZMQ for data/code transfer
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2012
 date: ~
 speaker: Armstrong
@@ -15,14 +15,14 @@ file_local: "./_cache/files/2012/2012__armstrong.pdf"
 slug: 2012__armstrong
 status: archived
 tags: [osqf, 2012, armstrong, distributed_computing]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
     checked: [links]
 ---
 
-# DeathstarSeamless Distributed Computing for R
+# Deathstar: Seamless Distributed Computing for R
 
 _2012 · Armstrong (KLS Diversified Asset Management)_
 
@@ -86,4 +86,6 @@ _2012 · Armstrong (KLS Diversified Asset Management)_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (4/4), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202012__armstrong&talk=2012__armstrong).
 

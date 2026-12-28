@@ -2,7 +2,7 @@
 type: Talk
 title: "Analyzing the Interplay Between Public Pension Finances and Governmental Finances: Lessons from Linking an Economic Model to a Pension Fund Model"
 description: "Linking macroeconomic and pension fund models to assess compounded risks from business cycles, correlated returns, and tax revenue fluctuations in public pension systems."
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2019
 date: ~
 speaker: Yimeng Yin
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2019/2019__yimeng_yin.pptx"
 slug: 2019__yimeng_yin
 status: archived
 tags: [osqf, 2019, yimeng_yin]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -71,4 +71,6 @@ _2019 · Yimeng Yin (Center for Policy Research The Rockefeller College, Univers
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (1/1), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202019__yimeng_yin&talk=2019__yimeng_yin).
 

@@ -1,13 +1,13 @@
 ---
 type: Method
 title: "Method: monte carlo simulations"
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 status: archived
 key: monte carlo simulations
 kind: method
 n_talks: 10
 tags: [osqf, method, monte_carlo_simulations]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -23,7 +23,7 @@ verified:
 - 2012 — Pav — [On the Maximization of Sharpe Ratio](../notes/2012__pav.md)
 - 2014 — Yi-An Chen — [Estimating Factor Models and Managing Risk with FactorAnalytics](../notes/2014__yi_an_chen.md)
 - 2015 — Sanjiv Das — [Efficient Rebalancing of Taxable Portfolios](../notes/2015__sanjiv_das.md)
-- 2016 — Ilya Kipnis — [Hypothesis Driven DevelopmentAn Understandable Example](../notes/2016__ilya_kipnis.md)
+- 2016 — Ilya Kipnis — [Hypothesis Driven Development: An Understandable Example](../notes/2016__ilya_kipnis.md)
 - 2017 — Ilya Kipnis — [Global Adaptive Asset Allocation, and the Possible End of Momentum](../notes/2017__ilya_kipnis.md)
 - 2018 — Xiao Qiao — [Correlated Idiosyncratic Volatility Shocks](../notes/2018__xiao_qiao.md)
 - 2019 — Steven Pav — [Inference on the asset with maximal Sharpe ratio](../notes/2019__steven_pav.md)

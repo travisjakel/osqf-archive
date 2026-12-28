@@ -2,7 +2,7 @@
 type: Talk
 title: Non-Standard Errors
 description: "The study introduces non-standard errors (NSE), defined as the inter-quartile range of estimates from different researchers testing the same hypotheses on the same sample, and examines their magnitude and determinants in finance."
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2023
 date: ~
 speaker: Stephen Rush
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2023/2023__stephen_rush.pdf"
 slug: 2023__stephen_rush
 status: archived
 tags: [osqf, 2023, stephen_rush]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -85,4 +85,6 @@ _2023 · Stephen Rush_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (5/5), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202023__stephen_rush&talk=2023__stephen_rush).
 

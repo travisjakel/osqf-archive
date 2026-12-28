@@ -1,13 +1,13 @@
 ---
 type: Topic
 title: "Topic: rcpp integration"
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 status: archived
 key: rcpp integration
 kind: topic
 n_talks: 6
 tags: [osqf, topic, rcpp_integration]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -24,5 +24,5 @@ verified:
 - 2014 — Dirk Eddelbuettel — [Building Simple Redis Data Caches](../notes/2014__dirk_eddelbuettel_2.md)
 - 2015 — Dirk Eddelbuettel — [Hands-on Introduction to Rcpp](../notes/2015__dirk_eddelbuettel.md)
 - 2016 — Dirk Eddelbuettel — [Introduction to Rcpp and RcppArmadillo](../notes/2016__dirk_eddelbuettel.md)
-- 2018 — Dirk Eddelbuettel — [RcppFrom Simple Examples to Machine Learning](../notes/2018__dirk_eddelbuettel.md)
+- 2018 — Dirk Eddelbuettel — [Rcpp: From Simple Examples to Machine Learning](../notes/2018__dirk_eddelbuettel.md)
 

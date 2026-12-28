@@ -2,7 +2,7 @@
 type: Talk
 title: Deep Partial Least Squares for Factor Modeling
 description: Deep Partial Least Squares (DPLS) enhances factor modeling by integrating deep learning with PLS to capture non-linear relationships and outliers in asset returns.
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2022
 date: ~
 speaker: Matthew Dixon
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2022/2022__matthew_dixon.pdf"
 slug: 2022__matthew_dixon
 status: archived
 tags: [osqf, 2022, matthew_dixon, factor_modeling]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -74,6 +74,14 @@ _2022 · Matthew Dixon (R in Finance conference (no explicit institutional affil
 ## References cited
 *(none extracted)*
 
+## Papers the slides cite
+*Each reference on the slides was looked up in Crossref and arXiv and matched by a fixed rule. On a checked sample about 9 in 10 matches were the paper the slide names; the check was a language model's reading, not a person's.*
+
+- Dynamic Factor Models. James H. Stock, Mark W. Watson (2012), *The Oxford Handbook of Economic Forecasting*. <https://doi.org/10.1093/oxfordhb/9780195398649.013.0003> (free copy: <https://dash.harvard.edu/bitstream/1/28469541/1/dynamicfactormodels_0_0.pdf>)
+- Deep Learning for Predicting Asset Returns. Guanhao Feng, Jingyu He, Nicholas G. Polson (2018), *arXiv*. <https://arxiv.org/abs/1804.09314> (free copy: <https://arxiv.org/abs/1804.09314>)
+- Deep Learning in Asset Pricing. Luyang Chen, Markus Pelger, Jason Zhu (2019), *arXiv*. <https://arxiv.org/abs/1904.00745> (free copy: <https://arxiv.org/abs/1904.00745>)
+- Deep Learning Partial Least Squares. Nicholas Polson, Vadim Sokolov, Jianeng Xu (2021), *arXiv*. <https://arxiv.org/abs/2106.14085> (free copy: <https://arxiv.org/abs/2106.14085>)
+
 ## See also
 - [`years/2022.md`](../years/2022.md)
 - [`speakers/matthew_dixon.md`](../speakers/matthew_dixon.md)
@@ -81,4 +89,6 @@ _2022 · Matthew Dixon (R in Finance conference (no explicit institutional affil
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202022__matthew_dixon&talk=2022__matthew_dixon).
 

@@ -20,6 +20,9 @@ Env: OPENROUTER_API_KEY (required)   OSQF_CHAT_MODEL (default anthropic/claude-h
      OSQF_CHAT_STATE (default /var/lib/osqf-mcp)   OSQF_CHAT_CACHE_TTL (default 86400)
      OSQF_PAGES_DIR (default /opt/osqf-mcp/pages)  OSQF_CHAT_BASE_URL
      OSQF_LAB_DIR (set = mount the experimental /lab, see lab.py; unset = no /lab)
+     OSQF_LAB_ARCHIVE (0 = the lab's Console cannot ask or query the archive; see
+                       lab_archive.py. Default on. Its questions use the caps above.)
+     OSQF_CHAT_SQL_SECONDS (default 10: run_select is stopped after this long)
 """
 from __future__ import annotations
 
@@ -145,9 +148,49 @@ def show_page(slug: str, page: int = 1) -> dict:
             "note": "put image_url on its own line in the answer to render it inline"}
 
 
+SQL_SECONDS = float(os.environ.get("OSQF_CHAT_SQL_SECONDS", "10"))
+
+
+def run_select_bounded(sql: str) -> list:
+    """run_select, stopped after SQL_SECONDS. The archive's DuckDB handles are
+    shared and tools run one at a time (_run_tool), so one slow query would
+    otherwise hold up every other question and query."""
+    done = threading.Event()
+
+    def stop():
+        if not done.is_set():
+            S._sand.interrupt()
+    timer = threading.Timer(SQL_SECONDS, stop)
+    timer.daemon = True
+    timer.start()
+    try:
+        return S.run_select(sql)
+    except Exception as e:
+        if type(e).__name__ == "InterruptException":
+            raise TimeoutError(f"the query was stopped after {SQL_SECONDS:g} seconds; "
+                               "narrow it (a WHERE, a LIMIT, fewer joins)") from None
+        raise
+    finally:
+        done.set()
+        timer.cancel()
+
+
 TOOL_FNS = {"search_talks": S.search_talks, "get_talk": S.get_talk, "browse": S.browse,
             "related_talks": S.related_talks, "find_experts": S.find_experts,
-            "run_select": S.run_select, "about": S.about, "show_page": show_page}
+            "run_select": run_select_bounded, "about": S.about, "show_page": show_page}
+
+# server.py holds two DuckDB handles for the whole process, and a handle must not
+# run two statements at once. Requests arrive on a thread pool (two chats, or a
+# chat and a lab query), so every tool call takes this lock.
+_tool_lock = threading.Lock()
+
+
+def _run_tool(name: str, args: dict):
+    fn = TOOL_FNS.get(name)
+    if fn is None:
+        return {"error": "unknown tool"}
+    with _tool_lock:
+        return fn(**args)
 
 
 # ---- budget state --------------------------------------------------------------
@@ -181,8 +224,12 @@ CACHE_MAX = 200
 CACHE_PATH = STATE.parent / "chat_cache.json"
 
 
-def _cache_key(text: str) -> str:
+def _cache_key(text: str, salt: str = "") -> str:
+    """`salt` keeps answers apart that depend on more than the question (the lab
+    sends the talk and code the visitor has open); empty, the key is as before."""
     norm = re.sub(r"\s+", " ", text.strip().lower()).rstrip("?!. ")
+    if salt:
+        norm += "\x00" + salt
     return hashlib.sha256(norm.encode()).hexdigest()[:32]
 
 
@@ -273,9 +320,9 @@ def _call_live(msgs, use_tools=True):
         yield {"t": "delta", "d": val} if kind == "delta" else {"t": "reset"}
 
 
-def _agent_events(history):
+def _agent_events(history, system=SYSTEM):
     """Generator of UI event dicts; final event is {"t":"fin", answer, trace, usd}."""
-    msgs = [{"role": "system", "content": SYSTEM}] + history[-12:]
+    msgs = [{"role": "system", "content": system}] + history[-12:]
     spent, trace = 0.0, []
     for _ in range(MAX_TOOL_ROUNDS):
         msg = usd = None
@@ -296,7 +343,7 @@ def _agent_events(history):
             yield {"t": "tool", "name": name}
             try:
                 args = json.loads(c["function"].get("arguments") or "{}")
-                out = TOOL_FNS[name](**args) if name in TOOL_FNS else {"error": "unknown tool"}
+                out = _run_tool(name, args)
                 res = json.dumps(out, default=str)[:TOOL_RESULT_CAP]
             except Exception as e:
                 res = json.dumps({"error": f"{type(e).__name__}: {e}"})[:500]
@@ -314,7 +361,7 @@ def _agent_events(history):
             yield ev
     spent += usd
     answer = ((msg.get("content") or "").strip()
-              or "I ran out of tool calls before finishing — try a narrower question.")
+              or "I ran out of tool calls before finishing. Try a narrower question.")
     yield {"t": "fin", "answer": answer, "trace": trace, "usd": spent}
 
 
@@ -340,8 +387,9 @@ def _cited_slugs(history) -> list[str]:
     text = "\n".join(m["content"] for m in history if m["role"] == "assistant")
     urls = set(re.findall(r"https?://[^\s)\"'<>]+", text))
     slugs = set(re.findall(r"\b(?:19|20)\d{2}__[a-z0-9_]+", text))
-    rows = [r for r in S._rows(S._ro, "SELECT slug, file_url FROM talks", cap=5000)
-            if r.get("slug")]
+    with _tool_lock:
+        rows = [r for r in S._rows(S._ro, "SELECT slug, file_url FROM talks", cap=5000)
+                if r.get("slug")]
     known = {r["slug"] for r in rows}
     for r in rows:
         if r.get("file_url") and r["file_url"] in urls:
@@ -354,7 +402,7 @@ def _handoff_zip(history, token: str) -> bytes:
     talks = []
     for slug in _cited_slugs(history):
         try:
-            talks.append(S.get_talk(slug))
+            talks.append(_run_tool("get_talk", {"slug": slug}))
         except Exception:
             pass
 
@@ -453,17 +501,55 @@ async def api(request):
     history = body.get("messages", [])
     if not isinstance(history, list) or not history:
         return JSONResponse({"error": "empty messages"}, status_code=400)
+    return _respond(label, history)
+
+
+def _named_talks(answer: str) -> list[dict]:
+    """The talks whose slug an answer gives, in the order it gives them. The lab
+    asks the model to add each slug in square brackets, so its page can link
+    them; nothing here guesses a talk from a name."""
+    slugs = []
+    for s in re.findall(r"\b(?:19|20)\d{2}__[a-z0-9_]+", answer or ""):
+        if s not in slugs:
+            slugs.append(s)
+    slugs = slugs[:20]
+    if not slugs:
+        return []
+    with _tool_lock:
+        rows = S._rows(S._ro, "SELECT slug, year, speaker, title, file_url FROM talks "
+                              f"WHERE slug IN ({','.join('?' * len(slugs))})", slugs)
+    by = {r["slug"]: r for r in rows}
+    return [by[s] for s in slugs if s in by]
+
+
+def _respond(label, history, system=SYSTEM, salt="", name_talks=False):
+    """One guarded answer as a stream of events: the cache, the per-token and
+    daily caps, then the agent loop. /chat/api calls it with the defaults; the
+    lab's Console (lab_archive.py) passes its own system text, a `salt` for
+    what the visitor has open, and name_talks=True to get the talks the answer
+    names in the closing event."""
     history = [{"role": m.get("role", "user"), "content": str(m.get("content", ""))[:4000]}
-               for m in history if m.get("role") in ("user", "assistant")]
+               for m in history if isinstance(m, dict) and m.get("role") in ("user", "assistant")]
+    if not history:
+        return JSONResponse({"error": "empty messages"}, status_code=400)
     last_user = next((m["content"] for m in reversed(history) if m["role"] == "user"), "")
-    key = _cache_key(last_user)
+    key = _cache_key(last_user, salt)
+
+    def closing(answer, trace, cached):
+        d = {"t": "done", "tools": trace, "cached": cached}
+        if name_talks:
+            try:
+                d["talks"] = _named_talks(answer)
+            except Exception:
+                d["talks"] = []
+        return _sse(d)
 
     with _lock:
         hit = _cache_get(key)
     if hit:  # free: no LLM call, no cap or rate-limit charge
         def cached():
             yield _sse({"t": "delta", "d": hit["answer"]})
-            yield _sse({"t": "done", "tools": hit["trace"], "cached": True})
+            yield closing(hit["answer"], hit["trace"], True)
         return StreamingResponse(cached(), media_type="text/event-stream")
 
     with _lock:
@@ -472,8 +558,8 @@ async def api(request):
         while dq and now - dq[0] > 60:
             dq.popleft()
         if len(dq) >= RATE_PER_MIN:
-            return JSONResponse({"error": f"Slow down — this shared token is limited to "
-                f"{RATE_PER_MIN} messages per minute."}, status_code=429)
+            return JSONResponse({"error": f"Slow down: this shared token is limited to "
+                f"{RATE_PER_MIN} messages a minute."}, status_code=429)
         dq.append(now)
         st = _state()
         if st["usd"] >= DAILY_USD:
@@ -490,7 +576,7 @@ async def api(request):
 
     def gen():
         try:
-            for ev in _agent_events(history):
+            for ev in _agent_events(history, system):
                 if ev["t"] == "fin":
                     with _lock:
                         st = _state()
@@ -498,7 +584,7 @@ async def api(request):
                         _save(st)
                         if single_turn and ev["answer"] and not ev["answer"].startswith("I ran out"):
                             _cache_put(key, ev["answer"], ev["trace"])
-                    yield _sse({"t": "done", "tools": ev["trace"], "cached": False})
+                    yield closing(ev["answer"], ev["trace"], False)
                 else:
                     yield _sse(ev)
         except Exception as e:
@@ -753,10 +839,20 @@ def _lab_routes() -> list:
     if not lab_dir:
         return []
     from . import lab
+    # What the lab's Console may ask of the archive (lab_archive.py): the tools
+    # with no model behind them, and this module's own guarded answer.
+    archive = None
+    if os.environ.get("OSQF_LAB_ARCHIVE", "1").strip().lower() not in ("0", "off", "false", "no"):
+        def talk_rows():
+            with _tool_lock:
+                return S._rows(S._ro, "SELECT slug, year, speaker, title, file_url FROM talks", cap=5000)
+        archive = {"tool": _run_tool, "respond": _respond, "talk_rows": talk_rows, "system": SYSTEM,
+                   "model": MODEL, "msg_cap": MSG_CAP, "rate_per_min": RATE_PER_MIN}
     sub = lab.build_app(lab_dir, _auth_label,
                         webr_dir=os.environ.get("OSQF_LAB_WEBR_DIR"),
                         repo_dir=os.environ.get("OSQF_LAB_REPO_DIR"),
-                        labels=os.environ.get("OSQF_LAB_LABELS"))
+                        labels=os.environ.get("OSQF_LAB_LABELS"),
+                        archive=archive)
 
     async def to_slash(request):
         q = request.url.query

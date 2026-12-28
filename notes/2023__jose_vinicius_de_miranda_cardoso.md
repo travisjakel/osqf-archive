@@ -2,7 +2,7 @@
 type: Talk
 title: "Graphs Meet Stock Market Sectors: Theory and Practice in R"
 description: Using graph theory to create bespoke stock industry classification systems and cluster cryptocurrencies in R
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2023
 date: ~
 speaker: José Vinícius de Miranda Cardoso
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2023/2023__jose_vinicius_de_miranda_cardoso.pdf"
 slug: 2023__jose_vinicius_de_miranda_cardoso
 status: archived
 tags: [osqf, 2023, jose_vinicius_de_miranda_cardoso]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -71,10 +71,17 @@ _2023 · José Vinícius de Miranda Cardoso (The Hong Kong University of Science
 - NeurIPS'22 Cardoso, J. V. M., Ying, J., and Palomar, D. P. 'Learning Bipartite Graphs: Heavy Tails and Multiple Components'
 - NeurIPS'21 Cardoso, J. V. M., Ying, J., and Palomar, D. P. 'Graphical Models in Heavy-Tailed Markets'
 
+## Papers the slides cite
+*Each reference on the slides was looked up in Crossref and arXiv and matched by a fixed rule. On a checked sample about 9 in 10 matches were the paper the slide names; the check was a language model's reading, not a person's.*
+
+- Learning Bipartite Graphs: Heavy Tails and Multiple Components. José Vinícius De Miranda Cardoso, Jiaxi Ying, Daniel Palomar (2022), *Advances in Neural Information Processing Systems 35*. <https://doi.org/10.52202/068431-1021> (free copy: <https://proceedings.neurips.cc/paper_files/paper/2022/file/5adff4d5402703418f7210a4004e1314-Paper-Conference.pdf>)
+
 ## See also
 - [`years/2023.md`](../years/2023.md)
 - [`speakers/jose_vinicius_de_miranda_cardoso.md`](../speakers/jose_vinicius_de_miranda_cardoso.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202023__jose_vinicius_de_miranda_cardoso&talk=2023__jose_vinicius_de_miranda_cardoso).
 

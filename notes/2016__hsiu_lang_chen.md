@@ -2,7 +2,7 @@
 type: Talk
 title: "Do Mutual Funds Exploit Information from Option Prices for Equity Investment?"
 description: "The study examines whether mutual funds use options price information to gain an edge in equity investments, finding evidence of exploitation in fund holdings."
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2016
 date: ~
 speaker: Hsiu-lang Chen
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2016/2016__hsiu_lang_chen.pptx"
 slug: 2016__hsiu_lang_chen
 status: archived
 tags: [osqf, 2016, hsiu_lang_chen, options_pricing]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -82,4 +82,6 @@ _2016 · Hsiu-lang Chen (University of Illinois at Chicago)_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (2/2), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202016__hsiu_lang_chen&talk=2016__hsiu_lang_chen).
 

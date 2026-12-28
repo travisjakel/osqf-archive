@@ -2,7 +2,7 @@
 type: Talk
 title: "ztsdb, a time-series DBMS for R users"
 description: "ztsdb is a time-series database management system designed for R users, offering features like fast querying, seamless R integration, and temporal data handling."
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2017
 date: ~
 speaker: Leonardo Silvestri
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2017/2017__leonardo_silvestri.pdf"
 slug: 2017__leonardo_silvestri
 status: archived
 tags: [osqf, 2017, leonardo_silvestri]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -78,4 +78,6 @@ _2017 · Leonardo Silvestri_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (4/4), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202017__leonardo_silvestri&talk=2017__leonardo_silvestri).
 

@@ -2,7 +2,7 @@
 type: Talk
 title: The Imprecision of Volatility Indexes
 description: Measuring imprecision in volatility indexes (VIX) using bootstrap methods and analyzing its implications for option pricing and risk management.
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2014
 date: ~
 speaker: Rohini Grover
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2014/2014__rohini_grover.pdf"
 slug: 2014__rohini_grover
 status: archived
 tags: [osqf, 2014, rohini_grover]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -81,4 +81,6 @@ _2014 · Rohini Grover_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=50% (2/4), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202014__rohini_grover&talk=2014__rohini_grover).
 

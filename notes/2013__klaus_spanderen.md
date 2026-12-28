@@ -2,7 +2,7 @@
 type: Talk
 title: R/QuantLib Integration
 description: "Presentation on integrating R with QuantLib for quantitative finance using SWIG, Rcpp, and RInside."
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2013
 date: ~
 speaker: Klaus Spanderen
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2013/2013__klaus_spanderen.pdf"
 slug: 2013__klaus_spanderen
 status: archived
 tags: [osqf, 2013, klaus_spanderen]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -80,10 +80,17 @@ _2013 · Klaus Spanderen_
 - Accelerating Exotic Option Pricing and Model Calibration Using GPUs, Bernemann et al (WHPCF 2010)
 - More Mathematical Finance, Mark Joshi
 
+## Papers the slides cite
+*Each reference on the slides was looked up in Crossref and arXiv and matched by a fixed rule. On a checked sample about 9 in 10 matches were the paper the slide names; the check was a language model's reading, not a person's.*
+
+- Accelerating Exotic Option Pricing and Model Calibration Using GPUs. André Bernemann, Ralph Schreyer, Klaus Spanderen (2011), *SSRN Electronic Journal*. <https://doi.org/10.2139/ssrn.1753596>
+
 ## See also
 - [`years/2013.md`](../years/2013.md)
 - [`speakers/klaus_spanderen.md`](../speakers/klaus_spanderen.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (4/4), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202013__klaus_spanderen&talk=2013__klaus_spanderen).
 

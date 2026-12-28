@@ -2,7 +2,7 @@
 type: Talk
 title: High Performance Computing with R
 description: "This talk introduces high-performance computing techniques in R, focusing on profiling, vectorization, compilation, and tools like Rcpp and BLAS/GPUs."
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2009
 date: ~
 speaker: Dirk Eddelbuettel
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2009/2009__dirk_eddelbuettel.pdf"
 slug: 2009__dirk_eddelbuettel
 status: archived
 tags: [osqf, 2009, dirk_eddelbuettel]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -90,4 +90,6 @@ _2009 · Dirk Eddelbuettel_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=0% (0/3)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202009__dirk_eddelbuettel&talk=2009__dirk_eddelbuettel).
 

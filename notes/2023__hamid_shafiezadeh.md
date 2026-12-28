@@ -2,7 +2,7 @@
 type: Talk
 title: "fedz1 Package: An Easier Access to Financial Accounts of the U.S. (Z.1)"
 description: "The fedz1 R package provides consolidated access to U.S. Financial Accounts (Z.1) data via web scraping, enabling exploration of 20,000+ datasets through functions like get_series and search_series."
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2023
 date: ~
 speaker: Hamid Shafiezadeh
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2023/2023__hamid_shafiezadeh.html"
 slug: 2023__hamid_shafiezadeh
 status: archived
 tags: [osqf, 2023, hamid_shafiezadeh, financial_data_access]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -78,4 +78,6 @@ _2023 · Hamid Shafiezadeh_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202023__hamid_shafiezadeh&talk=2023__hamid_shafiezadeh).
 

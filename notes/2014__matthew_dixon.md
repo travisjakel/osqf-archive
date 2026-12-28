@@ -1,8 +1,8 @@
 ---
 type: Talk
-title: gpusvcalibrationFast Stochastic Volatility Model Calibration using GPUs
+title: "gpusvcalibration: Fast Stochastic Volatility Model Calibration using GPUs"
 description: "The gpusvcalibration R package accelerates stochastic volatility model calibration using GPUs, achieving up to 760x performance improvements by offloading computations to the GPU."
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2014
 date: ~
 speaker: Matthew Dixon
@@ -15,14 +15,14 @@ file_local: "./_cache/files/2014/2014__matthew_dixon.pdf"
 slug: 2014__matthew_dixon
 status: archived
 tags: [osqf, 2014, matthew_dixon, stochastic_volatility_modeling]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
     checked: [links]
 ---
 
-# gpusvcalibrationFast Stochastic Volatility Model Calibration using GPUs
+# gpusvcalibration: Fast Stochastic Volatility Model Calibration using GPUs
 
 _2014 · Matthew Dixon (University of San Francisco; Old Dominion University)_
 
@@ -80,6 +80,12 @@ _2014 · Matthew Dixon (University of San Francisco; Old Dominion University)_
 - M.F. Dixon, S. Khan and M. Zubair, gpusvcalibration: A R Package for Fast Stochastic Volatility Model Calibration using GPUs, R/Finance, Chicago, 2014
 - Yacine Ait-Sahalia, Jianqing Fan and Yingying Li, The leverage effect puzzle: Disentangling sources of bias at high frequency, Journal of Financial Economics 109 (2013): 224–249
 
+## Papers the slides cite
+*Each reference on the slides was looked up in Crossref and arXiv and matched by a fixed rule. On a checked sample about 9 in 10 matches were the paper the slide names; the check was a language model's reading, not a person's.*
+
+- gpusvcalibration: A R Package for Fast Stochastic Volatility Model Calibration Using GPUs. Matthew Francis Dixon, Sabbir Khan, Mohammed Zubair (2014). <https://doi.org/10.2139/ssrn.2394306>
+- The leverage effect puzzle: Disentangling sources of bias at high frequency. Yacine Aït-Sahalia, Jianqing Fan, Yingying Li (2013), *Journal of Financial Economics*. <https://doi.org/10.1016/j.jfineco.2013.02.018> (free copy: <https://www.nber.org/papers/w17592.pdf>)
+
 ## See also
 - [`years/2014.md`](../years/2014.md)
 - [`speakers/matthew_dixon.md`](../speakers/matthew_dixon.md)
@@ -87,4 +93,6 @@ _2014 · Matthew Dixon (University of San Francisco; Old Dominion University)_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=75% (3/4)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202014__matthew_dixon&talk=2014__matthew_dixon).
 

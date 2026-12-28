@@ -2,7 +2,7 @@
 type: Talk
 title: "Adapting the MDFA to `Financial Trading"
 description: ~
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2010
 date: ~
 speaker: Wildi
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2010/2010__wildi.ppt"
 slug: 2010__wildi
 status: extraction_failed
 tags: [osqf, 2010, wildi]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -37,4 +37,7 @@ _2010 · Wildi_
 
 ## Note
 *LLM extraction failed for this talk; only manifest metadata is shown above.*
+
+---
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202010__wildi&talk=2010__wildi).
 

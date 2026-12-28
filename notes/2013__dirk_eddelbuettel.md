@@ -2,7 +2,7 @@
 type: Talk
 title: Example-driven Introduction to Rcpp
 description: "Rcpp enables seamless integration of C++ with R, demonstrated through performance comparisons and example implementations."
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2013
 date: ~
 speaker: Dirk Eddelbuettel
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2013/2013__dirk_eddelbuettel.pdf"
 slug: 2013__dirk_eddelbuettel
 status: archived
 tags: [osqf, 2013, dirk_eddelbuettel, rcpp_integration]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -82,4 +82,6 @@ _2013 · Dirk Eddelbuettel_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202013__dirk_eddelbuettel&talk=2013__dirk_eddelbuettel).
 

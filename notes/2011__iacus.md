@@ -2,7 +2,7 @@
 type: Talk
 title: Statistical Analysis of Financial Time Series and Option Pricing in R
 description: "Statistical Analysis of Financial Time Series and Option Pricing in R: Clustering, MLE, and Model Selection"
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2011
 date: ~
 speaker: Iacus
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2011/2011__iacus.pdf"
 slug: 2011__iacus
 status: archived
 tags: [osqf, 2011, iacus, financial_time_series_analysis]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -79,4 +79,6 @@ _2011 · Iacus_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=0% (0/4), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202011__iacus&talk=2011__iacus).
 

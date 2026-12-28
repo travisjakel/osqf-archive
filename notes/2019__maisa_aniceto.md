@@ -2,7 +2,7 @@
 type: Talk
 title: "Stroll Through the Forest: Applying Random Forest to Predict Credit Risk"
 description: "Applying Random Forest to predict credit risk using a Brazilian dataset with over 100,000 consumers."
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2019
 date: ~
 speaker: Maisa Aniceto
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2019/2019__maisa_aniceto.pdf"
 slug: 2019__maisa_aniceto
 status: archived
 tags: [osqf, 2019, maisa_aniceto, random_forest]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -79,4 +79,6 @@ _2019 · Maisa Aniceto (PUC-Rio)_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=33% (1/3), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202019__maisa_aniceto&talk=2019__maisa_aniceto).
 

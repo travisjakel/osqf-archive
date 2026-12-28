@@ -1,13 +1,13 @@
 ---
 type: Method
 title: "Method: principal component analysis pca"
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 status: archived
 key: principal component analysis pca
 kind: method
 n_talks: 14
 tags: [osqf, method, principal_component_analysis_pca]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -24,7 +24,7 @@ verified:
 - 2013 — Jiahan Li — [Efficient 'Kitchen-Sink' Forecasts for Exchange Rates](../notes/2013__jiahan_li.md)
 - 2014 — Maria Belianina — [Multi-Factor Models and Analytics with R, OneTick, and OneQuantData](../notes/2014__maria_belianina.md)
 - 2016 — Sile Li — [Constructing US Employment Google Search Index by Applying Principal Component Analysis](../notes/2016__sile_li.md)
-- 2017 — Matteo Crimella — [Operational Risk Stress TestingAn Empirical Comparison of Machine Learning Algorithms and Time Series Forecasting Methods](../notes/2017__matteo_crimella.md)
+- 2017 — Matteo Crimella — [Operational Risk Stress Testing: An Empirical Comparison of Machine Learning Algorithms and Time Series Forecasting Methods](../notes/2017__matteo_crimella.md)
 - 2017 — Dave DeMers — [Risk Fast and Slow](../notes/2017__dave_demers.md)
 - 2018 — Yu Li — [Analysis of Predictive Power of Click Data on Fund Flow Using R](../notes/2018__yu_li.md)
 - 2023 — Paul Laux — [Machine Learning for Multi-Market Factor Timing](../notes/2023__paul_laux.md)

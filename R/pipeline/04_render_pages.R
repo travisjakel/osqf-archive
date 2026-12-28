@@ -9,6 +9,11 @@ suppressPackageStartupMessages({
 })
 
 source("R/pipeline/00_helpers.R")
+# The papers the slides cite (R1, rule v2), the same section 18_papers_cited.R writes; NULL
+# (no section) when _cache/papers_resolve is absent.
+source("R/pipeline/papers_cited_lib.R")
+PAPERS_CITED <- papers_cited_table()
+CORR <- read_corrections()   # corrections_lib.R, sourced by papers_cited_lib.R
 
 RUN_DATE <- as.character(Sys.Date())
 
@@ -94,6 +99,22 @@ with_kept_fm <- function(body, path) {
   sub("\n---\n", paste0("\n", paste(keep, collapse = "\n"), "\n---\n"), body, fixed = TRUE)
 }
 
+# A page whose content did not change is left alone: its `timestamp` and `generated` keep naming
+# the run that last changed it, and the diff of a rebuild shows only what moved (2026-12-28).
+page_text <- function(path) {
+  s <- rawToChar(readBin(path, "raw", file.size(path))); Encoding(s) <- "UTF-8"; s
+}
+untimed <- function(s) gsub("(?m)^(timestamp|generated): .*$", "", s, perl = TRUE)
+N_WRITTEN <- 0L; N_SAME <- 0L
+put_page <- function(body, path) {
+  new <- enc2utf8(with_kept_fm(body, path))
+  if (file.exists(path) && identical(untimed(paste0(new, "\n")), untimed(page_text(path)))) {
+    N_SAME <<- N_SAME + 1L; return(invisible(FALSE))
+  }
+  write_lf(new, path); N_WRITTEN <<- N_WRITTEN + 1L
+  invisible(TRUE)
+}
+
 bullet_list <- function(items, empty_msg = "*(none extracted)*") {
   if (is.null(items) || length(items) == 0) return(empty_msg)
   items <- vapply(items, as.character, character(1))
@@ -121,6 +142,9 @@ bullet_packages <- function(items, empty_msg = "*(none extracted)*") {
 
 # ---- Load manifest + JSON cache ----------------------------------------------
 m <- as.data.table(read_fst(file.path(WIKI_ROOT, "manifest.fst")))
+was <- unique(m$speaker_slug)
+m <- apply_talk_corrections(m, CORR)
+moved_speakers <- setdiff(was, m$speaker_slug)   # names no talk carries any more, once corrected
 m[, json_path := file.path(JSON_DIR, paste0(slug, ".json"))]
 m[, has_json  := file.exists(json_path)]
 
@@ -204,6 +228,8 @@ if (file.exists(OCR_LOG)) {
 
 render_note <- function(row, j) {
   status <- note_status(row, j)
+  tell_us <- corr_report_md(row$slug, has_slides = status != "no_file")
+  if (nzchar(tell_us)) tell_us <- paste0("\n", tell_us, "\n")
 
   topics_orig <- row$topic_origs[[1]]
   methods_orig <- row$method_origs[[1]]
@@ -261,7 +287,9 @@ render_note <- function(row, j) {
       "## Note\n",
       if (status == "no_file") "*No file was attached on the OSQF page for this talk.*"
       else "*LLM extraction failed for this talk; only manifest metadata is shown above.*",
-      "\n"
+      "\n",
+      if (nzchar(pm <- papers_cited_md(row$slug, PAPERS_CITED))) paste0("\n", pm) else "",
+      if (nzchar(tell_us)) paste0(if (nzchar(pm)) "" else "\n", "---", tell_us) else ""
     )
   } else {
     findings_section <- if (length(j$key_findings %||% list()) == 0) {
@@ -318,8 +346,9 @@ render_note <- function(row, j) {
       "## Key findings\n", findings_section, "\n\n",
       "## Applications\n", bullet_list(get_field(j, "applications")), "\n\n",
       "## References cited\n", bullet_list(get_field(j, "references_cited")), "\n\n",
+      papers_cited_md(row$slug, PAPERS_CITED),
       "## See also\n", paste(seealso, collapse = "\n"), "\n\n",
-      "---\n", foot, "\n"
+      "---\n", foot, "\n", tell_us
     )
   }
 
@@ -399,7 +428,7 @@ n_written <- 0L
 for (i in seq_len(nrow(m_real))) {
   body <- render_note(m_real[i], jsons[[m_real$slug[i]]])
   out_path <- file.path(NOTES_DIR, paste0(m_real$slug[i], ".md"))
-  write_lf(with_kept_fm(body, out_path), out_path)
+  put_page(body, out_path)
   n_written <- n_written + 1L
 }
 cat(sprintf("Wrote %d note pages\n", n_written))
@@ -433,7 +462,7 @@ for (yr in sort(unique(m$year))) {
       collapse = "\n"),
     "\n"
   )
-  { p <- file.path(YEARS_DIR, sprintf("%d.md", yr)); write_lf(with_kept_fm(body, p), p) }
+  put_page(body, file.path(YEARS_DIR, sprintf("%d.md", yr)))
   n_yr <- n_yr + 1L
 }
 cat(sprintf("Wrote %d year pages\n", n_yr))
@@ -458,10 +487,13 @@ for (sp in unique(spk_rows$speaker_slug)) {
           collapse = "\n"),
     "\n"
   )
-  { p <- file.path(SPK_DIR, sprintf("%s.md", sp)); write_lf(with_kept_fm(body, p), p) }
+  put_page(body, file.path(SPK_DIR, sprintf("%s.md", sp)))
   n_sp <- n_sp + 1L
 }
 cat(sprintf("Wrote %d speaker pages\n", n_sp))
+gone <- file.path(SPK_DIR, paste0(moved_speakers[nzchar(moved_speakers)], ".md"))
+gone <- gone[file.exists(gone)]
+if (length(gone)) { file.remove(gone); cat("Removed the pages of corrected speaker names:", basename(gone), "\n") }
 
 # ---- Rollups: topics/, methods/ (>= 2 talks only) ---------------------------
 write_rollup <- function(out_dir, key_norm, kind, pairs_dt, slug_col) {
@@ -485,7 +517,7 @@ write_rollup <- function(out_dir, key_norm, kind, pairs_dt, slug_col) {
           collapse = "\n"),
     "\n"
   )
-  { p <- file.path(out_dir, sprintf("%s.md", slugify(display))); write_lf(with_kept_fm(body, p), p) }
+  put_page(body, file.path(out_dir, sprintf("%s.md", slugify(display))))
 }
 
 n_tp <- 0L
@@ -580,7 +612,8 @@ index_body <- paste0(
   "## Top topics\n", topic_tbl, rare_topic_block, "\n",
   "## Top methods\n", method_tbl, rare_method_block, "\n"
 )
-write_lf(index_body, file.path(WIKI_ROOT, "index.md"))
+put_page(index_body, file.path(WIKI_ROOT, "index.md"))
+cat(sprintf("Pages changed: %d, left as they were: %d\n", N_WRITTEN, N_SAME))
 cat("Wrote index.md\n")
 
 # ---- log.md -----------------------------------------------------------------

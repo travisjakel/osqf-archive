@@ -1,8 +1,8 @@
 ---
 type: Talk
-title: RcppFrom Simple Examples to Machine Learning
+title: "Rcpp: From Simple Examples to Machine Learning"
 description: "Introduction to Rcpp, covering performance improvements, integration with machine learning libraries, and practical examples from simple functions to complex algorithms."
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2018
 date: ~
 speaker: Dirk Eddelbuettel
@@ -15,14 +15,14 @@ file_local: "./_cache/files/2018/2018__dirk_eddelbuettel.pdf"
 slug: 2018__dirk_eddelbuettel
 status: archived
 tags: [osqf, 2018, dirk_eddelbuettel, rcpp_integration]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
     checked: [links]
 ---
 
-# RcppFrom Simple Examples to Machine Learning
+# Rcpp: From Simple Examples to Machine Learning
 
 _2018 · Dirk Eddelbuettel (Debian / R Project / U of Illinois)_
 
@@ -92,4 +92,6 @@ _2018 · Dirk Eddelbuettel (Debian / R Project / U of Illinois)_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=67% (2/3), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202018__dirk_eddelbuettel&talk=2018__dirk_eddelbuettel).
 

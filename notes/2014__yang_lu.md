@@ -2,7 +2,7 @@
 type: Talk
 title: Re-Evaluation of the Low-Risk Anomaly in Finance via Matching
 description: Re-evaluating the low-risk anomaly in finance using matching techniques to address portfolio imbalances
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2014
 date: ~
 speaker: Yang Lu
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2014/2014__yang_lu.pdf"
 slug: 2014__yang_lu
 status: archived
 tags: [osqf, 2014, yang_lu]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -68,10 +68,17 @@ _2014 · Yang Lu_
 ## References cited
 - SSRN: http://ssrn.com/abstract=2354965
 
+## Papers the slides cite
+*Each reference on the slides was looked up in Crossref and arXiv and matched by a fixed rule. On a checked sample about 9 in 10 matches were the paper the slide names; the check was a language model's reading, not a person's.*
+
+- Re-Evaluation of the Low-Risk Anomaly in Finance via Matching. Yang Lu, Daniel Wu, Kwok W Yu (2013), *SSRN Electronic Journal*. <https://doi.org/10.2139/ssrn.2354965>
+
 ## See also
 - [`years/2014.md`](../years/2014.md)
 - [`speakers/yang_lu.md`](../speakers/yang_lu.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (4/4), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202014__yang_lu&talk=2014__yang_lu).
 

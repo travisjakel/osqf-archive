@@ -2,7 +2,7 @@
 type: Talk
 title: Rcpp and RInside for R and C++ Integration
 description: Rcpp and RInside enable seamless integration between R and C++ for performance and functionality.
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2012
 date: ~
 speaker: Eddelbuettel
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2012/2012__eddelbuettel.pdf"
 slug: 2012__eddelbuettel
 status: archived
 tags: [osqf, 2012, eddelbuettel]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -76,10 +76,17 @@ extern "C" SEXP v2(SEXP a, SEXP b) {
 ## References cited
 - Chambers. Software for Data Analysis: Programming with R. Springer, 2008
 
+## Papers the slides cite
+*Each reference on the slides was looked up in Crossref and arXiv and matched by a fixed rule. On a checked sample about 9 in 10 matches were the paper the slide names; the check was a language model's reading, not a person's.*
+
+- Software for Data Analysis. John Chambers (2008), *Statistics and Computing*. <https://doi.org/10.1007/978-0-387-75936-4>
+
 ## See also
 - [`years/2012.md`](../years/2012.md)
 - [`speakers/eddelbuettel.md`](../speakers/eddelbuettel.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202012__eddelbuettel&talk=2012__eddelbuettel).
 

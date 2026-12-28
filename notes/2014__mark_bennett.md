@@ -2,7 +2,7 @@
 type: Talk
 title: Data Mining with Markowitz Portfolio Optimization in Higher Dimensions
 description: The talk explores applying Markowitz portfolio optimization in high-dimensional settings using data mining techniques.
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2014
 date: ~
 speaker: Mark Bennett
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2014/2014__mark_bennett.pdf"
 slug: 2014__mark_bennett
 status: archived
 tags: [osqf, 2014, mark_bennett, portfolio_optimization, markowitz_portfolio_optimization]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -76,6 +76,11 @@ _2014 · Mark Bennett (University of Chicago)_
 - Ruppert, D., Statistics and Data Analysis for Financial Engineering, Springer Texts in Statistics. Springer, New York, ISBN 9781441977861, 2011.
 - Zhao, T., Liu, H., Roeder, K., Lafferty, J., Wasserman, L., The huge Package for High-dimensional Undirected Graph Estimation in R, Journal of Machine Learning Research 13 (2012) 1059-1062, April 2012.
 
+## Papers the slides cite
+*Each reference on the slides was looked up in Crossref and arXiv and matched by a fixed rule. On a checked sample about 9 in 10 matches were the paper the slide names; the check was a language model's reading, not a person's.*
+
+- Statistics and Data Analysis for Financial Engineering. David Ruppert (2011), *Springer Texts in Statistics*. <https://doi.org/10.1007/978-1-4419-7787-8>
+
 ## See also
 - [`years/2014.md`](../years/2014.md)
 - [`speakers/mark_bennett.md`](../speakers/mark_bennett.md)
@@ -84,4 +89,6 @@ _2014 · Mark Bennett (University of Chicago)_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (4/4), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202014__mark_bennett&talk=2014__mark_bennett).
 

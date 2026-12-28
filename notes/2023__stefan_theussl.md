@@ -2,7 +2,7 @@
 type: Talk
 title: fPortfolio 4.0 or the Rmetrics Reloaded
 description: "The fPortfolio package in R offers tools for portfolio optimization, leveraging ROI infrastructure for solving complex financial problems."
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2023
 date: ~
 speaker: Stefan Theußl
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2023/2023__stefan_theussl.pdf"
 slug: 2023__stefan_theussl
 status: archived
 tags: [osqf, 2023, stefan_theussl, portfolio_optimization, mean_variance_portfolio_optimization]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -76,6 +76,15 @@ _2023 · Stefan Theußl (Raiffeisen Bank International AG)_
 - Boyd S, Vandenberghe L (2004). Convex Optimization.
 - Markowitz H (1952). 'Portfolio Selection.'
 
+## Papers the slides cite
+*Each reference on the slides was looked up in Crossref and arXiv and matched by a fixed rule. On a checked sample about 9 in 10 matches were the paper the slide names; the check was a language model's reading, not a person's.*
+
+- Global Portfolio Optimization. Fischer Black, Robert Litterman (1992), *Financial Analysts Journal*. <https://doi.org/10.2469/faj.v48.n5.28>
+- Convex Optimization. Stephen Boyd, Lieven Vandenberghe (2004). <https://doi.org/10.1017/cbo9780511804441> (free copy: <https://doi.org/10.17023/etpt-7q23>)
+- Portfolio Selection. Harry Markowitz (1952), *The Journal of Finance*. <https://doi.org/10.2307/2975974>
+- PORTFOLIO SELECTION\*. Harry Markowitz (1952), *The Journal of Finance*. <https://doi.org/10.1111/j.1540-6261.1952.tb01525.x>
+- ROI: An Extensible R Optimization Infrastructure. Stefan Theußl, Florian Schwendinger, Kurt Hornik (2020), *Journal of Statistical Software*. <https://doi.org/10.18637/jss.v094.i15> (free copy: <https://www.jstatsoft.org/index.php/jss/article/download/v094i15/v94i15.pdf>)
+
 ## See also
 - [`years/2023.md`](../years/2023.md)
 - [`speakers/stefan_theussl.md`](../speakers/stefan_theussl.md)
@@ -84,4 +93,6 @@ _2023 · Stefan Theußl (Raiffeisen Bank International AG)_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202023__stefan_theussl&talk=2023__stefan_theussl).
 

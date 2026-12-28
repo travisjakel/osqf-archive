@@ -2,7 +2,7 @@
 type: Talk
 title: Convex Optimization for High-Dimensional Portfolio Construction
 description: "This talk explains how convex optimization techniques, particularly Lasso and its variants, can be applied to high-dimensional portfolio construction problems with constraints like sparsity and diversification."
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2017
 date: ~
 speaker: Michael Weylandt
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2017/2017__michael_weylandt.pdf"
 slug: 2017__michael_weylandt
 status: archived
 tags: [osqf, 2017, michael_weylandt, portfolio_optimization]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -85,6 +85,14 @@ _2017 · Michael Weylandt (Rice University)_
 - [ZHT07]
 - [ZJH10]
 
+## Papers the slides cite
+*Each reference on the slides was looked up in Crossref and arXiv and matched by a fixed rule. On a checked sample about 9 in 10 matches were the paper the slide names; the check was a language model's reading, not a person's.*
+
+- Model Selection and Estimation in Regression with Grouped Variables. Ming Yuan, Yi Lin (2005), *Journal of the Royal Statistical Society Series B: Statistical Methodology*. <https://doi.org/10.1111/j.1467-9868.2005.00532.x> (free copy: <https://academic.oup.com/jrsssb/article-pdf/68/1/49/49794691/jrsssb_68_1_49.pdf>)
+- Degrees of freedom and model search. Ryan J. Tibshirani (2015), *Statistica Sinica*. <https://doi.org/10.5705/ss.2014.147> (free copy: <https://arxiv.org/pdf/1402.1920>)
+- Assumptionless consistency of the Lasso. Sourav Chatterjee (2013), *arXiv*. <https://arxiv.org/abs/1303.5817> (free copy: <https://arxiv.org/abs/1303.5817>)
+- Within Group Variable Selection through the Exclusive Lasso. Frederick Campbell, Genevera I. Allen (2015), *arXiv*. <https://arxiv.org/abs/1505.07517> (free copy: <https://arxiv.org/abs/1505.07517>)
+
 ## See also
 - [`years/2017.md`](../years/2017.md)
 - [`speakers/michael_weylandt.md`](../speakers/michael_weylandt.md)
@@ -92,4 +100,6 @@ _2017 · Michael Weylandt (Rice University)_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=33% (1/3), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202017__michael_weylandt&talk=2017__michael_weylandt).
 

@@ -2,7 +2,7 @@
 type: Talk
 title: "Banking on Sentiment: How Natural Language Processing Selected a Portfolio of Bank Stocks that Outperformed a Bank Stock Index by 15%"
 description: "Using NLP on bank annual reports to construct a portfolio that outperformed a bank stock index by 15%."
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2019
 date: ~
 speaker: Sandra Rolnicki
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2019/2019__sandra_rolnicki.pdf"
 slug: 2019__sandra_rolnicki
 status: archived
 tags: [osqf, 2019, sandra_rolnicki]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -91,10 +91,19 @@ Low EV   High EV   * 90-day window event study
 - Jockers (2017) syuzhet
 - Mueller (2019) EventStudy
 
+## Papers the slides cite
+*Each reference on the slides was looked up in Crossref and arXiv and matched by a fixed rule. On a checked sample about 9 in 10 matches were the paper the slide names; the check was a language model's reading, not a person's.*
+
+- googleCloudStorageR: Interface with Google Cloud Storage API. Mark Edmondson (2016), *CRAN: Contributed Packages*. <https://doi.org/10.32614/cran.package.googlecloudstorager> (free copy: <https://cran.r-project.org/web/packages/googleCloudStorageR/googleCloudStorageR.pdf>)
+- syuzhet: Extracts Sentiment and Sentiment-Derived Plot Arcs from Text. Matthew Jockers (2015), *CRAN: Contributed Packages*. <https://doi.org/10.32614/cran.package.syuzhet> (free copy: <https://cran.r-project.org/web/packages/syuzhet/syuzhet.pdf>)
+- EventStudy: Event Study Analysis. Simon Mueller (2017), *CRAN: Contributed Packages*. <https://doi.org/10.32614/cran.package.eventstudy> (free copy: <https://cran.r-project.org/web/packages/EventStudy/EventStudy.pdf>)
+
 ## See also
 - [`years/2019.md`](../years/2019.md)
 - [`speakers/sandra_rolnicki.md`](../speakers/sandra_rolnicki.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=33% (1/3)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202019__sandra_rolnicki&talk=2019__sandra_rolnicki).
 

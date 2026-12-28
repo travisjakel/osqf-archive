@@ -2,7 +2,7 @@
 type: Talk
 title: "Practical Options Modeling with the sn Package, Fat Tails, and How to Avoid the Ultraviolet Catastrophe"
 description: "Practical options pricing using the 'sn' R package, addressing fat tails and model calibration challenges."
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2017
 date: ~
 speaker: Oliver Haynold
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2017/2017__oliver_haynold.pdf"
 slug: 2017__oliver_haynold
 status: archived
 tags: [osqf, 2017, oliver_haynold, options_pricing]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -75,4 +75,6 @@ _2017 · Oliver Haynold (CME Group)_
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=100% (3/3)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202017__oliver_haynold&talk=2017__oliver_haynold).
 

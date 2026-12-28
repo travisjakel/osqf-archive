@@ -49,6 +49,7 @@ It needs the shared bearer token from the conference talk's closing slide.
 |---|---|
 | `notes/` | 626 derived talk notes (markdown; headline, key findings with verbatim evidence quotes, methods, source URL) |
 | `wiki/` | rollup pages: years, speakers, 199 topics, 111 methods |
+| `corrections/` | what people have put right: titles, speakers, papers, slides. The build applies it last |
 | `R/pipeline/` | the 8-stage build pipeline (scrape → text extract → OCR gate → LLM extraction → render → embed → paper harvest → MCP precompute) |
 | `R/query.R`, `R/assoc.R` | the same search from R, plus Personalized-PageRank associative retrieval (setup below) |
 | `python/pixel/` | PixelRAG layer: page rendering, pixel embedding (late-interaction), VLM reader with crop-on-demand zoom, OCR serving |
@@ -85,8 +86,9 @@ local embedding server: [Ollama](https://ollama.com) with
    notes where every key finding must carry a **verbatim evidence quote**
    validated against the source text (69% corpus pass rate).
 4. **Embeddings** (nomic-embed-text, 768-d) into DuckDB with an HNSW index;
-   4,111 chunks across 462 extracted talks (a local build can also index
-   harvested companion-paper pages; the release database carries no paper text).
+   4,166 chunks: 3,649 from the notes of 462 talks, and one for each of the
+   517 papers their slides cite (title, authors and journal only; the release
+   database carries no paper text).
 5. **Pixel layer**: 12,276 page images at 300 dpi, late-interaction
    (ColQwen-style MaxSim) retrieval — for the chart/table questions where all
    text pipelines fail.
@@ -124,6 +126,14 @@ The pixel/OCR layers additionally need a CUDA GPU and the Python services
 under `python/pixel/` (each script documents its venv and serving mode).
 Model weights are **not** in this repo — scripts pull from their upstream
 repos (see `NOTICE.md` for licenses).
+
+## Help put it right
+
+A language model wrote the notes, so some of them are wrong. Every page in
+`notes/` ends with a link to a short form, and every correction is a line in
+one of two small tables in [`corrections/`](corrections/README.md).
+[`CONTRIBUTING.md`](CONTRIBUTING.md) says how. If you gave one of the talks,
+the slides we lack and the paper it became help most.
 
 ## How to cite
 

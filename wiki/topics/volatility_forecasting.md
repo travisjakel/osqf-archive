@@ -1,13 +1,13 @@
 ---
 type: Topic
 title: "Topic: volatility forecasting"
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 status: archived
 key: volatility forecasting
 kind: topic
 n_talks: 7
 tags: [osqf, topic, volatility_forecasting]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -24,6 +24,6 @@ verified:
 - 2013 — Alexios Ghalanos — [Time Varying Higher Moments and the Cost of GARCH](../notes/2013__alexios_ghalanos.md)
 - 2015 — Majeed Simaan — [Global Minimum Variance Portfolio: a Horse Race of Volatilities](../notes/2015__majeed_simaan.md)
 - 2015 — Kris Boudt — [High-frequency Price Data Analysis in R](../notes/2015__kris_boudt.md)
-- 2017 — Keven Bluteau — [Forecasting Performance of Markov-Switching GARCH ModelsA Large-Scale Empirical Study](../notes/2017__keven_bluteau.md)
+- 2017 — Keven Bluteau — [Forecasting Performance of Markov-Switching GARCH Models: A Large-Scale Empirical Study](../notes/2017__keven_bluteau.md)
 - 2019 — Kris Boudt — [Multivariate GARCH models in R](../notes/2019__kris_boudt.md)
 

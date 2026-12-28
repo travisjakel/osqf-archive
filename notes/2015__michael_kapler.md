@@ -2,7 +2,7 @@
 type: Talk
 title: "Follow the Leader - the application of time-lag series analysis to discover leaders in S&P 500"
 description: "Using time-lag correlation analysis to identify leading stocks in the S&P 500 through graph-based PageRank scoring"
-timestamp: "2026-11-10T00:00:00Z"
+timestamp: "2026-12-28T00:00:00Z"
 year: 2015
 date: ~
 speaker: Michael Kapler
@@ -15,7 +15,7 @@ file_local: "./_cache/files/2015/2015__michael_kapler.pdf"
 slug: 2015__michael_kapler
 status: archived
 tags: [osqf, 2015, michael_kapler]
-generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-11-10T19:30:53Z }
+generated: { by: process:osqf_wiki/scripts/04_render_pages.R, at: 2026-12-28T19:25:12Z }
 verified:
   - by: machine:dream
     at: 2026-11-10T16:56:14Z
@@ -69,10 +69,17 @@ _2015 · Michael Kapler_
 - Detecting Leaders from Correlated Time Series by D. Wu et al.
 - Time-lag Method for Detecting Following and Leadership Behavior... 2013
 
+## Papers the slides cite
+*Each reference on the slides was looked up in Crossref and arXiv and matched by a fixed rule. On a checked sample about 9 in 10 matches were the paper the slide names; the check was a language model's reading, not a person's.*
+
+- Tool support for detection and analysis of following and leadership behavior of pedestrians from mobile sensing data. Mikkel Baun Kjærgaard, Henrik Blunck (2014), *Pervasive and Mobile Computing*. <https://doi.org/10.1016/j.pmcj.2013.10.007> (free copy: <https://pure.au.dk/ws/files/83885421/Tool_support_for_detection_and_analysis_of_following_and_leadership_behavior_of_pedestrians_from_mobile_sensing_data.pdf>)
+
 ## See also
 - [`years/2015.md`](../years/2015.md)
 - [`speakers/michael_kapler.md`](../speakers/michael_kapler.md)
 
 ---
 *Extraction: model=qwen3:14b, evidence_quote pass rate=33% (1/3), source=ocr(paddle)*
+
+Something wrong or missing on this page? [Tell us](https://github.com/travisjakel/osqf-archive/issues/new?template=correction.yml&title=Correction%3A%202015__michael_kapler&talk=2015__michael_kapler).
 
